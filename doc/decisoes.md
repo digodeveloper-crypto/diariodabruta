@@ -253,6 +253,141 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Motivo:** um ramo por tarefa, como manda o `CLAUDE.md`; nenhum código descartável no ramo principal; nenhuma renumeração de decisão depois da aprovação do QA.
 - **Alternativas:** dois ramos por prova (foge de "um ramo por tarefa"); guardar o ramo de prova só na máquina (perde-se com a pasta); numerar as decisões na hora da integração (muda o commit que o QA aprovou).
 
+## D-036. Prova B3b: a mesma tela lê e grava no banco local no Android e no navegador (B3b; PLT-01, PLT-06)
+
+- **Data:** 01/12/2026. **Registrado por:** agente da B3b. É resultado de prova, com proposta. Quem decide é o responsável, no ponto de parada do fim da onda 3.
+- **O que foi montado:** em `apps/mobile`, Expo SDK 58 (React Native 0.88.1, React 19.3.0, react-native-web 0.21.4). Um só arquivo de tela, sem trecho separado por plataforma, e um arquivo por plataforma só para abrir o banco, os dois com a mesma interface. O banco local é o do SDK do PowerSync: no Android, `@powersync/react-native` 2.4.1 sobre op-sqlite 18.2.5 com SQLCipher; na web, `@powersync/web` 2.7.0, que roda o SQLite em WebAssembly (wa-sqlite) dentro de um worker. A tela faz as mesmas consultas e as mesmas chamadas nas duas plataformas. O código de prova é descartável e fica só no ramo `feature/PLT-01-prova-tela-unica`.
+- **Resultado:** a prova passou. A mesma tela gravou e leu no banco local cifrado no emulador Android e em quatro navegadores, e os dados continuaram lá depois de fechar e abrir. A alternativa da seção 2 da spec (web separada em React) não foi necessária.
+- **Android, o que foi medido** (emulador `ddb-b3b`, x86_64, Android 16, com o desenho da tela feito por software; arquivo de instalação de produção; 3 rodadas, mediana):
+  1. A tela mostrou plataforma "android", SQLite 3.53.4 e banco cifrado. Uma nota gravada pela tela apareceu na lista. Cem notas gravadas pela tela numa transação levaram 51 ms. Depois de forçar o fechamento do app e abrir de novo, as 101 notas continuavam lá.
+  2. O arquivo do banco (`databases/prova-b3b.db`) não começa com o cabeçalho do SQLite. Nem o texto gravado nem o cabeçalho aparecem em nenhum arquivo da pasta do app (763.392 bytes lidos com o acesso de administrador do emulador). A chave são 32 bytes aleatórios guardados pelo `expo-secure-store`; o valor não foi lido nem impresso.
+  3. A atividade abriu em 1.314 ms no primeiro uso e em 929 ms com 1.100 linhas no banco. Os tempos do banco estão na tabela.
+- **Web, o que foi medido** (Windows 11, navegadores sem janela conduzidos por roteiro, página gerada por `expo export` e servida como arquivos estáticos em `127.0.0.1`; Chrome 158.0.8127.37 e Edge 158.0.4370.45 instalados na máquina; Firefox 159.0 e WebKit 27.2 nas versões de teste do Playwright 1.65.1):
+  1. Nos quatro navegadores a tela gravou, leu e os dados ficaram depois de recarregar a página, sem erro no console.
+  2. Dos armazenamentos que o SDK oferece, `IDBBatchAtomicVFS` (o padrão) abriu nos quatro navegadores. `OPFSCoopSyncVFS` abriu no Chrome, no Edge e no Firefox e não abriu no WebKit de teste, com ou sem cifra. `SimpleOpfsVFS` abriu no Chrome, único em que foi medido. `OPFSWriteAheadVFS`, no Chrome, só abriu sem cifra (D-037).
+  3. O empacotador do Expo não empacota os workers do SDK: eles foram copiados como arquivos estáticos pelo comando do próprio SDK (`powersync-web copy-assets`). O servidor da prova manda só o tipo de cada arquivo; nenhum armazenamento que abriu precisou de cabeçalho de isolamento. As duas coisas interessam à B4.
+- **Tempos pelo botão "Medir" da tela, o mesmo código nas duas plataformas, banco cifrado, em ms** (web com `IDBBatchAtomicVFS`; mediana de 3 rodadas, 2 no WebKit):
+
+| Onde | Chave + abrir, primeiro uso | Chave + abrir, com 1.100 linhas | 1.000 gravações numa transação | 100 gravações soltas | Ler 1.100 linhas | Busca por trecho de texto |
+| --- | --- | --- | --- | --- | --- | --- |
+| Android (emulador) | 233 + 921 | 41 + 1.471 | 538 | 177 | 7 | 6 |
+| Chrome | 58 + 238 | 16 + 228 | 270 | 711 | 13 | 7 |
+| Edge | 76 + 253 | 9 + 191 | 255 | 638 | 11 | 8 |
+| Firefox (teste) | 38 + 235 | 31 + 156 | 491 | 1.479 | 36 | 20 |
+| WebKit (teste) | 64 + 774 | 30 + 634 | 17.114 | 15.154 | 139 | 108 |
+
+- **Sobre os tempos:** no WebKit de teste a gravação ficou de 20 a 90 vezes mais lenta que no Chrome, com cifra ou sem (D-037), e a prova não achou a causa. O PLT-14 pede a tela inicial em até 2 segundos num aparelho intermediário; a medida que vale é a da F1-14, em aparelho de verdade. No emulador, só a abertura do banco com 1.100 linhas levou 1,5 s.
+- **Proposta:** seguir com um código de tela só (Expo com react-native-web) e o banco local pelo SDK do PowerSync nas duas plataformas. As propostas para a web estão em D-037 (cifra), D-038 (várias abas) e D-039 (sair da conta). O que a prova não mediu está em D-040.
+- **Alternativa:** web separada em React, reaproveitando `packages/core`. É a alternativa da spec para o caso de a prova falhar, e não foi preciso.
+
+## D-037. Banco local cifrado na web: o que foi medido e a proposta (B3b; PLT-06)
+
+- **Data:** 01/12/2026. **Registrado por:** agente da B3b. É proposta. Quem decide é o responsável, no ponto de parada do fim da onda 3.
+- **O que aconteceu:** a spec (seção 11) manda cifrar o banco local, com a chave no armazenamento seguro do sistema, e deixa para a B3b a forma de cifrar na web, onde esse armazenamento não existe.
+- **O que foi testado:** a cifra que o SDK da web já traz (SQLite3 Multiple Ciphers, ChaCha20), ligada pela opção `encryptionKey`. A chave do banco são 32 bytes aleatórios criados no navegador. Ela é guardada no IndexedDB já cifrada (AES-GCM) por uma segunda chave do WebCrypto, criada como "não extraível". Uma trava do navegador (Web Locks) faz abas abertas juntas usarem a mesma chave.
+- **O que foi medido:**
+  1. O conteúdo fica ilegível. Com cifra, um texto marcador gravado no banco não foi achado nem lendo, pela página, tudo o que o site guardou, nem nos arquivos do perfil do navegador no disco (Chrome, Edge, Firefox e WebKit). No controle sem cifra, foi achado nos dois lugares.
+  2. Sem a chave certa o banco não abre. Com chave errada ou sem chave, o erro é "file is not a database" e leva cerca de 2,5 s para aparecer (até 3,6 s no Firefox). Com a chave certa, o mesmo arquivo abre em seguida com as 5 linhas gravadas. Banco criado sem cifra e aberto com chave: a mesma recusa.
+  3. O custo está na tabela abaixo. Na primeira abertura, a tela com cifra ficou pronta 107 ms depois da sem cifra no Chrome, 301 ms no Edge e 736 ms no Firefox; no WebKit não houve diferença. Nas aberturas seguintes e nas gravações, a diferença não teve um sentido só: em parte das medidas a versão com cifra foi a mais rápida. A maior diferença foi no Edge, nas 100 gravações soltas: 665 ms com cifra e 453 ms sem. Obter a chave levou de 28 a 98 ms no primeiro uso e de 2 a 41 ms depois.
+  4. Nem todo armazenamento aceita cifra. `OPFSWriteAheadVFS`, no Chrome, não abriu com cifra em nenhuma de 3 tentativas ("file is not a database") e abriu sem.
+  5. No primeiro uso com várias abas abertas juntas, o banco cifrado precisa de uma trava para abrir (D-038).
+  6. A chave "não extraível" protege da página, não do disco. O navegador se recusou a entregar a chave ao JavaScript (`exportKey` devolveu `InvalidAccessError`). Mas os bytes dela foram achados, em claro, nos arquivos do perfil do navegador no disco, nos quatro navegadores. Depois de apagar o registro e fechar o navegador, eles ainda estavam no disco no Chrome e no Edge (olhado cerca de 2 s depois); no Firefox e no WebKit não foram mais achados.
+  7. Apagar só a chave inutiliza o arquivo: a abertura seguinte dá "file is not a database".
+- **Tela pronta e gravação, com e sem cifra, em ms** (`IDBBatchAtomicVFS`; mediana de 3 rodadas, 2 no WebKit; "tela pronta" conta desde o começo do carregamento da página):
+
+| Navegador | Cifra | Tela pronta, primeiro uso | Tela pronta, depois | 1.000 gravações numa transação | 100 gravações soltas |
+| --- | --- | --- | --- | --- | --- |
+| Chrome | com | 400 | 243 | 186 | 431 |
+| Chrome | sem | 293 | 235 | 199 | 466 |
+| Edge | com | 652 | 254 | 201 | 665 |
+| Edge | sem | 351 | 257 | 215 | 453 |
+| Firefox (teste) | com | 1.316 | 508 | 535 | 2.775 |
+| Firefox (teste) | sem | 580 | 451 | 558 | 2.683 |
+| WebKit (teste) | com | 989 | 917 | 16.316 | 12.118 |
+| WebKit (teste) | sem | 1.002 | 950 | 15.562 | 13.343 |
+
+- **O que isso quer dizer:** na web, cifrar com a chave guardada no próprio navegador não dá a mesma proteção que no Android. Quem copia a pasta inteira do perfil do navegador leva o banco e a chave. O que a cifra dá na web: o conteúdo não fica legível para quem olha só o que o site guardou, e a saída da conta pode inutilizar o que sobrar no disco apagando a chave (D-039), com a ressalva do item 6 para o Chrome e o Edge.
+- **Opções:**
+  1. Sem cifra na web. É o mais simples, todos os armazenamentos do SDK funcionam e a primeira abertura é um pouco mais rápida. O conteúdo fica legível no disco do computador, inclusive o texto já apagado (D-039). Não segue a seção 11 da spec.
+  2. Cifra do SDK com chave aleatória guardada no navegador, embrulhada por chave não extraível. É a forma testada: funcionou nos quatro navegadores, com o custo medido acima, e não protege contra a cópia do perfil inteiro.
+  3. Chave entregue pelo servidor depois do login, sem ficar guardada no navegador. Não foi testada. Protegeria o disco de quem não tem a sessão, mas a web deixaria de abrir sem internet (PLT-08, PLT-14) e pediria função nova no servidor.
+  4. Chave derivada de uma senha ou de um PIN digitado a cada abertura. Não foi testada. Não está no PRD: seria tela nova e regra nova.
+- **Proposta:** a opção 2, com o mesmo SDK e a mesma forma de ligar a cifra nas duas plataformas. Fica para o responsável decidir se a política de privacidade deve dizer que, no navegador, a proteção do banco local é menor que no app.
+- **Motivo:** cumpre a seção 11 da spec com o que o SDK já traz, custa pouco no que foi medido e, entre as opções com cifra, é a única que mantém a web abrindo sem internet sem regra nova de produto.
+
+## D-038. Várias abas na web: o que foi medido e a proposta (B3b; PLT-06)
+
+- **Data:** 01/12/2026. **Registrado por:** agente da B3b. É proposta. Quem decide é o responsável, no ponto de parada do fim da onda 3.
+- **O que foi testado:** três abas do mesmo navegador no mesmo banco cifrado, nos dois modos do SDK: várias abas ligado (`enableMultiTabs`, o padrão) e desligado. A "trava de abertura" é uma trava do navegador (Web Locks) em volta de criar e abrir o banco, que deixa passar uma aba por vez.
+- **O que foi medido:**
+  1. Primeiro uso, com as três abas abertas no mesmo instante e o banco ainda por criar, 5 tentativas (15 aberturas). Com o SDK puro e banco cifrado, abriram as 15 só em `IDBBatchAtomicVFS` no modo padrão (Chrome, Edge e Firefox) e em `OPFSCoopSyncVFS` (Chrome, Edge e Firefox, nos dois modos). Abriram 5 de 15 em `IDBBatchAtomicVFS` com várias abas desligado (os quatro navegadores), em `IDBBatchAtomicVFS` no modo padrão no WebKit e, no Chrome, em `SimpleOpfsVFS` e na escolha automática do SDK, nos dois modos. As abas que falharam mostraram "file is not a database", e recarregar a aba consertou em todos os casos. Sem cifra, abriram 15 de 15 em todas as combinações. Com cifra e com a trava de abertura, abriram 15 de 15 em todas as combinações, nos quatro navegadores.
+  2. Com o banco já criado e a trava ligada, três abas abertas no mesmo instante abriram em todas as combinações.
+  3. Como o SDK divide o trabalho, antes de conectar a sincronização (contado no Chrome e no Edge): `IDBBatchAtomicVFS` no modo padrão usa um worker compartilhado pelas três abas; com várias abas desligado, um worker por aba. `OPFSCoopSyncVFS` usa um worker por aba nos dois modos.
+  4. O que uma aba grava aparece nas outras sem recarregar. O atraso está na tabela.
+  5. Três abas gravando ao mesmo tempo, 200 gravações soltas cada uma: nenhum erro e nenhuma gravação perdida, em todas as combinações. O tempo está na tabela.
+  6. Uma aba segurando uma transação de 2 s: a gravação da outra aba esperou de 1,7 a 1,8 s e entrou, sem erro.
+  7. Fechar a aba que abriu o banco primeiro: as outras continuaram gravando, e uma aba nova abriu e viu todas as linhas. Recarregar uma aba enquanto outra grava: nenhum erro. No fim, a verificação de integridade do SQLite deu "ok" em todas as combinações.
+  8. Sincronização de descida para o banco cifrado, com o ambiente local da vaga 2 (Chrome, Edge e Firefox; `IDBBatchAtomicVFS` e `OPFSCoopSyncVFS`): o perfil desceu na aba que conectou em 118 a 246 ms e apareceu na outra aba sem ela conectar. Com as duas conectadas, uma mudança feita no servidor apareceu nas duas de 194 a 330 ms depois do começo do comando. Fechada a primeira aba, a outra recebeu a mudança seguinte em 185 a 350 ms. Uma aba nova, sem conectar, mostrou o que já tinha descido. Nenhum erro no console. A subida por `sync_apply` é da B3a e não foi repetida aqui.
+- **Abas, em ms** (banco cifrado, trava ligada; "disputa" é o tempo para as três abas terminarem 200 gravações soltas cada uma):
+
+| Navegador | Armazenamento | Várias abas | Atraso entre abas, mediana / maior | Disputa | Espera atrás da transação de 2 s |
+| --- | --- | --- | --- | --- | --- |
+| Chrome | `IDBBatchAtomicVFS` | padrão | 49 / 54 | 3.987 | 1.707 |
+| Chrome | `IDBBatchAtomicVFS` | desligado | 60 / 72 | 8.609 | 1.716 |
+| Chrome | `OPFSCoopSyncVFS` | padrão | 53 / 62 | 9.864 | 1.727 |
+| Chrome | `OPFSCoopSyncVFS` | desligado | 52 / 63 | 10.687 | 1.722 |
+| Chrome | `SimpleOpfsVFS` | padrão | 49 / 54 | 11.584 | 1.722 |
+| Chrome | `SimpleOpfsVFS` | desligado | 59 / 66 | 10.689 | 1.718 |
+| Edge | `IDBBatchAtomicVFS` | padrão | 52 / 65 | 4.754 | 1.697 |
+| Edge | `IDBBatchAtomicVFS` | desligado | 57 / 63 | 10.577 | 1.716 |
+| Edge | `OPFSCoopSyncVFS` | padrão | 64 / 84 | 19.094 | 1.722 |
+| Edge | `OPFSCoopSyncVFS` | desligado | 90 / 110 | 24.758 | 1.730 |
+| Firefox (teste) | `IDBBatchAtomicVFS` | padrão | 86 / 200 | 16.436 | 1.728 |
+| Firefox (teste) | `IDBBatchAtomicVFS` | desligado | 85 / 96 | 19.144 | 1.738 |
+| Firefox (teste) | `OPFSCoopSyncVFS` | padrão | 234 / 412 | 41.950 | 1.780 |
+| Firefox (teste) | `OPFSCoopSyncVFS` | desligado | 202 / 581 | 51.710 | 1.767 |
+| WebKit (teste) | `IDBBatchAtomicVFS` | padrão | 263 / 391 | 72.117 | 1.794 |
+| WebKit (teste) | `IDBBatchAtomicVFS` | desligado | 254 / 378 | 59.328 | 1.780 |
+
+- **Proposta:**
+  1. Usar `IDBBatchAtomicVFS`, o padrão do SDK, com várias abas ligado.
+  2. Pôr a trava do navegador em volta da criação da chave e da abertura do banco, sempre, em qualquer modo.
+  3. Não limitar o app a uma aba: não foi preciso.
+- **Motivo:** `IDBBatchAtomicVFS` foi o único armazenamento que abriu nos quatro navegadores e o mais rápido com três abas gravando no Chrome, no Edge e no Firefox. A trava resolveu a única falha encontrada. Dois pontos contra: na saída da conta, o arquivo só some quando as abas saem da página (D-039); e, no Firefox, 100 gravações soltas numa aba só levaram 2.775 ms, contra 1.644 ms com `OPFSCoopSyncVFS`.
+- **Alternativas:** `OPFSCoopSyncVFS` (no Chrome, no Edge e no Firefox abre no primeiro uso mesmo sem a trava e some na hora na saída combinada da D-039, mas não abriu no WebKit de teste e levou de 2 a 4 vezes mais tempo com três abas gravando); deixar o SDK escolher o armazenamento (no Chrome, falhou no primeiro uso sem a trava); escolher o armazenamento conforme o navegador (mais código e dois formatos de arquivo para manter); limitar o app a uma aba.
+
+## D-039. Sair da conta na web: como apagar o banco local (B3b; PLT-06)
+
+- **Data:** 01/12/2026. **Registrado por:** agente da B3b. É proposta. Quem decide é o responsável, no ponto de parada do fim da onda 3.
+- **O que aconteceu:** a spec (seção 11) diz que sair da conta apaga o banco local. No navegador pode haver outra aba aberta no app na hora da saída. O aviso e a confirmação quando há fila de envio são da seção 4 da spec e não fazem parte desta prova.
+- **O que foi medido** (duas abas, banco cifrado; `IDBBatchAtomicVFS` nos quatro navegadores e `OPFSCoopSyncVFS` no Chrome, no Edge e no Firefox):
+  1. A limpeza do SDK (`disconnectAndClear`) esvaziou as tabelas em 15 a 55 ms (181 e 299 ms no WebKit, em duas execuções), e a outra aba passou a mostrar zero. Mas o texto apagado continuou no arquivo: no controle sem cifra, o texto marcador ainda foi achado no que o site guardou, depois da limpeza, em todas as combinações.
+  2. Apagar os arquivos com a outra aba ainda aberta no app não funcionou. No IndexedDB, o pedido ficou bloqueado e não terminou em 5 s. No OPFS, o navegador recusou (`NoModificationAllowedError`). A outra aba continuou gravando.
+  3. Saída combinada, em que as duas abas fecham o banco sem sair da página e uma delas apaga os arquivos: com `OPFSCoopSyncVFS` tudo foi apagado em 8 ms no Chrome e no Edge e em 155 ms no Firefox, e nada sobrou. Com `IDBBatchAtomicVFS`, no Chrome, no Edge e no Firefox o pedido continuou bloqueado e não terminou em 5 s; no WebKit de teste o arquivo foi apagado em 30 ms e nada sobrou.
+  4. Com todas as abas fora da página do app, nada sobrou no que o site guarda: o pedido que estava bloqueado se completou, os arquivos do OPFS foram apagados em 3 a 73 ms, e o app, aberto de novo, começou com o banco vazio.
+  5. Apagada só a chave, o arquivo cifrado que fica não abre mais ("file is not a database"). Uma aba que abre nessa situação cria chave nova e cai nesse erro.
+- **Proposta para a saída da conta na web**, nesta ordem, depois do aviso da seção 4 da spec:
+  1. Limpar pelo SDK, o que esvazia as tabelas em todas as abas.
+  2. Apagar a chave do banco.
+  3. Levar todas as abas para a tela de entrada, que não abre o banco, e apagar o arquivo.
+  4. Na abertura do app, se existir arquivo de banco sem chave, apagar o arquivo antes de criar o banco novo.
+- **Motivo:** só a limpeza do SDK deixa o texto apagado no disco; com o armazenamento proposto na D-038, no Chrome, no Edge e no Firefox, o arquivo só foi apagado com as abas fora do app; e a chave apagada inutiliza o que sobrar se uma aba demorar a sair.
+- **O que não foi medido:** a forma de avisar a outra aba de que ela deve sair. A prova mediu só que a outra aba vê as tabelas vazias.
+- **Alternativas:** só a limpeza do SDK (o texto apagado fica no disco e, sem cifra, legível); apagar só a chave e deixar o arquivo (ocupa espaço e, no Chrome e no Edge, os bytes da chave ainda estavam no disco logo depois de apagados, D-037); `OPFSCoopSyncVFS`, que permite apagar sem as abas saírem da página (não abriu no WebKit de teste, D-038).
+
+## D-040. O que a prova B3b não mediu (B3b; PLT-01, PLT-06)
+
+- **Data:** 01/12/2026. **Registrado por:** agente da B3b.
+- **Ficou sem medir:**
+  1. Safari, no iPhone e no Mac. O WebKit usado é a versão de teste do Playwright para Windows, que não é o Safari. Nela, o próprio OPFS do navegador devolve erro (`UnknownError`), `OPFSCoopSyncVFS` não abre e a gravação é de 20 a 90 vezes mais lenta que no Chrome. Nada disso permite concluir sobre o Safari.
+  2. Navegador de celular. Nenhum navegador foi medido em Android nem em iPhone. Para um navegador que não tenha worker compartilhado, o modo que resta é o de várias abas desligado, em que cada aba tem o seu worker; ele foi medido só no computador, e lá funcionou com a trava de abertura.
+  3. Aparelho Android de verdade. Os tempos do Android são de emulador.
+  4. Volume real. O maior banco medido tinha 1.100 linhas pequenas, sem fotos.
+  5. Navegador em janela anônima, com pouco espaço em disco, ou que apaga por conta própria os dados do site.
+  6. Firefox instalado pelo usuário. O Firefox medido é a versão de teste do Playwright.
+  7. Quanto tempo os bytes da chave apagada continuam no disco no Chrome e no Edge. Foi olhado só cerca de 2 s depois de apagar.
+- **Proposta:** medir os itens 1 e 2 em aparelhos de verdade antes de a web ser aberta a usuários. O botão "Medir" da tela de prova faz, em qualquer navegador, as medidas da tabela da D-036; a prova serviu a página só na própria máquina e não montou um endereço que um celular alcance. Quando medir, e com que aparelhos, é decisão do responsável.
+
 ## D-041. Identidade escolhida: direção 01, "Rastro" (D1; DSG-03, DSG-13)
 
 - **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
