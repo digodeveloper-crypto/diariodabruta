@@ -1,0 +1,136 @@
+# Progresso: Diário da Bruta
+
+Estado de cada tarefa de `doc/SPLIT.md`. Só o orquestrador escreve neste arquivo.
+
+Estados: a fazer, em andamento, com o QA, aprovada, integrada, parada. Uma tarefa só conta como concluída quando está "integrada". Tarefas sem ramo contam quando o "Pronto quando" foi cumprido e registrado aqui.
+
+Criado em 01/12/2026, a partir do split, com todas as tarefas como "a fazer".
+
+## Onde estamos
+
+- Onda atual: 0 (partida).
+- B1 em andamento (painel pane-868). QA ativo (painel pane-864).
+- Trava aberta: nenhuma. O repositório passa a ser público, por decisão do responsável, para a proteção do ramo principal funcionar na conta gratuita.
+
+## Tarefas
+
+| Onda | Tarefa | Nome | Ramo | Estado | Observação |
+| --- | --- | --- | --- | --- | --- |
+| 0 | B1 | Repositório e esteira local | `feature/GIT-08-repositorio` | em andamento | Trava liberada em 01/12/2026. Agente: Sonnet 5.5, esforço alto. Repositório público por decisão do responsável. |
+| 1 | D1 | Pedido 1 da Cinema: 10 direções de identidade | `feature/DSG-03-identidade` | a fazer | |
+| 1 | B2 | Supabase e sincronização locais, com a primeira tabela | `feature/DEF-01-servidor-local` | a fazer | |
+| 1 | C1 | Esquemas da baseline, normalização e busca | `feature/BAS-05-esquemas-normalizacao` | a fazer | |
+| 1 | C3 | Lista de 200 frases de teste da baseline | `feature/BAS-11-frases-de-teste` | a fazer | |
+| 2 | D2a | Pedido 2 da Cinema: 5 protótipos navegáveis | `feature/DSG-12-prototipos` | a fazer | |
+| 2 | C2a | Baseline, primeira parte: estrutura e amostra de itens | `feature/BAS-01-baseline-estrutura` | a fazer | |
+| 2 | B3a | Prova: registro sem sinal entre Android e web | `feature/PLT-10-prova-sincronizacao` | a fazer | |
+| 2 | B3b | Prova: mesmo código de tela no Android e na web | `feature/PLT-01-prova-tela-unica` | a fazer | |
+| 2 | B3c | Prova: foto de nota vira proposta, com custo medido | `feature/IA-02-prova-nota` | a fazer | |
+| 2 | B3e | Prova: notificação local com o app fechado | `feature/LEM-08-prova-notificacao` | a fazer | |
+| 3 | D2b | doc/DESIGN.md | `feature/DSG-12-design-md` | a fazer | |
+| 3 | C2b | Baseline, segunda parte: levantamento completo | `feature/BAS-01-baseline-completa` | a fazer | |
+| 3 | B3d | Prova: termo fora da baseline passa pelo funil | `feature/DIC-01-prova-funil` | a fazer | |
+| 3 | B3f | Prova: página pública por link e e-mail transacional | `feature/DEF-03-prova-link-email` | a fazer | |
+| 3 | B4 | Serviço no Cloud Run e arquivo Android instalável | `feature/PLT-02-cloud-run-e-android` | a fazer | |
+| 4 | C4 | content:check e ajuste da baseline | `feature/BAS-12-content-check` | a fazer | |
+| 4 | B5 | Tema, componentes de tela e arquivo de textos | `feature/DSG-14-tema-componentes` | a fazer | |
+| 4 | B7 | sync_apply completa, configuração e plano | `feature/REG-20-sync-apply` | a fazer | |
+| 4 | B8 | Backup, e-mail em produção e agendador | `feature/DEF-10-backup-email-agendador` | a fazer | |
+| 5 | C5 | Revisão por amostragem e aprovação dos itens de segurança | `feature/BAS-08-aprovacao-seguranca` | a fazer | |
+| 5 | B6 | Entrada, sessões e consentimento | `feature/GAR-01-entrada-consentimento` | a fazer | |
+| 6 | F1-02 | Carga da baseline e busca local de itens | `feature/REG-01-carga-baseline-busca` | a fazer | |
+| 7 | F1-01 | Veículo, apelido e componentes | `feature/GAR-02-veiculo` | a fazer | |
+| 8 | F1-03a | Registro: dados e regras | `feature/REG-02-registro-regras` | a fazer | |
+| 9 | F1-03b | Registro: escolha do item e ficha | `feature/REG-02-registro-telas` | a fazer | |
+| 10 | F1-05a | Histórico, busca e visão por componente | `feature/REG-09-historico-busca` | a fazer | |
+| 10 | F1-06 | Km, leituras e estimativa | `feature/LEM-05-km` | a fazer | |
+| 10 | F1-13 | Visita manual | `feature/REG-15-visita` | a fazer | |
+| 11 | F1-04 | Anexos, evidência e nota | `feature/EVD-01-anexos-evidencia` | a fazer | |
+| 11 | F1-07a | Lembretes: regras e dados | `feature/LEM-01-lembretes-regras` | a fazer | |
+| 12 | F1-05b | Edição, histórico de edições e lixeira | `feature/REG-09-edicao-lixeira` | a fazer | |
+| 12 | F1-07b | Lembretes: telas | `feature/LEM-01-lembretes-telas` | a fazer | |
+| 12 | F1-07c | Lembretes: notificações locais | `feature/LEM-01-lembretes-notificacoes` | a fazer | |
+| 12 | F1-08a | Ficha do carro, upgrades e coerência | `feature/UPG-01-ficha-do-carro` | a fazer | |
+| 13 | F1-08b | Mapa elétrico e cartão de calibragem | `feature/UPG-01-mapa-eletrico-calibragem` | a fazer | |
+| 13 | F1-10 | Documentos, validade, retorno, garantia, conferência mensal e total gasto | `feature/LEM-15-documentos-conferencia` | a fazer | |
+| 13 | F1-12 | E-mail de lembrete, eventos e painel de métricas | `feature/LEM-09-email-eventos-metricas` | a fazer | |
+| 13 | F1-14 | Fila de envio e estados sem sinal | `feature/PLT-09-fila-de-envio` | a fazer | |
+| 14 | F1-08c | PDF da ficha do carro | `feature/UPG-01-pdf-da-ficha` | a fazer | |
+| 14 | F1-11 | Arquivar, reativar, excluir veículo, exportar e excluir conta | `feature/GAR-10-arquivar-exportar-excluir` | a fazer | |
+| 15 | F1-09 | Primeiro uso e tela inicial | `feature/GAR-06-primeiro-uso-inicio` | a fazer | |
+| 16 | M-0.1.0 | Fechamento da etapa 1 (0.1.0) | sem ramo | a fazer | |
+| 17 | F2-01 | Interface única de IA, cota e medição | `feature/IA-16-interface-ia-cota` | a fazer | |
+| 17 | F2-08 | Viagem e checklist pré-expedição | `feature/CHK-01-viagem-checklist` | a fazer | |
+| 18 | F2-02 | Funil do dicionário e itens privados | `feature/DIC-11-funil` | a fazer | |
+| 18 | F2-06 | Pergunta sobre o carro | `feature/IA-08-pergunta` | a fazer | |
+| 18 | F2-09 | Volta da viagem, ocorrências e revisões | `feature/CHK-08-volta-da-viagem` | a fazer | |
+| 19 | F2-03 | Texto livre para ficha, com revisão | `feature/IA-01-texto-livre` | a fazer | |
+| 19 | F2-07 | Promoção, faxina, correção, reverter e painel do dicionário | `feature/DIC-03-promocao-faxina` | a fazer | |
+| 20 | F2-04a | Foto de nota, rótulo e hodômetro: servidor | `feature/IA-02-foto-servidor` | a fazer | |
+| 21 | F2-04b | Foto de nota, rótulo e hodômetro: aparelho e revisão | `feature/IA-02-foto-aparelho` | a fazer | |
+| 22 | F2-05 | Voz e transcrição | `feature/IA-05-voz` | a fazer | |
+| 23 | F2-10 | Fila sem sinal para foto, voz e termo novo | `feature/IA-17-fila-sem-sinal-ia` | a fazer | |
+| 24 | M-0.2.0 | Fechamento da etapa 2 (0.2.0) | sem ramo | a fazer | |
+| 25 | F3-01 | Links públicos | `feature/DEF-03-links-publicos` | a fazer | |
+| 26 | F3-02a | Oficina: link e confirmação, no servidor | `feature/OFI-01-oficina-servidor` | a fazer | |
+| 26 | F3-03 | Motoristas convidados | `feature/GAR-11-motoristas` | a fazer | |
+| 27 | F3-02b | Oficina: telas do app e página pública | `feature/OFI-01-oficina-telas` | a fazer | |
+| 27 | F3-02c | Oficina: busca e remoção de identidade pelo administrador | `feature/OFI-01-oficina-administrador` | a fazer | |
+| 28 | F3-04a | Transferência enviada pelo dono: servidor | `feature/TRF-01-transferencia-servidor` | a fazer | |
+| 28 | F3-08 | Material de apresentação para a oficina | `feature/OFI-10-material-oficina` | a fazer | |
+| 29 | F3-04b | Transferência enviada pelo dono: telas | `feature/TRF-01-transferencia-telas` | a fazer | |
+| 29 | F3-07 | Relatório de venda | `feature/REL-01-relatorio-de-venda` | a fazer | |
+| 30 | F3-05a | Solicitação de histórico: pedido cego e procura diária | `feature/TRF-02-pedido-cego` | a fazer | |
+| 31 | F3-05b | Solicitação de histórico: liberação, aceite e recusa | `feature/TRF-02-liberacao-aceite` | a fazer | |
+| 32 | F3-05c | Solicitação de histórico: telas | `feature/TRF-02-pedido-telas` | a fazer | |
+| 33 | F3-06 | Conciliação de históricos e cadeia de donos | `feature/TRF-06-conciliacao` | a fazer | |
+| 34 | M-0.3.0 | Fechamento da etapa 3 (0.3.0) | sem ramo | a fazer | |
+| 35 | T-01 | Abrir o teste fechado | `feature/DEF-10-abrir-teste-fechado` | a fazer | |
+| 35 | L-02a | Contas de desenvolvedor do Google e da Apple | sem ramo | a fazer | |
+| 36 | T-02 | Acompanhar e fechar o teste fechado | `feature/LEM-19-fechar-teste-fechado` | a fazer | |
+| 36 | L-01 | iPhone: geração, ajustes e teste em aparelho | `feature/PLT-04-iphone` | a fazer | |
+| 36 | L-02b | Fichas das lojas | `feature/DSG-02-fichas-das-lojas` | a fazer | |
+| 36 | L-06 | Domínio próprio, site, termos e política | `feature/PLT-16-dominio-site-termos` | a fazer | |
+| 37 | L-03 | Planos, teste de 30 dias, limites e ofertas | `feature/PLN-02-planos-limites` | a fazer | |
+| 37 | L-05 | Notificações pelos serviços das lojas | `feature/PLT-03-notificacoes-das-lojas` | a fazer | |
+| 38 | L-04 | Assinatura pelas lojas e passe de expedição | `feature/PLN-10-assinatura-lojas` | a fazer | |
+| 39 | L-07 | Restauração e segurança contra a produção, de novo | `feature/DEF-10-restauracao-final` | a fazer | |
+| 40 | M-1.0.0 | Fechamento e publicação da 1.0.0 | sem ramo | a fazer | |
+
+## Pontos de parada
+
+Só o responsável libera. A lista e a ordem são as do split.
+
+| Nº | Ponto de parada | Estado |
+| --- | --- | --- |
+| 1 | Criação do repositório no GitHub e proteção do ramo principal (B1) | liberado em 01/12/2026: o agente cria o repositório privado `diariodabruta` na conta já logada; se a proteção não puder ser aplicada, para e o responsável decide. A conta gratuita recusou a proteção em repositório privado (erro 403); em 01/12/2026 o responsável decidiu tornar o repositório público |
+| 2 | Escolha da identidade entre as 10 direções (fim de D1) | não chegou |
+| 3 | Revisão da lista de frases de teste (C3) | não chegou |
+| 4 | Cinco notas fiscais reais e contas e chaves dos fornecedores de IA e de e-mail (B3c, B3d, B3f) | não chegou |
+| 5 | Escolha do protótipo entre as 5 opções (fim de D2a) | não chegou |
+| 6 | Conta e serviço no Cloud Run (B4) | não chegou |
+| 7 | Aprovação de `doc/DESIGN.md` (D2b) | não chegou |
+| 8 | Resultado da prova técnica e escolha dos fornecedores (fim da onda 3) | não chegou |
+| 9 | Projeto de produção e fornecedor de e-mail em produção (B8), e login com Google (B6) | não chegou |
+| 10 | Aprovação dos itens de segurança da baseline (C5) | não chegou |
+| 11 | Fim da etapa 1, versão 0.1.0 (M-0.1.0) | não chegou |
+| 12 | Notas fiscais, rótulos, fotos de hodômetro e áudios reais (antes de F2-04a e de F2-05) | não chegou |
+| 13 | Fim da etapa 2, versão 0.2.0 (M-0.2.0) | não chegou |
+| 14 | Plano de lançamento e testadores do período fechado (antes de F3-01) | não chegou |
+| 15 | Aprovação do material da oficina (F3-08) | não chegou |
+| 16 | Fim da etapa 3, versão 0.3.0 (M-0.3.0) | não chegou |
+| 17 | Início do teste fechado (T-01) | não chegou |
+| 18 | Contas de desenvolvedor do Google e da Apple (L-02a) | não chegou |
+| 19 | Fim do teste fechado: sinal de hábito e premissas (T-02) | não chegou |
+| 20 | Fichas das lojas (L-02b); termos, política e domínio (L-06) | não chegou |
+| 21 | Simulação de custo, cota, armazenamento e preço; ligar `plan_enforced` em produção (L-03) | não chegou |
+| 22 | Produtos de cobrança e contratos nas lojas (L-04) | não chegou |
+| 23 | Publicação da 1.0.0 nas lojas e divulgação (M-1.0.0) | não chegou |
+
+## Registro
+
+- 01/12/2026: arquivo criado. Nenhuma tarefa delegada. A pasta ainda não é um repositório git; isso é entrega de B1.
+- 01/12/2026: o responsável liberou o ponto de parada 1 (o agente cria o repositório privado na conta já logada). QA aberto (Opus 5.5, esforço alto). B1 delegada (Fable 5.2, esforço alto), ramo `feature/GIT-08-repositorio`.
+- 01/12/2026: o responsável mandou trocar o modelo da B1 para um mais barato. Painel em Fable fechado antes de criar qualquer coisa (pasta sem git, nada no GitHub); B1 delegada de novo em Sonnet 5.5, esforço alto. Regra dada pelo responsável: tarefa simples vai para modelo mais barato.
+- 01/12/2026: B1 parou. Repositório privado `diariodabruta` criado, com um commit inicial vazio no `main`; o GitHub recusou a proteção do ramo em repositório privado na conta gratuita (erro 403). O responsável escolheu tornar o repositório público. B1 retomada no painel pane-868 (mesma sessão do agente, Sonnet 5.5).
+- 01/12/2026: QA reprovou a B1 pela primeira vez (commit local 6160885). Motivo: `.secretlintrc.json` não é JSON válido e os três padrões próprios de segredo ficam deformados (senha com espaço passa; falso positivo de JWT). O resto do "Pronto quando" passou, inclusive a recusa de envio direto ao `main`. Decisões do orquestrador repassadas ao agente: detectar também chave de API do Google; pasta `scripts/` na raiz aceita só para ferramenta da esteira, com registro em `doc/decisoes.md`, a confirmar com o responsável na integração.

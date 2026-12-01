@@ -1,0 +1,17 @@
+packages:
+  - apps/*
+  - packages/*
+  - e2e
+
+# Expo e React Native funcionam de forma confiável com node_modules plano.
+nodeLinker: hoisted
+
+# Versões fixadas em B1 (doc/decisoes.md). Os pacotes usam "catalog:".
+catalog:
+  expo: 58.1.0
+  react: 19.3.0
+  react-dom: 19.3.0
+  react-native: 0.88.1
+  typescript: 6.0.3
+  vitest: 5.1.2
+  "@secretlint/node": 14.1.0

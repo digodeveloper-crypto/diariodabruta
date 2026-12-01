@@ -1,0 +1,51 @@
+# Dependências e gerados
+node_modules/
+.pnpm-store/
+dist/
+build/
+coverage/
+.expo/
+.expo-shared/
+web-build/
+.turbo/
+*.tsbuildinfo
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Segredos e credenciais (GIT-08). Só os modelos .example entram.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+supabase/.temp/
+supabase/.branches/
+
+# Rascunhos e ambiente dos agentes (GIT-08): nunca entram.
+.overclock-app/
+.claude/
+scratch/
+tmp/
+*.tmp
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

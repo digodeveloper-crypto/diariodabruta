@@ -1,0 +1,30 @@
+{
+  "name": "diariodabruta",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Diário da Bruta: manutenção e upgrades para veículos 4x4.",
+  "packageManager": "pnpm@12.25.1",
+  "engines": {
+    "node": ">=24.3.0 <25",
+    "pnpm": ">=12.25.1 <13"
+  },
+  "scripts": {
+    "prepare": "node scripts/setup-hooks.mjs",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "test:core": "vitest run --passWithNoTests --project @diariodabruta/core",
+    "test:content": "vitest run --passWithNoTests --project @diariodabruta/content",
+    "test:texts": "vitest run --passWithNoTests --project @diariodabruta/texts",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "layout": "node scripts/check-layout.mjs",
+    "secrets": "node scripts/check-secrets.mjs --all",
+    "secrets:staged": "node scripts/check-secrets.mjs --staged",
+    "secrets:selftest": "node scripts/selftest-secrets.mjs",
+    "check": "pnpm run layout && pnpm run secrets && pnpm run typecheck && pnpm run test"
+  },
+  "devDependencies": {
+    "@secretlint/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
