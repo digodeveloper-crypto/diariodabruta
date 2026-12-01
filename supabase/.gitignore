@@ -1,0 +1,6 @@
+# Segredos do ambiente local, gerados por `pnpm local:up`. Nunca entram no git.
+.env
+signing_keys.json
+# Estado da CLI do Supabase.
+.temp/
+.branches/

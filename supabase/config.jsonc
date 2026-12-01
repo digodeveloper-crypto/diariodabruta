@@ -1,0 +1,107 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // Ambiente local do Diário da Bruta. Sobe com `pnpm local:up` (decisões em doc/decisoes.md, a partir da D-014).
+  // Nenhum segredo aqui: o que é secreto vem de supabase/.env, que fica fora do git e é
+  // gerado na primeira subida. As portas também vêm de lá, para duas cópias de trabalho
+  // poderem ter ambientes separados na mesma máquina.
+  "project_id": "env(DDB_PROJECT_ID)",
+
+  "api": {
+    "enabled": true,
+    "port": "env(DDB_API_PORT)",
+    "schemas": ["public"],
+    "extra_search_path": ["public", "extensions"],
+    "max_rows": 1000,
+    // Tabela nova não fica acessível pela API sem permissão escrita na migração (DEF-01).
+    "auto_expose_new_tables": false
+  },
+
+  "db": {
+    "port": "env(DDB_DB_PORT)",
+    "shadow_port": "env(DDB_SHADOW_PORT)",
+    "major_version": 17,
+    "pooler": {
+      "enabled": false
+    },
+    "migrations": {
+      "enabled": true
+    },
+    // Os dados de teste entram pela API de autenticação (e2e/seed), não por arquivo SQL.
+    "seed": {
+      "enabled": false
+    }
+  },
+
+  // O app não usa o canal de tempo real do Supabase: quem entrega dados é a sincronização.
+  "realtime": {
+    "enabled": false
+  },
+
+  // Sem painel: o banco só muda por migração versionada (DEF-09).
+  "studio": {
+    "enabled": false
+  },
+
+  // Captura os e-mails enviados pelo ambiente local (spec, seção 13).
+  "local_smtp": {
+    "enabled": true,
+    "port": "env(DDB_MAIL_PORT)"
+  },
+
+  "storage": {
+    "enabled": true,
+    "file_size_limit": "50MiB",
+    "s3_protocol": {
+      "enabled": false
+    },
+    "analytics": {
+      "enabled": false
+    },
+    "vector": {
+      "enabled": false
+    }
+  },
+
+  "auth": {
+    "enabled": true,
+    "site_url": "http://127.0.0.1:3000",
+    "additional_redirect_urls": [],
+    "jwt_expiry": 3600,
+    // Segredos próprios desta máquina, no lugar das chaves de demonstração da CLI,
+    // que são iguais em toda instalação. As chaves `anon` e `service_role` saem de `jwt_secret`.
+    "jwt_secret": "env(DDB_JWT_SECRET)",
+    "publishable_key": "env(DDB_PUBLISHABLE_KEY)",
+    "secret_key": "env(DDB_SECRET_KEY)",
+    // Chave que assina as sessões. Gerada na primeira subida, fora do git.
+    "signing_keys_path": "./signing_keys.json",
+    "enable_refresh_token_rotation": true,
+    "refresh_token_reuse_interval": 10,
+    "enable_signup": true,
+    "enable_anonymous_sign_ins": false,
+    "enable_manual_linking": false,
+    "email": {
+      "enabled": true,
+      // Troca de e-mail confirmada nos dois endereços (GAR-17).
+      "double_confirm_changes": true,
+      "enable_confirmations": true,
+      "secure_password_change": false,
+      "max_frequency": "1s",
+      "otp_length": 6,
+      "otp_expiry": 3600
+    },
+    "sms": {
+      "enabled": false
+    }
+  },
+
+  "edge_runtime": {
+    "enabled": true,
+    "policy": "per_worker",
+    "inspector_port": "env(DDB_INSPECTOR_PORT)",
+    "deno_version": 2
+  },
+
+  "analytics": {
+    "enabled": false
+  }
+}
