@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recomendação da Cinema · Diário da Bruta</title>
+<link rel="stylesheet" href="../identidade/fontes/archivo/fonte.css">
+<link rel="stylesheet" href="comum/base.css">
+<style>
+  .rc-aviso { border-left: 5px solid #1b1b1b; background: #fff; padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 14px 0; }
+  .rc-tabela { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 760px; }
+  .rc-tabela th, .rc-tabela td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--pg-linha); vertical-align: top; }
+  .rc-tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--pg-suave); }
+  .rc-tabela tbody th { white-space: nowrap; }
+  .rc-tabela tbody th a { text-decoration: none; }
+  .rc-tabela tbody th a:hover { text-decoration: underline; }
+  .rc-rolagem { overflow-x: auto; }
+  .rc-escolha { border: 2px solid #1b1b1b; }
+  .rc-escolha h2 { font-size: 22px; }
+  .rc-lista li { margin: 0 0 8px; }
+  .rc-rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; }
+  .rc-rodape a { text-decoration: none; padding: 10px 14px; border: 1px solid var(--pg-linha); border-radius: 8px; background: #fff; }
+</style>
+</head>
+<body>
+<nav class="pt-topo" aria-label="Entrega"><a class="pt-topo-titulo" href="index.html">Diário da Bruta · 5 protótipos</a><span class="pt-topo-onde">Recomendação da Cinema</span><span class="pt-topo-mais"><a href="index.html">Os 5 protótipos</a><a href="comparacao.html">Comparação</a><a href="avaliacao.html">Avaliação</a></span></nav>
+<main class="pt-conteudo">
+  <h1>Recomendação da Cinema</h1>
+  <p class="rc-aviso"><b>Abra esta página por último.</b> Ela é a opinião da Cinema, não a decisão. Se ainda não testou os cinco e preencheu a folha de avaliação, faça isso antes: a escolha é sua.</p>
+
+  <section class="pt-secao">
+    <h2>O que cada um faz melhor, e onde arrisca</h2>
+    <div class="rc-rolagem"><table class="rc-tabela">
+      <thead><tr><th>Protótipo</th><th>Faz melhor</th><th>Arrisca</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="p1-painel.html#t04">1. Painel</a></th>
+          <td>Responde "o que vence?" num olhar: hodômetro grande, a luz do filtro de ar acesa, o óleo do motor no fim do arco. É o mais forte em lembrete, em sol e em uma mão; a ação de lançar fica no polegar em todas as abas.</td>
+          <td>Painel só cabe três mostradores; com mais itens vencendo, o resto vira lista. O arco do óleo é ilustrativo: mostra "no fim do intervalo", sem número que o app não tenha.</td></tr>
+        <tr><th scope="row"><a href="p2-diario.html#t04">2. Diário</a></th>
+          <td>É o que mais combina com o nome. "Escreva a próxima linha" deixa claro como se lança, e o histórico, lido como páginas, é o mais agradável de rever.</td>
+          <td>Os avisos viram bilhetes na página: chamam menos atenção que no Painel. A linha de escrever fica no alto, longe do polegar; o lápis embaixo resolve, mas são dois caminhos para a mesma coisa.</td></tr>
+        <tr><th scope="row"><a href="p3-o-carro.html#t04">3. O carro</a></th>
+          <td>O mais marcante e o melhor para "achar": tocar na caçamba e chegar no fusível é imediato. O carro aceso no componente ajuda a entender a ficha, o mapa elétrico e a revisão.</td>
+          <td>O veículo nasce com mais de 20 componentes (GAR-05); no desenho cabem 7. Os pontos tocáveis são menores que os botões dos outros, o que pesa com dedo sujo. Depende de a lista embaixo do carro ser bem usada.</td></tr>
+        <tr><th scope="row"><a href="p4-conversa.html#t04">4. Conversa</a></th>
+          <td>A caixa única é a melhor porta para foto, voz e texto (a persona Carla). A Bruta em cartões com dois botões é o uso mais vivo da voz, e o cadastro em perguntas é o mais leve.</td>
+          <td>A voz só pode aparecer nas telas 4, 14 e 16; fora delas a conversa vira um fio neutro, e essa troca de tom pode soar estranha. Para quem lança à mão, como o Rafael, o fio é mais lento de ler que uma ficha.</td></tr>
+        <tr><th scope="row"><a href="p5-trilha.html#t04">5. Trilha</a> <small>(proposta livre)</small></th>
+          <td>Leva a identidade escolhida para a organização: tudo em km, como quem tem 4x4 pensa. "Você está aqui" com o que vem pela frente e o que ficou para trás é a leitura mais original, e a barra de saída e volta no checklist é a melhor dos cinco.</td>
+          <td>O que não tem km (primeiro uso, nota sem km) fica "fora do rastro", e no começo isso é quase tudo. Lembretes por data não têm lugar natural numa régua de km.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="pt-legenda">As páginas para terceiros (20, 21 e 22) se parecem mais entre si de propósito: tom neutro, sem a voz do carro, com o mesmo cuidado de documento. A diferença entre os cinco está no app.</p>
+  </section>
+
+  <section class="pt-secao rc-escolha">
+    <h2>A Cinema recomenda o 1, Painel</h2>
+    <p>O PRD põe organização e lembrete em primeiro lugar (princípio 1) e pede uso na rua, no sol, com uma mão (PLT-13). O Painel é o que melhor atende essas duas coisas: abre e já diz o que vence, com estado em palavra e ícone, números grandes e a ação principal no polegar. Também é o que menos depende do dado que o carro ainda não tem: com três registros ou com trezentos, o painel continua legível.</p>
+    <p>Se escolher o Painel, a Cinema sugere levar três ideias dos outros para o <code>doc/DESIGN.md</code>, sem mudar a organização:</p>
+    <ul class="rc-lista">
+      <li><b>Do 3, O carro:</b> o mini-carro aceso no componente, nas telas de ficha, componente e mapa elétrico, para achar o fusível mais rápido.</li>
+      <li><b>Do 5, Trilha:</b> a barra de saída e volta no checklist, mostrando onde cada vencimento cai na viagem.</li>
+      <li><b>Do 4, Conversa:</b> a caixa única de foto, voz e texto como primeira tela do lançar.</li>
+    </ul>
+    <p>Segunda opção: o 3, O carro, se o mais importante for o app ser marcante e reconhecível nos vídeos do Sol 4x4. Nesse caso, a lista do que vence embaixo do carro precisa ganhar peso.</p>
+  </section>
+
+  <section class="pt-secao">
+    <h2>O que vale para qualquer escolha</h2>
+    <ul class="rc-lista">
+      <li>O ícone escuro perde a borda no fundo escuro (ponto fraco da direção 01). Nos protótipos, isso foi resolvido na aplicação, com um contorno fino cinza no modo escuro, sem mexer na identidade.</li>
+      <li>No modo claro, o botão principal é grafite com o fio laranja (contraste 17:1), porque o laranja de ação da paleta dá 5,7:1 e a PLT-13 pede 7:1. O laranja-sinal continua sendo a ação no modo escuro.</li>
+      <li>Os pontos marcados "para você decidir" na página inicial (intervalo do diferencial, preços, checklist, texto de limite e a nota de 28/11) valem igual para os cinco.</li>
+    </ul>
+  </section>
+
+  <footer class="rc-rodape"><a href="avaliacao.html">← Folha de avaliação</a><a href="index.html">Os 5 protótipos</a></footer>
+</main>
+</body>
+</html>

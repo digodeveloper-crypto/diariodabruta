@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 protótipos · Diário da Bruta</title>
+<link rel="stylesheet" href="../identidade/fontes/archivo/fonte.css">
+<link rel="stylesheet" href="../identidade/d01/estilo.css">
+<link rel="stylesheet" href="comum/base.css">
+<link rel="stylesheet" href="p1/estilo.css">
+<link rel="stylesheet" href="p2/estilo.css">
+<link rel="stylesheet" href="p3/estilo.css">
+<link rel="stylesheet" href="p4/estilo.css">
+<link rel="stylesheet" href="p5/estilo.css">
+<script src="../identidade/comum/identidade.js"></script>
+<script src="../identidade/d01/marca.js"></script>
+<script src="comum/dados.js"></script>
+<script src="comum/icones.js"></script>
+<script src="comum/prototipo.js"></script>
+<script src="p1/telas.js"></script>
+<script src="p2/telas.js"></script>
+<script src="p3/telas.js"></script>
+<script src="p4/telas.js"></script>
+<script src="p5/telas.js"></script>
+<style>
+  .ix-grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); list-style: none; padding: 0; margin: 16px 0 0; }
+  .ix-cartao { display: flex; flex-direction: column; background: var(--pg-papel); border: 1px solid var(--pg-linha); border-radius: 10px; overflow: hidden; height: 100%; }
+  .ix-arte { display: flex; justify-content: center; padding: 14px 8px; background: #dcdad5; }
+  .ix-texto { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .ix-texto h2 { margin: 0; font-size: 19px; }
+  .ix-texto p { margin: 0; font-size: 14px; color: var(--pg-suave); }
+  .ix-abrir { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 8px; background: #1b1b1b; color: #fff; text-decoration: none; font-weight: 700; }
+  .ix-abrir:focus-visible { outline: 3px solid #2f5d8a; outline-offset: 2px; }
+  .ix-falta { padding: 40px 10px; text-align: center; color: var(--pg-suave); font-size: 14px; }
+  .ix-como { margin: 0; padding-left: 20px; }
+  .ix-como li { margin: 0 0 6px; }
+  .ix-pontos li { margin: 0 0 8px; }
+  .ix-tabela { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+  .ix-tabela th, .ix-tabela td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--pg-linha); vertical-align: top; }
+  .ix-tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--pg-suave); }
+  .ix-rolagem { overflow-x: auto; }
+  .ix-rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--pg-linha); }
+  .ix-rodape a { text-decoration: none; padding: 10px 14px; border: 1px solid var(--pg-linha); border-radius: 8px; background: #fff; }
+</style>
+</head>
+<body class="d01">
+<nav class="pt-topo" aria-label="Entrega"><a class="pt-topo-titulo" href="index.html">Diário da Bruta · 5 protótipos</a><span class="pt-topo-mais"><a href="comparacao.html">Comparação</a><a href="avaliacao.html">Avaliação</a></span></nav>
+<main class="pt-conteudo">
+  <h1>5 protótipos navegáveis</h1>
+  <p class="pt-intro">As mesmas 22 telas, os mesmos três estados e os mesmos dados, na identidade escolhida (direção 01, Rastro). O que muda entre eles é a organização do app e a sensação de uso. A escolha é sua; esta página não traz nota nem recomendação.</p>
+
+  <ul class="ix-grade" id="grade"></ul>
+
+  <section class="pt-secao">
+    <h2>Como usar</h2>
+    <ol class="ix-como">
+      <li>Abra um protótipo. Ele mostra um celular de 360 por 800. Toque nos botões da tela como se fosse o app: cada toque leva à tela seguinte.</li>
+      <li>Ao lado do celular fica o índice das 22 telas e dos 3 estados (garagem vazia, sem sinal, erro de leitura de foto). Dá para pular direto para qualquer uma.</li>
+      <li>"Modo" troca entre claro e escuro. "Largura" mostra as telas 20, 21 e 22 em tamanho de computador.</li>
+      <li>"Lançar em até 4 toques": o botão guia o caminho, contornando em laranja o próximo toque, e o contador soma os toques desde a tela inicial.</li>
+      <li>No celular de verdade, abra o arquivo no navegador e vire a tela na horizontal se o índice atrapalhar.</li>
+    </ol>
+  </section>
+
+  <section class="pt-secao">
+    <h2>Pontos para você decidir</h2>
+    <p class="pt-legenda">Os cinco tratam estes pontos do mesmo jeito, para nada inventado entrar no protótipo.</p>
+    <ul class="ix-pontos" id="pontos"></ul>
+  </section>
+
+  <section class="pt-secao">
+    <h2>Os dados, iguais nos cinco</h2>
+    <div class="ix-rolagem"><table class="ix-tabela" id="dados"></table></div>
+  </section>
+
+  <footer class="ix-rodape">
+    <a href="comparacao.html">Comparação: a mesma tela nos 5 →</a>
+    <a href="avaliacao.html">Folha de avaliação →</a>
+    <a href="recomendacao.html">Recomendação da Cinema (abra por último) →</a>
+  </footer>
+</main>
+<script>
+(function () {
+  Proto.montarSprite();
+  var D = Proto.D;
+  var html = '';
+  Proto.LISTA.forEach(function (x) {
+    var p = Proto.registro[x.id];
+    html += '<li><article class="ix-cartao"><div class="ix-arte" data-p="' + x.id + '"></div><div class="ix-texto"><h2>' + x.numero + '. ' + Proto.esc(x.nome) + '</h2>' +
+      '<p>' + Proto.esc((p && p.ideia) || '') + '</p><a class="ix-abrir" href="' + x.arquivo + '#t04">Abrir o protótipo ' + x.numero + '</a></div></article></li>';
+  });
+  document.getElementById('grade').innerHTML = html;
+  document.querySelectorAll('[data-p]').forEach(function (n) {
+    var id = n.getAttribute('data-p'), p = Proto.registro[id];
+    if (!p || !p.telas) { n.innerHTML = '<p class="ix-falta">Protótipo ainda não carregado.</p>'; return; }
+    try { n.appendChild(Proto.moldura(id, 't04', { escala: 0.5 })); }
+    catch (e) { n.innerHTML = '<p class="ix-falta">Erro ao desenhar: ' + Proto.esc(e.message) + '</p>'; }
+  });
+  document.getElementById('pontos').innerHTML = D.pontosResponsavel.map(function (t) { return '<li>' + Proto.esc(t) + '</li>'; }).join('');
+  var v = D.veiculo, u = D.ultimoRegistro;
+  var linhas = [
+    ['Dono', D.dono.nome], ['Veículo', v.tipo + ', ' + v.ano + ', ' + v.combustivel.toLowerCase() + ' · marca e modelo "' + v.marca + '"'], ['Apelido', v.apelido], ['Placa', v.placa],
+    ['Km atual', v.km + ' km, estimado'], ['Upgrades', D.upgrades.map(function (x) { return x.nome; }).join('; ')],
+    ['Último registro', u.item + ', ' + u.viscosidade + ' ' + u.especificacao + ', em ' + u.data + ', com ' + u.km + ' km'],
+    ['Vence em breve', 'Óleo do motor, em 600 km'], ['Vencido', 'Filtro de ar'], ['Sem registro', 'Óleo da caixa de transferência'],
+    ['Tomada 12V', D.tomada.local + '; ' + D.tomada.origem.toLowerCase() + '; fusível de ' + D.tomada.fusivel + ' ' + D.tomada.fusivelLocal.toLowerCase()],
+    ['Nota fiscal', 'Oficina "' + D.nota.oficina + '", ' + D.nota.data + ': óleo do motor e filtro de óleo'],
+    ['Viagem', D.viagem.distancia + ' km, ' + D.viagem.dias + ' dias, lama e travessia de água'], ['Convidada', D.convidada.nome], ['Comprador', D.comprador.nome]
+  ];
+  document.getElementById('dados').innerHTML = '<thead><tr><th>Dado</th><th>Valor</th></tr></thead><tbody>' + linhas.map(function (l) { return '<tr><th scope="row">' + l[0] + '</th><td>' + Proto.esc(l[1]) + '</td></tr>'; }).join('') + '</tbody>';
+})();
+</script>
+</body>
+</html>
