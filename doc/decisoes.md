@@ -219,3 +219,24 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
   11. Campo opcional pode faltar ou vir nulo.
 - **Outras escolhas de desenho da C1:** linhas do dicionário aceitam `status` e `merged_into` opcionais, e só linhas ativas pontuam na busca; os números da seção 5.3 (1000, 800, 600 e 400 pontos; bônus de 50 e de 30; 180 dias; 5 letras) ficam como regra fixa em `packages/core`, não como premissa em configuração.
 - **Se o responsável decidir diferente em algum ponto:** a mudança entra por uma tarefa nova, com teste, e este registro ganha a decisão final.
+
+## D-027. Lista de frases de teste: o agente escreve as 200 e o item esperado é um código provisório (C3; BAS-11)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** o BAS-11 diz que parte das frases vem do responsável e dos comentários do perfil dele, e o agente da C3 não tem esse material. Além disso, cada frase aponta um item esperado, e os itens da baseline só nascem nas ondas 2 e 3.
+- **Decisão:** (1) o agente da C3 escreve as 200 frases; o responsável troca ou acrescenta as dele, e as dos comentários, na revisão da lista (ponto de parada da onda 1). (2) O item esperado é escrito como código provisório no formato da spec, tirado do nome do item, sem consultar a baseline. Quando a baseline existir, os códigos são conciliados com os reais por alguém que não montou a baseline, e o responsável revê.
+- **Alternativas apresentadas:** esperar um arquivo de frases do responsável; esperar ele reunir os comentários; deixar o item esperado para depois da baseline, com a C3 aberta até a onda 3.
+
+## D-028. Nome da pessoa no cadastro por e-mail: a tela de cadastro pede o nome (B2, B6; DEF-01)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** a spec diz que `profile.display_name` vem do login, mas não diz o que gravar quando o cadastro é por e-mail e senha, sem nome. A B2 gravou vazio, como provisório (D-018).
+- **Decisão:** a tela de cadastro por e-mail pede o nome. O banco continua aceitando o nome vazio só até essa tela existir (B6, onda 5). Nenhuma parte do e-mail vira nome.
+- **Alternativas apresentadas:** usar a parte do e-mail antes do arroba; deixar vazio até a pessoa preencher no perfil.
+- **Efeito:** nada muda no que a B2 integrou. A regra entra no texto da tarefa B6 quando ela for delegada.
+
+## D-029. Os onze padrões da D-026 passam a valer (C1)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **Decisão:** os onze padrões listados na D-026 deixam de ser provisórios e passam a valer como estão. Se algum incomodar no uso real, muda por tarefa nova, com teste.
+- **Alternativas apresentadas:** rever um por um agora; manter como provisórios até o fim da prova técnica.
