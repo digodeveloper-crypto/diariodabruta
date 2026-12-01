@@ -8,11 +8,11 @@ Criado em 01/12/2026, a partir do split, com todas as tarefas como "a fazer".
 
 ## Onde estamos
 
-- Ondas abertas: a 1, só na trilha de design (D1), e a 2, na trilha técnica (exceção das ondas 1 a 3 do split). A trilha técnica da onda 1 está concluída: B2, C1 e C3 integradas.
-- D1 em andamento com a Cinema (painel pane-875), na cópia de trabalho `C:\diariodabruta-wt\D1` (decisão D-012). QA ativo (painel pane-864).
-- A Cinema trabalha com o diretor (pane-875) e 2 designers (pane-877 e pane-878). Falta na onda 1 a escolha da identidade pelo responsável, ao fim da D1.
-- Onda 2, trilha técnica: C2a, B3a e B3b delegadas. Paradas à espera do responsável: B3c (cinco notas fiscais reais e contas e chaves dos fornecedores de IA) e B3e (dois aparelhos Android de verdade). D2a espera a identidade escolhida.
-- Com a Cinema (3 painéis) e as três tarefas técnicas, os 6 painéis estão ocupados.
+- Onda 1: as quatro tarefas estão integradas (D1, B2, C1 e C3). Falta só a escolha da identidade pelo responsável (ponto de parada 2). Onda 2 aberta na trilha técnica (exceção das ondas 1 a 3 do split).
+- QA ativo (painel pane-864).
+- As 10 direções de identidade estão em `doc/identidade/` (entrada: `index.html`). Aguardando o responsável escolher uma; ninguém escolhe por ele.
+- Onda 2, trilha técnica: C2a (painel pane-889), B3a (pane-890) e B3b (pane-891) em andamento. Paradas à espera do responsável: B3c (cinco notas fiscais reais e contas e chaves dos fornecedores de IA) e B3e (dois aparelhos Android de verdade). D2a espera a identidade escolhida.
+- Painéis de tarefa abertos: 3, dentro do limite de 6. Os da Cinema foram fechados.
 - O repositório é público, por decisão do responsável, para a proteção do ramo principal funcionar na conta gratuita.
 
 ## Tarefas
@@ -20,7 +20,7 @@ Criado em 01/12/2026, a partir do split, com todas as tarefas como "a fazer".
 | Onda | Tarefa | Nome | Ramo | Estado | Observação |
 | --- | --- | --- | --- | --- | --- |
 | 0 | B1 | Repositório e esteira local | `feature/GIT-08-repositorio` | integrada | Aprovada pelo QA em 01/12/2026, na 2ª entrega. No `main` como `ac8a66e` (pull request 1, entrada por rebase). Agente: Sonnet 5.5, esforço alto. Repositório público por decisão do responsável. |
-| 1 | D1 | Pedido 1 da Cinema: 10 direções de identidade | `feature/DSG-03-identidade` | em andamento | Delegada em 01/12/2026, depois das respostas do responsável (D-023): entrega em `doc/identidade/`; a Cinema é um diretor de design (painel pane-875, Opus 5.5, esforço alto) com até 2 designers. |
+| 1 | D1 | Pedido 1 da Cinema: 10 direções de identidade | `feature/DSG-03-identidade` | integrada | Aprovada pelo QA em 01/12/2026, na 2ª entrega. No `main` como `b9805e1` (pull request 9, entrada por rebase). Cinema: diretor de design em Opus 5.5, esforço alto, com 2 designers (D-023). Entrega em `doc/identidade/`. Falta o responsável escolher uma direção e a escolha ser registrada em `doc/decisoes.md`. |
 | 1 | B2 | Supabase e sincronização locais, com a primeira tabela | `feature/DEF-01-servidor-local` | integrada | Aprovada pelo QA em 01/12/2026, na 1ª entrega. No `main` como `d342f26` (pull request 3, entrada por rebase). Agente: Fable 5.2, esforço alto (servidor e segurança). Decisões D-014 a D-022. O nome vazio no cadastro sem nome foi resolvido pelo responsável na D-028: a tela de cadastro pede o nome (B6). |
 | 1 | C1 | Esquemas da baseline, normalização e busca | `feature/BAS-05-esquemas-normalizacao` | integrada | Aprovada pelo QA em 01/12/2026, na 1ª entrega. No `main` como `5a2697e` (pull request 4, entrada por rebase, depois de trazida para cima da B2 sem mudança em `packages/`). Agente: Fable 5.2, esforço alto (regras de cálculo). Decisões D-025 e D-026; os onze padrões da D-026 foram aceitos pelo responsável (D-029). |
 | 1 | C3 | Lista de 200 frases de teste da baseline | `feature/BAS-11-frases-de-teste` | integrada | Aprovada pelo QA em 01/12/2026, na 2ª entrega. Revisada pelo responsável em 01/12/2026: lista aprovada como está. No `main` como `2de4e16` (pull request 7, entrada por rebase). Agente: Sonnet 5.5, esforço alto; não faz C2a, C2b nem C4. Os códigos de item esperado são provisórios (D-027), a conciliar com a baseline. |
@@ -107,7 +107,7 @@ Só o responsável libera. A lista e a ordem são as do split.
 | Nº | Ponto de parada | Estado |
 | --- | --- | --- |
 | 1 | Criação do repositório no GitHub e proteção do ramo principal (B1) | liberado em 01/12/2026: o agente cria o repositório privado `diariodabruta` na conta já logada; se a proteção não puder ser aplicada, para e o responsável decide. A conta gratuita recusou a proteção em repositório privado (erro 403); em 01/12/2026 o responsável decidiu tornar o repositório público |
-| 2 | Escolha da identidade entre as 10 direções (fim de D1) | não chegou |
+| 2 | Escolha da identidade entre as 10 direções (fim de D1) | chegou em 01/12/2026: aguarda a escolha do responsável |
 | 3 | Revisão da lista de frases de teste (C3) | liberado em 01/12/2026: o responsável revisou a lista e aprovou como está; os 11 termos que não aparecem escritos na frase ficam mantidos |
 | 4 | Cinco notas fiscais reais e contas e chaves dos fornecedores de IA e de e-mail (B3c, B3d, B3f) | aguarda o responsável desde 01/12/2026, quando a onda 2 abriu na trilha técnica. A B3c está parada por isso |
 | 5 | Escolha do protótipo entre as 5 opções (fim de D2a) | não chegou |
@@ -155,3 +155,8 @@ Só o responsável libera. A lista e a ordem são as do split.
 - 01/12/2026: revisão da lista de frases pelo responsável (ponto de parada 3, e parte do "Pronto quando" da C3): lista aprovada como está, com os 11 termos mantidos. As frases dele e dos comentários do perfil podem entrar depois, por tarefa nova, antes da C4.
 - 01/12/2026: C3 integrada. Ramo trazido para cima do `main` sem mudança no arquivo; `pnpm check` passou. Pull request 7, entrada por rebase; no `main` como `2de4e16`. Nenhuma esteira do GitHub rodou. Painel pane-874 fechado, cópia de trabalho e ramos apagados. Trilha técnica da onda 1 concluída.
 - 01/12/2026: trilha técnica da onda 2 aberta, sem esperar a escolha da identidade (exceção das ondas 1 a 3). C2a, B3a e B3b delegadas, as três em Fable 5.2 com esforço alto, como o split pede. B3c e B3e paradas, à espera de material do responsável. D2a espera a identidade. Decisão D-030 do orquestrador: como as provas sobem e ficam guardadas, faixas de números de decisão, emuladores e vagas.
+- 01/12/2026: o responsável respondeu sobre o Cloud Run da B3a: ele já tem conta do Google Cloud e faz o login na máquina quando a prova chegar à medição. O agente segue com a parte local e avisa antes.
+- 01/12/2026: resposta do orquestrador à B3a: dependência nova pode mexer no catálogo, no arquivo de travas e num comando `pnpm test:s` da raiz, só no que ela pede; o commit que sobe tem de passar sozinho em `pnpm install --frozen-lockfile` e `pnpm check`.
+- 01/12/2026: QA reprovou a D1 pela primeira vez: os ícones "genéricos" do celular simulado copiavam os ícones nativos de um sistema de celular conhecido. Redesenhados do zero. O QA também apontou duas silhuetas próximas de um jipe conhecido; foram alteradas.
+- 01/12/2026: QA aprovou a D1 na 2ª entrega (painel pane-864): só `doc/identidade/` mudou; abre sem internet, só HTML, CSS, SVG e fontes livres com licença; nenhuma marca; 10 páginas com IDT-01 a IDT-10, comparação, folha de avaliação e recomendação em página separada. Ressalvas: a recomendação da Cinema fica separada e a escolha é do responsável; pontos fracos declarados pela Cinema (ícone da 03 pequeno em 48 px; ícones escuros da 01 e da 09 perdem a borda no fundo escuro); com o repositório público, as direções ficam visíveis a qualquer pessoa.
+- 01/12/2026: D1 integrada. Ramo trazido para cima do `main` sem mudança em `doc/identidade/`; `pnpm check` passou. Pull request 9, entrada por rebase; no `main` como `b9805e1`. Nenhuma esteira do GitHub rodou. Painéis pane-875, pane-877 e pane-878 fechados, cópia de trabalho e ramos apagados. Ponto de parada 2 aberto: o responsável escolhe a identidade.
