@@ -8,19 +8,20 @@ Criado em 01/12/2026, a partir do split, com todas as tarefas como "a fazer".
 
 ## Onde estamos
 
-- Onda atual: 0 (partida).
-- B1 em andamento (painel pane-868). QA ativo (painel pane-864).
-- Trava aberta: nenhuma. O repositório passa a ser público, por decisão do responsável, para a proteção do ramo principal funcionar na conta gratuita.
+- Onda atual: 1 (identidade, servidor local e início da baseline). A onda 0 está concluída: B1 integrada.
+- B2, C1 e C3 em andamento, cada uma num painel e numa cópia de trabalho própria (`C:\diariodabruta-wt\<tarefa>`, decisão D-012). QA ativo (painel pane-864).
+- Trava aberta: D1 espera o responsável dizer em que pasta a Cinema entrega (o pedido não indica) e qual squad é a Cinema. A trilha técnica segue sem esperar.
+- O repositório é público, por decisão do responsável, para a proteção do ramo principal funcionar na conta gratuita.
 
 ## Tarefas
 
 | Onda | Tarefa | Nome | Ramo | Estado | Observação |
 | --- | --- | --- | --- | --- | --- |
-| 0 | B1 | Repositório e esteira local | `feature/GIT-08-repositorio` | em andamento | Trava liberada em 01/12/2026. Agente: Sonnet 5.5, esforço alto. Repositório público por decisão do responsável. |
-| 1 | D1 | Pedido 1 da Cinema: 10 direções de identidade | `feature/DSG-03-identidade` | a fazer | |
-| 1 | B2 | Supabase e sincronização locais, com a primeira tabela | `feature/DEF-01-servidor-local` | a fazer | |
-| 1 | C1 | Esquemas da baseline, normalização e busca | `feature/BAS-05-esquemas-normalizacao` | a fazer | |
-| 1 | C3 | Lista de 200 frases de teste da baseline | `feature/BAS-11-frases-de-teste` | a fazer | |
+| 0 | B1 | Repositório e esteira local | `feature/GIT-08-repositorio` | integrada | Aprovada pelo QA em 01/12/2026, na 2ª entrega. No `main` como `ac8a66e` (pull request 1, entrada por rebase). Agente: Sonnet 5.5, esforço alto. Repositório público por decisão do responsável. |
+| 1 | D1 | Pedido 1 da Cinema: 10 direções de identidade | `feature/DSG-03-identidade` | parada | Espera o responsável: pasta da entrega (o pedido não indica) e qual squad é a Cinema. |
+| 1 | B2 | Supabase e sincronização locais, com a primeira tabela | `feature/DEF-01-servidor-local` | em andamento | Delegada em 01/12/2026. Agente: Fable 5.2, esforço alto (servidor e segurança). |
+| 1 | C1 | Esquemas da baseline, normalização e busca | `feature/BAS-05-esquemas-normalizacao` | em andamento | Delegada em 01/12/2026. Agente: Fable 5.2, esforço alto (regras de cálculo). |
+| 1 | C3 | Lista de 200 frases de teste da baseline | `feature/BAS-11-frases-de-teste` | em andamento | Delegada em 01/12/2026. Agente: Sonnet 5.5, esforço alto. Este agente não faz C2a, C2b nem C4. |
 | 2 | D2a | Pedido 2 da Cinema: 5 protótipos navegáveis | `feature/DSG-12-prototipos` | a fazer | |
 | 2 | C2a | Baseline, primeira parte: estrutura e amostra de itens | `feature/BAS-01-baseline-estrutura` | a fazer | |
 | 2 | B3a | Prova: registro sem sinal entre Android e web | `feature/PLT-10-prova-sincronizacao` | a fazer | |
@@ -134,3 +135,7 @@ Só o responsável libera. A lista e a ordem são as do split.
 - 01/12/2026: o responsável mandou trocar o modelo da B1 para um mais barato. Painel em Fable fechado antes de criar qualquer coisa (pasta sem git, nada no GitHub); B1 delegada de novo em Sonnet 5.5, esforço alto. Regra dada pelo responsável: tarefa simples vai para modelo mais barato.
 - 01/12/2026: B1 parou. Repositório privado `diariodabruta` criado, com um commit inicial vazio no `main`; o GitHub recusou a proteção do ramo em repositório privado na conta gratuita (erro 403). O responsável escolheu tornar o repositório público. B1 retomada no painel pane-868 (mesma sessão do agente, Sonnet 5.5).
 - 01/12/2026: QA reprovou a B1 pela primeira vez (commit local 6160885). Motivo: `.secretlintrc.json` não é JSON válido e os três padrões próprios de segredo ficam deformados (senha com espaço passa; falso positivo de JWT). O resto do "Pronto quando" passou, inclusive a recusa de envio direto ao `main`. Decisões do orquestrador repassadas ao agente: detectar também chave de API do Google; pasta `scripts/` na raiz aceita só para ferramenta da esteira, com registro em `doc/decisoes.md`, a confirmar com o responsável na integração.
+- 01/12/2026: QA aprovou a B1 na 2ª entrega (painel pane-864), depois de uma reprovação: configuração de segredos corrigida, autoteste com 24 casos, chave do Google coberta. Ressalva do QA: a esteira de versão (`versao.yml`) foi conferida só por leitura, porque só roda em marca de versão.
+- 01/12/2026: B1 integrada. `pnpm check` passou na pasta principal antes do envio; pull request 1, entrada por rebase; no `main` como `ac8a66e`. Nenhuma esteira do GitHub rodou. Ramo remoto e local apagados, painel pane-868 fechado, sem temporários na pasta. Onda 0 concluída.
+- 01/12/2026: decisões do orquestrador registradas em `doc/decisoes.md`: D-012 (uma cópia de trabalho do git por tarefa) e D-013 (este arquivo entra no `main` por pull request próprio do orquestrador).
+- 01/12/2026: onda 1 aberta. B2 (Fable 5.2), C1 (Fable 5.2) e C3 (Sonnet 5.5) delegadas, todas com esforço alto. D1 parada: o pedido da Cinema não indica a pasta da entrega, e o split manda perguntar ao responsável; também falta o responsável dizer qual squad é a Cinema (a única instalada com esse nome é a de site e landing). O Docker Desktop estava instalado e desligado; o orquestrador o abriu para a B2.
