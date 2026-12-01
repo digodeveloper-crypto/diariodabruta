@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Prova B3b",
+    "slug": "ddb-prova-b3b",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "web"],
+    "android": {
+      "package": "test.diariodabruta.provab3b"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-secure-store"]
+  }
+}

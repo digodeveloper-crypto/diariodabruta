@@ -1,0 +1,7 @@
+# Prova B3b: tudo aqui é gerado e não entra no git.
+# Workers do banco na web, copiados de node_modules por `pnpm prova:workers`.
+public/@powersync/
+# Navegadores de teste baixados por `pnpm prova:navegadores` e resultados das medições.
+.navegadores/
+.medicoes/
+expo-env.d.ts
