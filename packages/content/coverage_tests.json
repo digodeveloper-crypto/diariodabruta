@@ -1,0 +1,1202 @@
+[
+  {
+    "phrase": "troquei o óleo do motor",
+    "term": "óleo do motor",
+    "expected_item": "itm_oleo_motor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o oleo do cambio",
+    "term": "oleo do cambio",
+    "expected_item": "itm_oleo_cambio",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o óleo do diferencial",
+    "term": "óleo do diferencial",
+    "expected_item": "itm_oleo_diferencial",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei os amortecedores",
+    "term": "amortecedores",
+    "expected_item": "itm_amortecedor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o terminal de direção",
+    "term": "terminal de direção",
+    "expected_item": "itm_terminal_direcao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as pastilhas de freio",
+    "term": "pastilha de freio",
+    "expected_item": "itm_pastilha_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "fiz o rodizio dos pneus",
+    "term": "rodízio de pneus",
+    "expected_item": "itm_rodizio_pneus",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a bateria",
+    "term": "bateria",
+    "expected_item": "itm_bateria",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o liquido de arrefecimento",
+    "term": "líquido de arrefecimento",
+    "expected_item": "itm_liquido_arrefecimento",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o filtro de combustivel",
+    "term": "filtro de combustível",
+    "expected_item": "itm_filtro_combustivel",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o filtro de ar",
+    "term": "filtro de ar",
+    "expected_item": "itm_filtro_ar_motor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o escapamento",
+    "term": "escapamento",
+    "expected_item": "itm_escapamento",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei protetor de carter",
+    "term": "protetor de cárter",
+    "expected_item": "itm_protetor_carter",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o banco",
+    "term": "banco",
+    "expected_item": "itm_banco",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei guincho",
+    "term": "guincho",
+    "expected_item": "itm_guincho_eletrico",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei geladeira 12v",
+    "term": "geladeira 12v",
+    "expected_item": "itm_geladeira_12v",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o filtro de óleo",
+    "term": "filtro de óleo",
+    "expected_item": "itm_filtro_oleo_motor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o kit de embreagem",
+    "term": "kit de embreagem",
+    "expected_item": "itm_kit_embreagem",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei oleo dif traseiro",
+    "term": "oleo dif traseiro",
+    "expected_item": "itm_oleo_diferencial",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as bieletas da barra",
+    "term": "bieleta",
+    "expected_item": "itm_bieleta_barra_estabilizadora",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o pivô",
+    "term": "pivô",
+    "expected_item": "itm_pivo_suspensao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a pastilha de freo",
+    "term": "pastilha de freo",
+    "expected_item": "itm_pastilha_freio",
+    "reserved": true
+  },
+  {
+    "phrase": "calibrei os pneus",
+    "term": "calibragem",
+    "expected_item": "itm_calibragem_pneus",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a bataria",
+    "term": "bataria",
+    "expected_item": "itm_bateria",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a agua do radiador",
+    "term": "agua do radiador",
+    "expected_item": "itm_liquido_arrefecimento",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o filtro de diesel",
+    "term": "filtro de diesel",
+    "expected_item": "itm_filtro_combustivel",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei snorkel",
+    "term": "snorkel",
+    "expected_item": "itm_snorkel",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o silencioso",
+    "term": "silencioso",
+    "expected_item": "itm_silencioso_escape",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei estribo",
+    "term": "estribo",
+    "expected_item": "itm_estribo_lateral",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei capas de banco",
+    "term": "capa de banco",
+    "expected_item": "itm_capa_banco",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei gincho",
+    "term": "gincho",
+    "expected_item": "itm_guincho_eletrico",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei tenda de teto",
+    "term": "tenda de teto",
+    "expected_item": "itm_tenda_teto",
+    "reserved": false
+  },
+  {
+    "phrase": "fiz a troca da correia dentada",
+    "term": "correia dentada",
+    "expected_item": "itm_correia_dentada",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o atuador da embreagem",
+    "term": "atuador da embreagem",
+    "expected_item": "itm_atuador_embreagem",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o oleo do difrencial dianteiro",
+    "term": "óleo do difrencial",
+    "expected_item": "itm_oleo_diferencial",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei as buchas da bandeja",
+    "term": "bucha da bandeja",
+    "expected_item": "itm_bucha_bandeja",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a barra de direção",
+    "term": "barra de direção",
+    "expected_item": "itm_barra_direcao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei os discos de freio",
+    "term": "disco de freio",
+    "expected_item": "itm_disco_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei os pneus",
+    "term": "pneus",
+    "expected_item": "itm_pneu",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei bateria auxiliar",
+    "term": "bateria auxiliar",
+    "expected_item": "itm_bateria_auxiliar",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o radiador",
+    "term": "radiador",
+    "expected_item": "itm_radiador",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a bomba de combustivel",
+    "term": "bomba de combustível",
+    "expected_item": "itm_bomba_combustivel",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o filtro de ar do motor",
+    "term": "filtro de ar do motor",
+    "expected_item": "itm_filtro_ar_motor",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o catalisador",
+    "term": "catalisador",
+    "expected_item": "itm_catalisador",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei o santo antonio",
+    "term": "santo antônio",
+    "expected_item": "itm_santo_antonio",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei tapete de borracha",
+    "term": "tapete de borracha",
+    "expected_item": "itm_tapete_veiculo",
+    "reserved": true
+  },
+  {
+    "phrase": "comprei uma cinta de recuperacao",
+    "term": "cinta de recuperação",
+    "expected_item": "itm_cinta_recuperacao",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei toldo",
+    "term": "toldo",
+    "expected_item": "itm_toldo_lateral",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei as velas hj",
+    "term": "velas",
+    "expected_item": "itm_vela_ignicao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o oleo da caixa de transferencia",
+    "term": "oleo da caixa de transferencia",
+    "expected_item": "itm_oleo_caixa_transferencia",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei trava de diferencial",
+    "term": "trava de diferencial",
+    "expected_item": "itm_trava_diferencial",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei kit lift de 5cm",
+    "term": "kit lift",
+    "expected_item": "itm_kit_suspensao_elevada",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a caixa de direção",
+    "term": "caixa de direção",
+    "expected_item": "itm_caixa_direcao",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o fluido de freio",
+    "term": "fluido de freio",
+    "expected_item": "itm_fluido_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "fiz o alinhamento",
+    "term": "alinhamento",
+    "expected_item": "itm_alinhamento",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o alternador",
+    "term": "alternador",
+    "expected_item": "itm_alternador",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a bomba dagua",
+    "term": "bomba dagua",
+    "expected_item": "itm_bomba_agua",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei os bicos injetores",
+    "term": "bico injetor",
+    "expected_item": "itm_bico_injetor",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei filtro de ar esportivo",
+    "term": "filtro de ar esportivo",
+    "expected_item": "itm_filtro_ar_esportivo",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o abafador",
+    "term": "abafador",
+    "expected_item": "itm_silencioso_escape",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei para-choque de aço",
+    "term": "para-choque de aço",
+    "expected_item": "itm_para_choque_aco",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei pelicula nos vidros",
+    "term": "película",
+    "expected_item": "itm_pelicula_vidros",
+    "reserved": false
+  },
+  {
+    "phrase": "comprei manilhas",
+    "term": "manilha",
+    "expected_item": "itm_manilha",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei acendedor na caçamba",
+    "term": "acendedor na caçamba",
+    "expected_item": "itm_tomada_12v",
+    "reserved": false
+  },
+  {
+    "phrase": "fiz a troca de oleo do motor aos 5000km",
+    "term": "troca de oleo",
+    "expected_item": "itm_oleo_motor",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o óleo da cx de transferência",
+    "term": "oleo cx transferencia",
+    "expected_item": "itm_oleo_caixa_transferencia",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o rolamento da roda dianteira",
+    "term": "rolamento de roda",
+    "expected_item": "itm_rolamento_roda",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as molas",
+    "term": "molas",
+    "expected_item": "itm_mola_suspensao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o óleo da direção hidráulica",
+    "term": "óleo da direção hidráulica",
+    "expected_item": "itm_fluido_direcao_hidraulica",
+    "reserved": false
+  },
+  {
+    "phrase": "sangrei os freios",
+    "term": "sangria do freio",
+    "expected_item": "itm_sangria_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "balanceei as rodas",
+    "term": "balanceamento",
+    "expected_item": "itm_balanceamento_rodas",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o motor de arranque",
+    "term": "motor de arranque",
+    "expected_item": "itm_motor_partida",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a válvula termostática",
+    "term": "válvula termostática",
+    "expected_item": "itm_valvula_termostatica",
+    "reserved": false
+  },
+  {
+    "phrase": "limpei os bicos",
+    "term": "limpeza de bicos",
+    "expected_item": "itm_limpeza_bicos_injetores",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o intercooler",
+    "term": "intercooler",
+    "expected_item": "itm_intercooler",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o catalizador",
+    "term": "catalizador",
+    "expected_item": "itm_catalisador",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei bagageiro de teto",
+    "term": "bagageiro de teto",
+    "expected_item": "itm_bagageiro_teto",
+    "reserved": false
+  },
+  {
+    "phrase": "carreguei o gás do ar condicionado",
+    "term": "gás do ar condicionado",
+    "expected_item": "itm_gas_ar_condicionado",
+    "reserved": false
+  },
+  {
+    "phrase": "comprei macaco",
+    "term": "macaco",
+    "expected_item": "itm_macaco",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei tomada 12v",
+    "term": "tomada 12v",
+    "expected_item": "itm_tomada_12v",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o coxim do motor",
+    "term": "coxim do motor",
+    "expected_item": "itm_coxim_motor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o cardan",
+    "term": "cardan",
+    "expected_item": "itm_eixo_cardan",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o cubo de roda",
+    "term": "cubo de roda",
+    "expected_item": "itm_cubo_roda",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o feixe de molas",
+    "term": "feixe de molas",
+    "expected_item": "itm_feixe_molas",
+    "reserved": false
+  },
+  {
+    "phrase": "completei o oleo da direcao",
+    "term": "oleo da direcao",
+    "expected_item": "itm_fluido_direcao_hidraulica",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei as lonas de freio",
+    "term": "lona de freio",
+    "expected_item": "itm_lona_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "coloquei pneu de lama",
+    "term": "pneu de lama",
+    "expected_item": "itm_pneu",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o motor de partida",
+    "term": "motor de partida",
+    "expected_item": "itm_motor_partida",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a ventoinha",
+    "term": "ventoinha",
+    "expected_item": "itm_ventoinha_radiador",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei o pré-filtro de diesel",
+    "term": "pré filtro de diesel",
+    "expected_item": "itm_pre_filtro_combustivel",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a turbina",
+    "term": "turbina",
+    "expected_item": "itm_turbina",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a sonda lambda",
+    "term": "sonda lambda",
+    "expected_item": "itm_sonda_lambda",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei capota maritima",
+    "term": "capota marítima",
+    "expected_item": "itm_capota_maritima",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o filtro do ar condicionado",
+    "term": "filtro do ar condicionado",
+    "expected_item": "itm_filtro_cabine",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei placas de desatolamento",
+    "term": "placa de desatolamento",
+    "expected_item": "itm_placa_desatolamento",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei inversor 12v 110",
+    "term": "inversor",
+    "expected_item": "itm_inversor_tensao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a junta do cabeçote",
+    "term": "junta do cabeçote",
+    "expected_item": "itm_junta_cabecote",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a cruzeta do cardan",
+    "term": "cruzeta do cardan",
+    "expected_item": "itm_cruzeta_cardan",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as juntas homocinéticas",
+    "term": "junta homocinética",
+    "expected_item": "itm_junta_homocinetica",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a barra estabilizadora",
+    "term": "barra estabilizadora",
+    "expected_item": "itm_barra_estabilizadora",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a bomba da direção",
+    "term": "bomba da direção",
+    "expected_item": "itm_bomba_direcao_hidraulica",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o cilindro mestre",
+    "term": "cilindro mestre",
+    "expected_item": "itm_cilindro_mestre_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei os parafusos da roda",
+    "term": "parafuso de roda",
+    "expected_item": "itm_parafuso_roda",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei farol auxiliar",
+    "term": "farol auxiliar",
+    "expected_item": "itm_farol_auxiliar",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as mangueiras do radiador",
+    "term": "mangueira do radiador",
+    "expected_item": "itm_mangueira_radiador",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o decantador",
+    "term": "decantador",
+    "expected_item": "itm_filtro_decantador",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o turbo",
+    "term": "turbo",
+    "expected_item": "itm_turbina",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o coletor de escape",
+    "term": "coletor de escape",
+    "expected_item": "itm_coletor_escape",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a borracha da porta",
+    "term": "borracha da porta",
+    "expected_item": "itm_borracha_porta",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o filtro de cabine",
+    "term": "filtro de cabine",
+    "expected_item": "itm_filtro_cabine",
+    "reserved": true
+  },
+  {
+    "phrase": "comprei extintor novo",
+    "term": "extintor",
+    "expected_item": "itm_extintor",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei painel solar",
+    "term": "painel solar",
+    "expected_item": "itm_painel_solar",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a correia do alternador",
+    "term": "correia do alternador",
+    "expected_item": "itm_correia_alternador",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o mancal do cardan que tava batendo",
+    "term": "mancal do cardan",
+    "expected_item": "itm_mancal_cardan",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o semi-eixo",
+    "term": "semi eixo",
+    "expected_item": "itm_semi_eixo",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o batente da suspensão",
+    "term": "batente",
+    "expected_item": "itm_batente_suspensao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a mangueira da direção hidráulica",
+    "term": "mangueira da direção",
+    "expected_item": "itm_mangueira_direcao_hidraulica",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei os flexiveis de freio",
+    "term": "flexível de freio",
+    "expected_item": "itm_flexivel_freio",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei espaçador de roda",
+    "term": "espaçador de roda",
+    "expected_item": "itm_espacador_roda",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei barra de led",
+    "term": "barra de led",
+    "expected_item": "itm_barra_led",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a tampa do radiador",
+    "term": "tampa do radiador",
+    "expected_item": "itm_tampa_radiador",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei tanque extra",
+    "term": "tanque extra",
+    "expected_item": "itm_tanque_combustivel_extra",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a mangueira do turbo",
+    "term": "mangueira do turbo",
+    "expected_item": "itm_mangueira_turbo",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a junta do coletor",
+    "term": "junta do coletor",
+    "expected_item": "itm_junta_coletor_escape",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei protetor de caçamba",
+    "term": "protetor de caçamba",
+    "expected_item": "itm_protetor_cacamba",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o compressor do ar condicionado",
+    "term": "compressor do ar condicionado",
+    "expected_item": "itm_compressor_ar_condicionado",
+    "reserved": false
+  },
+  {
+    "phrase": "recarreguei o extintor",
+    "term": "recarga do extintor",
+    "expected_item": "itm_extintor",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei gaveteiro na caçamba",
+    "term": "gaveteiro",
+    "expected_item": "itm_gaveteiro_cacamba",
+    "reserved": false
+  },
+  {
+    "phrase": "regulei as valvulas",
+    "term": "regulagem de válvulas",
+    "expected_item": "itm_regulagem_valvulas",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o retentor do câmbio",
+    "term": "retentor do câmbio",
+    "expected_item": "itm_retentor_cambio",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o retentor do pinhão",
+    "term": "retentor do pinhão",
+    "expected_item": "itm_retentor_pinhao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as buchas do feixe",
+    "term": "bucha do feixe",
+    "expected_item": "itm_bucha_feixe_molas",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei amortecedor de direção",
+    "term": "amortecedor de direção",
+    "expected_item": "itm_amortecedor_direcao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a pinça de freio",
+    "term": "pinça de freio",
+    "expected_item": "itm_pinca_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei rodas de liga",
+    "term": "roda de liga",
+    "expected_item": "itm_roda_liga",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei farol de neblina",
+    "term": "farol de neblina",
+    "expected_item": "itm_farol_neblina",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o reservatório de expansão",
+    "term": "reservatório de expansão",
+    "expected_item": "itm_reservatorio_expansao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o tanque de combustível",
+    "term": "tanque de combustível",
+    "expected_item": "itm_tanque_combustivel",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o coletor de admissão",
+    "term": "coletor de admissão",
+    "expected_item": "itm_coletor_admissao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o flexível do escape",
+    "term": "flexível do escape",
+    "expected_item": "itm_flexivel_escape",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei tampa na caçamba",
+    "term": "tampa da caçamba",
+    "expected_item": "itm_tampa_cacamba",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei gaiola de proteção",
+    "term": "gaiola",
+    "expected_item": "itm_gaiola_protecao",
+    "reserved": false
+  },
+  {
+    "phrase": "montei kit de primeiros socorros",
+    "term": "primeiros socorros",
+    "expected_item": "itm_kit_primeiros_socorros",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei fogão de camping",
+    "term": "fogão de camping",
+    "expected_item": "itm_fogao_camping",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o bujão do cárter que tava vazando",
+    "term": "bujão do cárter",
+    "expected_item": "itm_bujao_carter",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o volante do motor",
+    "term": "volante do motor",
+    "expected_item": "itm_volante_motor",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o retentor da roda",
+    "term": "retentor da roda",
+    "expected_item": "itm_retentor_roda",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a barra panhard",
+    "term": "barra panhard",
+    "expected_item": "itm_barra_panhard",
+    "reserved": true
+  },
+  {
+    "phrase": "regulei a folga da direção",
+    "term": "folga da direção",
+    "expected_item": "itm_regulagem_folga_direcao",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o cabo do freio de mão",
+    "term": "cabo do freio de mão",
+    "expected_item": "itm_cabo_freio_estacionamento",
+    "reserved": false
+  },
+  {
+    "phrase": "consertei o furo do pneu",
+    "term": "furo no pneu",
+    "expected_item": "itm_reparo_pneu",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a bobina",
+    "term": "bobina",
+    "expected_item": "itm_bobina_ignicao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o sensor de temperatura",
+    "term": "sensor de temperatura",
+    "expected_item": "itm_sensor_temperatura_motor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a boia do tanque",
+    "term": "boia do tanque",
+    "expected_item": "itm_boia_tanque_combustivel",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o corpo de borboleta",
+    "term": "corpo de borboleta",
+    "expected_item": "itm_corpo_borboleta",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a borracha do escapamento",
+    "term": "borracha do escapamento",
+    "expected_item": "itm_suporte_escapamento",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei porta estepe",
+    "term": "porta estepe",
+    "expected_item": "itm_suporte_estepe",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o radio",
+    "term": "rádio",
+    "expected_item": "itm_radio_multimidia",
+    "reserved": true
+  },
+  {
+    "phrase": "comprei um moitão",
+    "term": "moitão",
+    "expected_item": "itm_moitao",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei tanque de agua",
+    "term": "tanque de água",
+    "expected_item": "itm_tanque_agua",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a junta da tampa de válvulas",
+    "term": "junta da tampa de válvulas",
+    "expected_item": "itm_junta_tampa_valvulas",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a bucha da alavanca do câmbio",
+    "term": "bucha do câmbio",
+    "expected_item": "itm_bucha_alavanca_cambio",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a coroa e pinhão",
+    "term": "coroa e pinhão",
+    "expected_item": "itm_coroa_pinhao",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a bandeja",
+    "term": "bandeja",
+    "expected_item": "itm_bandeja_suspensao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o volante",
+    "term": "volante",
+    "expected_item": "itm_volante_direcao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o hidrovacuo",
+    "term": "hidrovacuo",
+    "expected_item": "itm_servo_freio",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a camara de ar",
+    "term": "câmara de ar",
+    "expected_item": "itm_camara_ar_pneu",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o fusível",
+    "term": "fusível",
+    "expected_item": "itm_fusivel",
+    "reserved": false
+  },
+  {
+    "phrase": "fiz a limpeza do radiador",
+    "term": "limpeza do radiador",
+    "expected_item": "itm_limpeza_radiador",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei protetor de tanque",
+    "term": "protetor de tanque",
+    "expected_item": "itm_protetor_tanque",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a caixa do filtro de ar",
+    "term": "caixa do filtro de ar",
+    "expected_item": "itm_caixa_filtro_ar",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei downpipe",
+    "term": "downpipe",
+    "expected_item": "itm_downpipe",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o para-brisa",
+    "term": "para-brisa",
+    "expected_item": "itm_para_brisa",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o cinto de segurança",
+    "term": "cinto de segurança",
+    "expected_item": "itm_cinto_seguranca",
+    "reserved": false
+  },
+  {
+    "phrase": "comprei compressor de ar portatil",
+    "term": "compressor de ar portátil",
+    "expected_item": "itm_compressor_ar_portatil",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei iluminação led interna",
+    "term": "iluminação interna led",
+    "expected_item": "itm_iluminacao_interna_led",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o retentor do virabrequim",
+    "term": "retentor do virabrequim",
+    "expected_item": "itm_retentor_virabrequim",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o óleo do câmbio automático",
+    "term": "óleo do câmbio automático",
+    "expected_item": "itm_oleo_cambio_automatico",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei o cubo de roda livre",
+    "term": "roda livre",
+    "expected_item": "itm_cubo_roda_livre",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o amortesedor traseiro",
+    "term": "amortesedor",
+    "expected_item": "itm_amortecedor",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a cruzeta da coluna de direção",
+    "term": "cruzeta da direção",
+    "expected_item": "itm_cruzeta_coluna_direcao",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o cilindro de roda",
+    "term": "cilindro de roda",
+    "expected_item": "itm_cilindro_roda_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei beadlock nas rodas",
+    "term": "beadlock",
+    "expected_item": "itm_roda_beadlock",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a lâmpada do farol",
+    "term": "lâmpada do farol",
+    "expected_item": "itm_lampada_farol",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o termostato",
+    "term": "termostato",
+    "expected_item": "itm_valvula_termostatica",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei a mangueira de combustivel",
+    "term": "mangueira de combustível",
+    "expected_item": "itm_mangueira_combustivel",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei pré-filtro de ar",
+    "term": "pré filtro de ar",
+    "expected_item": "itm_pre_filtro_ar",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei ponteira no escape",
+    "term": "ponteira",
+    "expected_item": "itm_ponteira_escapamento",
+    "reserved": false
+  },
+  {
+    "phrase": "fiz a lavagem técnica",
+    "term": "lavagem técnica",
+    "expected_item": "itm_lavagem_tecnica",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei rádio px",
+    "term": "rádio px",
+    "expected_item": "itm_radio_comunicador",
+    "reserved": false
+  },
+  {
+    "phrase": "comprei triangulo",
+    "term": "triângulo",
+    "expected_item": "itm_triangulo_sinalizacao",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei chave geral da bateria",
+    "term": "chave geral",
+    "expected_item": "itm_chave_geral_bateria",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei a bomba de óleo",
+    "term": "bomba de óleo",
+    "expected_item": "itm_bomba_oleo_motor",
+    "reserved": false
+  },
+  {
+    "phrase": "arrumei o engate da reduzida",
+    "term": "engate da reduzida",
+    "expected_item": "itm_engate_reduzida",
+    "reserved": true
+  },
+  {
+    "phrase": "instalei o respiro estendido do diferencial",
+    "term": "respiro do diferencial",
+    "expected_item": "itm_respiro_diferencial",
+    "reserved": false
+  },
+  {
+    "phrase": "reapertei os parafusos da suspensão",
+    "term": "reaperto de parafusos",
+    "expected_item": "itm_reaperto_parafusos",
+    "reserved": true
+  },
+  {
+    "phrase": "troquei o tambor de freio",
+    "term": "tambor de freio",
+    "expected_item": "itm_tambor_freio",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei o bico do pneu",
+    "term": "bico do pneu",
+    "expected_item": "itm_valvula_pneu",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei isolador de bateria",
+    "term": "isolador de bateria",
+    "expected_item": "itm_isolador_bateria",
+    "reserved": false
+  },
+  {
+    "phrase": "troquei as palhetas",
+    "term": "palheta",
+    "expected_item": "itm_palheta_limpador",
+    "reserved": false
+  }
+]
