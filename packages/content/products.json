@@ -1,0 +1,4337 @@
+[
+  {
+    "code": "prd_70mai_a200",
+    "name": "A200",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_a410",
+    "name": "A410",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_a800se",
+    "name": "A800SE",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_a810s",
+    "name": "A810S",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_m310",
+    "name": "M310",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_m310_plus_4k",
+    "name": "M310 Plus 4K",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_s500",
+    "name": "S500",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_t400",
+    "name": "T400",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_70mai_t800",
+    "name": "T800",
+    "brand_code": "brd_70mai",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aikon_adaptador_cpaa_sem_fio",
+    "name": "Adaptador CPAA sem fio",
+    "brand_code": "brd_aikon",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aikon_car_android_box",
+    "name": "Car Android Box",
+    "brand_code": "brd_aikon",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aikon_central_multimidia_mp5",
+    "name": "Central Multimídia MP5",
+    "brand_code": "brd_aikon",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aikon_i_cartablet_octa_core",
+    "name": "i-Cartablet Octa Core",
+    "brand_code": "brd_aikon",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aikon_i_cartablet_pnd",
+    "name": "i-Cartablet PND",
+    "brand_code": "brd_aikon",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aikon_i_cartablet_quad_core",
+    "name": "i-Cartablet Quad Core",
+    "brand_code": "brd_aikon",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aquario_antena_px_11m_maria_mole_1_4_pop",
+    "name": "Antena PX 11M Maria Mole 1/4 POP Base PU",
+    "brand_code": "brd_aquario",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aquario_antena_px_b_2050_para_caminhonet",
+    "name": "Antena PX B-2050 para Caminhonetes e Pick-Ups completa com Suporte e Cabo 3,5m",
+    "brand_code": "brd_aquario",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aquario_antena_px_viuva_negra_11_metros",
+    "name": "Antena PX Viúva Negra 11 metros com Base PU e Bobina Central",
+    "brand_code": "brd_aquario",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aquario_mini_radio_px_80_canais_ssb",
+    "name": "Mini Rádio PX 80 Canais SSB",
+    "brand_code": "brd_aquario",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aquario_radio_px_40_canais_am",
+    "name": "Rádio PX 40 Canais AM",
+    "brand_code": "brd_aquario",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_aquario_radio_px_80_canais_versao_15",
+    "name": "Rádio PX 80 Canais Versão 15",
+    "brand_code": "brd_aquario",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_arb_air_locker",
+    "name": "Air Locker",
+    "brand_code": "brd_arb",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_arlazul_arla_32",
+    "name": "Arla 32",
+    "brand_code": "brd_arlazul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_ate_dot_4_ate",
+    "name": "DOT 4 ATE",
+    "brand_code": "brd_ate",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 4"
+    }
+  },
+  {
+    "code": "prd_atos_heavy_duty",
+    "name": "Heavy Duty",
+    "brand_code": "brd_atos",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_atos_linha_premium",
+    "name": "Linha Premium",
+    "brand_code": "brd_atos",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_atos_mamut",
+    "name": "Atos Mamut",
+    "brand_code": "brd_atos",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_atturo_trail_blade_ats",
+    "name": "Trail Blade ATS",
+    "brand_code": "brd_atturo",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_atturo_trail_blade_boss",
+    "name": "Trail Blade BOSS",
+    "brand_code": "brd_atturo",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_atturo_trail_blade_m_t",
+    "name": "Trail Blade M/T",
+    "brand_code": "brd_atturo",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "mt"
+    }
+  },
+  {
+    "code": "prd_atturo_trail_blade_mts",
+    "name": "Trail Blade MTS",
+    "brand_code": "brd_atturo",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_atturo_trail_blade_x_t",
+    "name": "Trail Blade X/T",
+    "brand_code": "brd_atturo",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_baofeng_bf_777s",
+    "name": "BF-777S",
+    "brand_code": "brd_baofeng",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_baofeng_uv_5r",
+    "name": "UV-5R",
+    "brand_code": "brd_baofeng",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_baofeng_uv_82",
+    "name": "UV-82",
+    "brand_code": "brd_baofeng",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_b12",
+    "name": "BARDAHL B12",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_b12_premium",
+    "name": "BARDAHL B12 PREMIUM",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_condicionador_de_metais",
+    "name": "BARDAHL CONDICIONADOR DE METAIS",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_diesel_antifreeze",
+    "name": "BARDAHL DIESEL ANTIFREEZE",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_max_diesel",
+    "name": "BARDAHL MAX DIESEL",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_maxforce_atf_d6",
+    "name": "MAXFORCE ATF D6",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_maxforce_cvt",
+    "name": "MAXFORCE CVT",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_maxtec_fuel_economy_s_5w30",
+    "name": "MAXTEC FUEL ECONOMY S 5W30",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W30"
+    }
+  },
+  {
+    "code": "prd_bardahl_maxtec_performance_20w50",
+    "name": "MAXTEC PERFORMANCE 20W50",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "20W50"
+    }
+  },
+  {
+    "code": "prd_bardahl_maxtec_performance_s_5w40",
+    "name": "MAXTEC PERFORMANCE S 5W40",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W40"
+    }
+  },
+  {
+    "code": "prd_bardahl_maxtec_performance_ss_15w40",
+    "name": "MAXTEC PERFORMANCE SS 15W40",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_bardahl_maxtec_premium_5w30",
+    "name": "MAXTEC PREMIUM 5W30",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W30"
+    }
+  },
+  {
+    "code": "prd_bardahl_power_diesel",
+    "name": "BARDAHL POWER DIESEL",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_prolonga",
+    "name": "BARDAHL PROLONGA",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_promax_diesel_premium_ck_4_15w40",
+    "name": "PROMAX DIESEL PREMIUM CK-4 15W40",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_bardahl_rad_cool_long_life",
+    "name": "BARDAHL RAD COOL LONG LIFE",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bardahl_rad_cool_plus",
+    "name": "BARDAHL RAD COOL PLUS",
+    "brand_code": "brd_bardahl",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_been_brasil_nomad_2",
+    "name": "NOMAD 2",
+    "brand_code": "brd_been_brasil",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_been_brasil_nomad_3",
+    "name": "NOMAD 3",
+    "brand_code": "brd_been_brasil",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_been_brasil_nomad_4",
+    "name": "NOMAD 4",
+    "brand_code": "brd_been_brasil",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_bepo_estribo_g3",
+    "name": "Estribo G3",
+    "brand_code": "brd_bepo",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_bepo_santo_antonio_adventure_iii",
+    "name": "Santo Antônio Adventure III",
+    "brand_code": "brd_bepo",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_bfgoodrich_all_terrain_t_a_ko2",
+    "name": "All-Terrain T/A KO2",
+    "brand_code": "brd_bfgoodrich",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_bfgoodrich_all_terrain_t_a_ko3",
+    "name": "All-Terrain T/A KO3",
+    "brand_code": "brd_bfgoodrich",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_bfgoodrich_mud_terrain_t_a_km3",
+    "name": "Mud-Terrain T/A KM3",
+    "brand_code": "brd_bfgoodrich",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "mt"
+    }
+  },
+  {
+    "code": "prd_bfgoodrich_trail_terrain_t_a",
+    "name": "Trail-Terrain T/A",
+    "brand_code": "brd_bfgoodrich",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b14",
+    "name": "Bilstein B14",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b16",
+    "name": "Bilstein B16",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b4",
+    "name": "Bilstein B4",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b6",
+    "name": "Bilstein B6",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b6_off_road",
+    "name": "Bilstein B6 Off-road",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b8",
+    "name": "Bilstein B8",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_b8_off_road",
+    "name": "Bilstein B8 Off-road",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bilstein_evo",
+    "name": "Bilstein EVO",
+    "brand_code": "brd_bilstein",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bioarla_arla_32_bioarla",
+    "name": "Arla 32 Bioarla",
+    "brand_code": "brd_bioarla",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac180",
+    "name": "AC180",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac200max",
+    "name": "AC200MAX",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac200p",
+    "name": "AC200P",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac2p",
+    "name": "AC2P",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac50b",
+    "name": "AC50B",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac60",
+    "name": "AC60",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bluetti_ac70",
+    "name": "AC70",
+    "brand_code": "brd_bluetti",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_bosch_aerofit",
+    "name": "Aerofit",
+    "brand_code": "brd_bosch",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_bosch_aerotwin",
+    "name": "Aerotwin",
+    "brand_code": "brd_bosch",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_bosch_eco_classicwiper",
+    "name": "ECO/CLASSICWIPER",
+    "brand_code": "brd_bosch",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_bosch_rear",
+    "name": "Rear",
+    "brand_code": "brd_bosch",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_bosch_twin",
+    "name": "Twin",
+    "brand_code": "brd_bosch",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_braza_tents_arpex",
+    "name": "ARPEX",
+    "brand_code": "brd_braza_tents",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_bridgestone_dueler_a_t_693",
+    "name": "Dueler A/T 693",
+    "brand_code": "brd_bridgestone",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_bridgestone_dueler_a_t_ascent_i",
+    "name": "Dueler A/T Ascent I",
+    "brand_code": "brd_bridgestone",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_bridgestone_dueler_a_t_revo2",
+    "name": "Dueler A/T REVO2",
+    "brand_code": "brd_bridgestone",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_bridgestone_dueler_ht_684_ii",
+    "name": "Dueler HT 684 II",
+    "brand_code": "brd_bridgestone",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_bridgestone_dueler_ht_684_iii",
+    "name": "Dueler HT 684 III",
+    "brand_code": "brd_bridgestone",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_brucke_heavy_duty",
+    "name": "Heavy Duty",
+    "brand_code": "brd_brucke",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_brucke_premium_inox",
+    "name": "Premium Inox",
+    "brand_code": "brd_brucke",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_brucke_reforcel",
+    "name": "Reforcel",
+    "brand_code": "brd_brucke",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_buffalo_4x4_buffalo_expedition",
+    "name": "BUFFALO EXPEDITION",
+    "brand_code": "brd_buffalo_4x4",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_bump_amortecedores_all_terrain_system",
+    "name": "All Terrain System",
+    "brand_code": "brd_bump_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bump_amortecedores_bypass",
+    "name": "ByPass",
+    "brand_code": "brd_bump_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bump_amortecedores_colorido_ats",
+    "name": "Colorido-ATS",
+    "brand_code": "brd_bump_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bump_amortecedores_inox_ats",
+    "name": "Inox-ATS",
+    "brand_code": "brd_bump_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_bump_amortecedores_premium_ats",
+    "name": "Premium-ATS",
+    "brand_code": "brd_bump_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_castrol_crb",
+    "name": "Castrol CRB",
+    "brand_code": "brd_castrol",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_castrol_edge",
+    "name": "Castrol EDGE",
+    "brand_code": "brd_castrol",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_castrol_fluido_de_freio_castrol_dot_4",
+    "name": "Fluido de freio Castrol DOT 4",
+    "brand_code": "brd_castrol",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 4"
+    }
+  },
+  {
+    "code": "prd_castrol_gtx",
+    "name": "Castrol GTX",
+    "brand_code": "brd_castrol",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_castrol_magnatec",
+    "name": "Castrol MAGNATEC",
+    "brand_code": "brd_castrol",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_castrol_transmax",
+    "name": "Castrol Transmax",
+    "brand_code": "brd_castrol",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_champion_aerovantage",
+    "name": "Aerovantage",
+    "brand_code": "brd_champion",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_champion_easyvision",
+    "name": "Easyvision",
+    "brand_code": "brd_champion",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_cobreq_ceramica",
+    "name": "Cobreq Cerâmica",
+    "brand_code": "brd_cobreq",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_cofap_power_shock",
+    "name": "POWER SHOCK",
+    "brand_code": "brd_cofap",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_cofap_rally",
+    "name": "RALLY",
+    "brand_code": "brd_cofap",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_cofap_spa",
+    "name": "SPA",
+    "brand_code": "brd_cofap",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_cofap_super",
+    "name": "SUPER",
+    "brand_code": "brd_cofap",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_cofap_turbogas",
+    "name": "TURBOGAS",
+    "brand_code": "brd_cofap",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_continental_crosscontact_atr",
+    "name": "CrossContact ATR",
+    "brand_code": "brd_continental",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_continental_terraincontact_a_t2",
+    "name": "TerrainContact A/T2",
+    "brand_code": "brd_continental",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_cooper_tires_discoverer_stt_pro",
+    "name": "Discoverer STT Pro",
+    "brand_code": "brd_cooper_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_cooper_tires_evolution_att",
+    "name": "Evolution ATT",
+    "brand_code": "brd_cooper_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_cooper_tires_evolution_ctt",
+    "name": "Evolution CTT",
+    "brand_code": "brd_cooper_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_cooper_tires_evolution_mtt",
+    "name": "Evolution MTT",
+    "brand_code": "brd_cooper_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_dandaro_x_plus",
+    "name": "X-plus",
+    "brand_code": "brd_dandaro",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_dayco_kit_bio",
+    "name": "Kit BIO",
+    "brand_code": "brd_dayco",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_delinte_bandit_a_t",
+    "name": "Bandit A/T",
+    "brand_code": "brd_delinte",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_delinte_dx_12_bandit_r_t",
+    "name": "DX-12 Bandit R/T",
+    "brand_code": "brd_delinte",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_delinte_dx_9_bandit_m_t",
+    "name": "DX-9 Bandit M/T",
+    "brand_code": "brd_delinte",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "mt"
+    }
+  },
+  {
+    "code": "prd_dobinsons_mrr_series",
+    "name": "Dobinsons MRR Series",
+    "brand_code": "brd_dobinsons",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_dometic_cff",
+    "name": "CFF",
+    "brand_code": "brd_dometic",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_dometic_cfx",
+    "name": "CFX",
+    "brand_code": "brd_dometic",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_dometic_cfx3",
+    "name": "CFX3",
+    "brand_code": "brd_dometic",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_dometic_mcf",
+    "name": "MCF",
+    "brand_code": "brd_dometic",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_dulub_econoline",
+    "name": "Econoline",
+    "brand_code": "brd_dulub",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_dulub_renox_arla_32",
+    "name": "RENOX ARLA 32",
+    "brand_code": "brd_dulub",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_dunlop_grandtrek_at25",
+    "name": "Grandtrek AT25",
+    "brand_code": "brd_dunlop",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_dunlop_grandtrek_at3",
+    "name": "Grandtrek AT3",
+    "brand_code": "brd_dunlop",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_dunlop_grandtrek_at5",
+    "name": "Grandtrek AT5",
+    "brand_code": "brd_dunlop",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_dunlop_grandtrek_pt3",
+    "name": "Grandtrek PT3",
+    "brand_code": "brd_dunlop",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_dunlop_grandtrek_st30",
+    "name": "Grandtrek ST30",
+    "brand_code": "brd_dunlop",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_carregador_ecoflow_para_alternad",
+    "name": "Carregador EcoFlow para Alternador de 800 W",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_delta_2",
+    "name": "DELTA 2",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_delta_2_max",
+    "name": "DELTA 2 Max",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_delta_3",
+    "name": "DELTA 3",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_delta_pro",
+    "name": "DELTA Pro",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_river_2",
+    "name": "RIVER 2",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_river_2_max",
+    "name": "RIVER 2 Max",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ecoflow_river_3",
+    "name": "RIVER 3",
+    "brand_code": "brd_ecoflow",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_elber_cab",
+    "name": "CAB",
+    "brand_code": "brd_elber",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_elber_day2day",
+    "name": "Day2Day",
+    "brand_code": "brd_elber",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_empotech_empographene",
+    "name": "EmpoGraphene",
+    "brand_code": "brd_empotech",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_eneos_10w_40_api_sn",
+    "name": "ENEOS 10W-40 API SN",
+    "brand_code": "brd_eneos",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API SN",
+      "viscosity": "10W-40"
+    }
+  },
+  {
+    "code": "prd_eneos_15w_40_api_sn",
+    "name": "ENEOS 15W-40 API SN",
+    "brand_code": "brd_eneos",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API SN",
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_eqmax_beta",
+    "name": "EQMAX BETA",
+    "brand_code": "brd_eqmax",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_faaftech_connectmedia",
+    "name": "ConnectMedia",
+    "brand_code": "brd_faaftech",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_faaftech_connectmedia_android",
+    "name": "ConnectMedia Android",
+    "brand_code": "brd_faaftech",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_faaftech_shiftpower_pro",
+    "name": "ShiftPower PRO",
+    "brand_code": "brd_faaftech",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_faaftech_streaming_box",
+    "name": "Streaming Box",
+    "brand_code": "brd_faaftech",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_fabrini_sporting",
+    "name": "Fabrini Sporting",
+    "brand_code": "brd_fabrini",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_falken_wildpeak_a_t01",
+    "name": "Wildpeak A/T01",
+    "brand_code": "brd_falken",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_falken_wildpeak_a_t02",
+    "name": "Wildpeak A/T02",
+    "brand_code": "brd_falken",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_falken_wildpeak_a_t3wa",
+    "name": "Wildpeak A/T3WA",
+    "brand_code": "brd_falken",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_falken_wildpeak_m_t01",
+    "name": "Wildpeak M/T01",
+    "brand_code": "brd_falken",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_falken_ziex_ze912",
+    "name": "Ziex ZE912",
+    "brand_code": "brd_falken",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_firestone_destination_atx",
+    "name": "Destination ATX",
+    "brand_code": "brd_firestone",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_firestone_destination_h_t",
+    "name": "Destination H/T",
+    "brand_code": "brd_firestone",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "ht"
+    }
+  },
+  {
+    "code": "prd_firestone_destination_le3",
+    "name": "Destination LE3",
+    "brand_code": "brd_firestone",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_firestone_destination_m_t_23",
+    "name": "Destination M/T 23",
+    "brand_code": "brd_firestone",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "mt"
+    }
+  },
+  {
+    "code": "prd_flash_cover_all_black",
+    "name": "All Black",
+    "brand_code": "brd_flash_cover",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_flash_cover_flash_fold",
+    "name": "Flash Fold",
+    "brand_code": "brd_flash_cover",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_flash_cover_flash_force",
+    "name": "Flash Force",
+    "brand_code": "brd_flash_cover",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_flash_cover_flash_roller",
+    "name": "Flash Roller",
+    "brand_code": "brd_flash_cover",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_flash_cover_slim_eco_baguete",
+    "name": "Slim ECO Baguete",
+    "brand_code": "brd_flash_cover",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_flash_cover_slim_eco_trek",
+    "name": "Slim ECO Trek",
+    "brand_code": "brd_flash_cover",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_fras_le_advanced",
+    "name": "Fras-le Advanced",
+    "brand_code": "brd_fras_le",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_fras_le_ceramaxx",
+    "name": "Ceramaxx",
+    "brand_code": "brd_fras_le",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_fras_le_ehnergy",
+    "name": "EHnergy",
+    "brand_code": "brd_fras_le",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_fras_le_ehnergy_hd",
+    "name": "EHnergy HD",
+    "brand_code": "brd_fras_le",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_fras_le_hd_pro",
+    "name": "HD PRO",
+    "brand_code": "brd_fras_le",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_fuchs_titan",
+    "name": "TITAN",
+    "brand_code": "brd_fuchs",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_garmin_drive_53",
+    "name": "Drive 53",
+    "brand_code": "brd_garmin",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_garmin_etrex_22x",
+    "name": "eTrex 22x",
+    "brand_code": "brd_garmin",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_garmin_gpsmap_65",
+    "name": "GPSMAP 65",
+    "brand_code": "brd_garmin",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_garmin_gpsmap_86s",
+    "name": "GPSMAP 86S",
+    "brand_code": "brd_garmin",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_garmin_inreach_mini_2",
+    "name": "inReach Mini 2",
+    "brand_code": "brd_garmin",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_garmin_zumo_xt2",
+    "name": "zūmo XT2",
+    "brand_code": "brd_garmin",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_general_tire_grabber_a_tx",
+    "name": "Grabber A/Tx",
+    "brand_code": "brd_general_tire",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_general_tire_grabber_gt_plus",
+    "name": "Grabber GT Plus",
+    "brand_code": "brd_general_tire",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_general_tire_grabber_x3",
+    "name": "Grabber X3",
+    "brand_code": "brd_general_tire",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_goodyear_wrangler_all_terrain_adventure",
+    "name": "Wrangler All-Terrain Adventure",
+    "brand_code": "brd_goodyear",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_goodyear_wrangler_boulder_mt",
+    "name": "Wrangler Boulder MT",
+    "brand_code": "brd_goodyear",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "mt"
+    }
+  },
+  {
+    "code": "prd_goodyear_wrangler_duratrac",
+    "name": "Wrangler Duratrac",
+    "brand_code": "brd_goodyear",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_goodyear_wrangler_territory_at",
+    "name": "Wrangler Territory AT",
+    "brand_code": "brd_goodyear",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_goodyear_wrangler_territory_ht",
+    "name": "Wrangler Territory HT",
+    "brand_code": "brd_goodyear",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_goodyear_wrangler_workhorse_at",
+    "name": "Wrangler Workhorse AT",
+    "brand_code": "brd_goodyear",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_gt_oil_atf_diii_multi",
+    "name": "GT-OIL ATF DIII MULTI",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_gt_oil_cambio_gl_4_90",
+    "name": "GT-OIL CÂMBIO GL-4 90",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_gt_oil_cvt",
+    "name": "GT-OIL CVT",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_gt_oil_dual_tec_sq_5w30",
+    "name": "GT-OIL DUAL TEC SQ 5W30",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W30"
+    }
+  },
+  {
+    "code": "prd_gt_oil_evolution_5w30",
+    "name": "GT-OIL EVOLUTION 5W30",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W30"
+    }
+  },
+  {
+    "code": "prd_gt_oil_gear_gl_5_75w90",
+    "name": "GT-OIL GEAR GL-5 75W90",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W90"
+    }
+  },
+  {
+    "code": "prd_gt_oil_gear_ls_gl_5_sae_85w140",
+    "name": "GT-OIL GEAR LS GL-5 SAE 85W140",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "85W140"
+    }
+  },
+  {
+    "code": "prd_gt_oil_gt_grease_mp2",
+    "name": "GT-GREASE MP2",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_gt_oil_high_tec_sn_5w40",
+    "name": "GT-OIL HIGH TEC SN 5W40",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W40"
+    }
+  },
+  {
+    "code": "prd_gt_oil_mtf_sint_75w80",
+    "name": "GT-OIL MTF SINT 75W80",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W80"
+    }
+  },
+  {
+    "code": "prd_gt_oil_multi_turbo_15w40",
+    "name": "GT-OIL MULTI TURBO 15W40",
+    "brand_code": "brd_gt_oil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_gtop_gbr_litio_ep2",
+    "name": "GTOP-GBR LÍTIO EP2",
+    "brand_code": "brd_gtop_gbr",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_gtop_gbr_litio_mp2_azul",
+    "name": "GTOP-GBR LÍTIO MP2 AZUL",
+    "brand_code": "brd_gtop_gbr",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_hankook_dynapro_at2",
+    "name": "Dynapro AT2",
+    "brand_code": "brd_hankook",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_hankook_dynapro_at2_xtreme",
+    "name": "Dynapro AT2 Xtreme",
+    "brand_code": "brd_hankook",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_hankook_dynapro_hp2",
+    "name": "Dynapro HP2",
+    "brand_code": "brd_hankook",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_havoline_full_synthetic_atf_multi_vehicl",
+    "name": "Havoline Full Synthetic ATF Multi-Vehicle",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_havoline_full_synthetic_cvt_fluid",
+    "name": "HAVOLINE FULL SYNTHETIC CVT FLUID",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_havoline_full_synthetic_sae_5w_40_api_sp",
+    "name": "Havoline Full Synthetic SAE 5W-40 API SP",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_havoline_pro_ds_full_synthetic_sae_0w_20",
+    "name": "Havoline Pro DS Full Synthetic SAE 0W-20 SQ",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "0W-20"
+    }
+  },
+  {
+    "code": "prd_havoline_pro_ds_full_synthetic_sae_5w_30",
+    "name": "Havoline Pro DS Full Synthetic SAE 5W-30 SQ",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_havoline_semissintetico_api_sl_sae_15w_4",
+    "name": "Havoline Semissintético API SL SAE 15W-40",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_havoline_semissintetico_sae_10w_40",
+    "name": "Havoline Semissintético SAE 10W-40",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "10W-40"
+    }
+  },
+  {
+    "code": "prd_havoline_sintetico_sn_sae_5w_40",
+    "name": "Havoline Sintético SN SAE 5W-40",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_havoline_superior_api_sl_sae_20w_50",
+    "name": "Havoline Superior API SL SAE 20W-50",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "20W-50"
+    }
+  },
+  {
+    "code": "prd_havoline_xtended_life_antifreeze_coolant",
+    "name": "Havoline Xtended Life Antifreeze Coolant",
+    "brand_code": "brd_havoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_heliar_agm",
+    "name": "Heliar AGM",
+    "brand_code": "brd_heliar",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_heliar_convencional",
+    "name": "Heliar Convencional",
+    "brand_code": "brd_heliar",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_heliar_efb",
+    "name": "Heliar EFB",
+    "brand_code": "brd_heliar",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_heliar_super_free",
+    "name": "Heliar Super Free",
+    "brand_code": "brd_heliar",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_hella_blade_series",
+    "name": "Blade Series",
+    "brand_code": "brd_hella",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_hella_jumbo_led",
+    "name": "Jumbo LED",
+    "brand_code": "brd_hella",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_hella_luminator_led",
+    "name": "Luminator LED",
+    "brand_code": "brd_hella",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_hoopson_idp400",
+    "name": "IDP400",
+    "brand_code": "brd_hoopson",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_idemitsu_atf_multi_vehicles",
+    "name": "IDEMITSU ATF MULTI-VEHICLES",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_idemitsu_atf_type_hk",
+    "name": "IDEMITSU ATF TYPE HK",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_idemitsu_cvtf_multi_vehicles",
+    "name": "IDEMITSU CVTF MULTI-VEHICLES",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_idemitsu_diff_gear_type_g",
+    "name": "IDEMITSU DIFF GEAR TYPE G",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_idemitsu_ifg_3_0w_20",
+    "name": "Idemitsu IFG 3 0W-20",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "0W-20"
+    }
+  },
+  {
+    "code": "prd_idemitsu_ifg_3_5w_30",
+    "name": "Idemitsu IFG 3 5W-30",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_idemitsu_mtf_type_g",
+    "name": "IDEMITSU MTF TYPE G",
+    "brand_code": "brd_idemitsu",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_innova_lite_il6024",
+    "name": "IL6024",
+    "brand_code": "brd_innova_lite",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ipiranga_brutus",
+    "name": "Brutus",
+    "brand_code": "brd_ipiranga",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_ipiranga_f1_master",
+    "name": "F1 Master",
+    "brand_code": "brd_ipiranga",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_ipiranga_ipiflex",
+    "name": "Ipiflex",
+    "brand_code": "brd_ipiranga",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_ipiranga_ultragear",
+    "name": "Ultragear",
+    "brand_code": "brd_ipiranga",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_ironman_4x4_foam_cell_pro",
+    "name": "Foam Cell Pro",
+    "brand_code": "brd_ironman_4x4",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ironman_4x4_im2_5_monotube",
+    "name": "IM2.5 Monotube",
+    "brand_code": "brd_ironman_4x4",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ironman_4x4_nitro_gas",
+    "name": "Nitro Gas",
+    "brand_code": "brd_ironman_4x4",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ituran_one",
+    "name": "Ituran One",
+    "brand_code": "brd_ituran",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_jackery_solarsaga_100w",
+    "name": "SolarSaga 100W",
+    "brand_code": "brd_jackery",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_jackery_solarsaga_200w",
+    "name": "SolarSaga 200W",
+    "brand_code": "brd_jackery",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_jackery_solarsaga_80w",
+    "name": "SolarSaga 80W",
+    "brand_code": "brd_jackery",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_jh_power_linha_12_8v",
+    "name": "Linha 12.8V",
+    "brand_code": "brd_jh_power",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_jh_power_linha_25_6v",
+    "name": "Linha 25.6V",
+    "brand_code": "brd_jh_power",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_jh_power_linha_51_2v",
+    "name": "Linha 51.2V",
+    "brand_code": "brd_jh_power",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_keko_capota_maritima_flex",
+    "name": "Capota Marítima Flex",
+    "brand_code": "brd_keko",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_keko_capota_maritima_grx",
+    "name": "Capota Marítima GRX",
+    "brand_code": "brd_keko",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_keko_capota_maritima_grx_pro_black",
+    "name": "Capota Marítima GRX Pro Black",
+    "brand_code": "brd_keko",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_keko_capota_rigida_retratil_automatica",
+    "name": "Capota Rígida Retrátil Automática",
+    "brand_code": "brd_keko",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_keko_capota_rigida_retratil_manual",
+    "name": "Capota Rígida Retrátil Manual",
+    "brand_code": "brd_keko",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_keko_santo_antonio_k1",
+    "name": "Santo Antônio K1",
+    "brand_code": "brd_keko",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_kelly_tires_edge_at_2",
+    "name": "Edge AT 2",
+    "brand_code": "brd_kelly_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kelly_tires_edge_suv_2",
+    "name": "Edge SUV 2",
+    "brand_code": "brd_kelly_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kelpen_oil_super_vita",
+    "name": "Super Vita",
+    "brand_code": "brd_kelpen_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_kelpen_oil_supramatic",
+    "name": "Supramatic",
+    "brand_code": "brd_kelpen_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_kelpen_oil_vita_truck",
+    "name": "Vita Truck",
+    "brand_code": "brd_kelpen_oil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_knup_inversor_120a_127_240_vac_tc40",
+    "name": "INVERSOR 120A 127 – 240 Vac TC40",
+    "brand_code": "brd_knup",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_knup_inversor_de_bateria_tc63",
+    "name": "INVERSOR DE BATERIA TC63",
+    "brand_code": "brd_knup",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_knup_inversor_de_tensao_tc43_220v",
+    "name": "INVERSOR DE TENSÃO TC43/220V",
+    "brand_code": "brd_knup",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_knup_mp10_player_automotivo_ra957",
+    "name": "MP10 PLAYER AUTOMOTIVO RA957",
+    "brand_code": "brd_knup",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_knup_multimidia_automotivo_ra959",
+    "name": "MULTIMÍDIA AUTOMOTIVO RA959",
+    "brand_code": "brd_knup",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_konect_central_eletrica_modular",
+    "name": "Central Elétrica modular",
+    "brand_code": "brd_konect",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_konect_mini_central_eletrica",
+    "name": "Mini Central Elétrica",
+    "brand_code": "brd_konect",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_aditivo_concentrado_organico_long",
+    "name": "Aditivo Concentrado Orgânico Long Life",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_aditivo_ultra_diesel_pronto_uso",
+    "name": "Aditivo Ultra Diesel Pronto Uso",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_fluido_de_freios_dot_4",
+    "name": "Fluido de Freios DOT 4",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 4"
+    }
+  },
+  {
+    "code": "prd_koube_nanotech_1000",
+    "name": "Nanotech 1000",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_perfect_clean_diesel",
+    "name": "Perfect Clean Diesel",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_perfect_clean_dpf",
+    "name": "Perfect Clean DPF",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_perfect_clean_flex",
+    "name": "Perfect Clean Flex",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_reduce_smoke",
+    "name": "Reduce Smoke",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_koube_super_treatment",
+    "name": "Super Treatment",
+    "brand_code": "brd_koube",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_kumho_crugen_hp71",
+    "name": "CRUGEN HP71",
+    "brand_code": "brd_kumho",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kumho_crugen_hp91",
+    "name": "CRUGEN HP91",
+    "brand_code": "brd_kumho",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kumho_road_venture_at51",
+    "name": "ROAD VENTURE AT51",
+    "brand_code": "brd_kumho",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kumho_road_venture_kl51",
+    "name": "ROAD VENTURE KL51",
+    "brand_code": "brd_kumho",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kumho_road_venture_mt51",
+    "name": "ROAD VENTURE MT51",
+    "brand_code": "brd_kumho",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_kx3_mini_sensor_eletronico_kx3_embutido",
+    "name": "Mini Sensor Eletrônico KX3 – Embutido",
+    "brand_code": "brd_kx3",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_kx3_sensor_eletronico_kx3_eco_22mm",
+    "name": "Sensor Eletrônico KX3 ECO – 22MM",
+    "brand_code": "brd_kx3",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_kx3_sensor_eletronico_kx3_slim_embutido",
+    "name": "Sensor Eletrônico KX3 – Slim Embutido",
+    "brand_code": "brd_kx3",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_kyb_excel_g",
+    "name": "Excel G",
+    "brand_code": "brd_kyb",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_kyb_gas_a_just",
+    "name": "Gas-a-just",
+    "brand_code": "brd_kyb",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_kyb_k_lassic",
+    "name": "K'lassic",
+    "brand_code": "brd_kyb",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_kyb_premium",
+    "name": "Premium",
+    "brand_code": "brd_kyb",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_linglong_crosswind_at",
+    "name": "Crosswind AT",
+    "brand_code": "brd_linglong",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_linglong_crosswind_hp010",
+    "name": "Crosswind HP010",
+    "brand_code": "brd_linglong",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_linglong_crosswind_mt",
+    "name": "Crosswind MT",
+    "brand_code": "brd_linglong",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_liqui_moly_cera_tec",
+    "name": "Cera Tec",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_liqui_moly_leichtlauf_high_tech_5w_40",
+    "name": "Leichtlauf High Tech 5W-40",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_liqui_moly_lm_50_litho_ht",
+    "name": "LM 50 Litho HT",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_liqui_moly_special_tec_f_5w_30",
+    "name": "Special Tec F 5W-30",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_liqui_moly_top_tec_4100_5w_40",
+    "name": "Top Tec 4100 5W-40",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_liqui_moly_top_tec_4200_5w_30",
+    "name": "Top Tec 4200 5W-30",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_liqui_moly_top_tec_4600_5w_30",
+    "name": "Top Tec 4600 5W-30",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_liqui_moly_top_tec_atf_1200",
+    "name": "Top Tec ATF 1200",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_liqui_moly_top_tec_atf_1400",
+    "name": "Top Tec ATF 1400",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_liqui_moly_top_tec_mtf_5200_75w_80",
+    "name": "Top Tec MTF 5200 75W-80",
+    "brand_code": "brd_liqui_moly",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W-80"
+    }
+  },
+  {
+    "code": "prd_lubrax_atf_cvt",
+    "name": "LUBRAX ATF CVT",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_atf_dx3",
+    "name": "LUBRAX ATF DX3",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_atf_dx6",
+    "name": "LUBRAX ATF DX6",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_atf_hd",
+    "name": "LUBRAX ATF HD",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_autolith_2",
+    "name": "LUBRAX AUTOLITH 2",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_fluido_para_freios",
+    "name": "LUBRAX FLUIDO PARA FREIOS",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 3"
+    }
+  },
+  {
+    "code": "prd_lubrax_fluido_para_freios_especial",
+    "name": "LUBRAX FLUIDO PARA FREIOS ESPECIAL",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 4"
+    }
+  },
+  {
+    "code": "prd_lubrax_fluido_para_radiadores",
+    "name": "LUBRAX FLUIDO PARA RADIADORES",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_fluido_para_radiadores_hd_2",
+    "name": "LUBRAX FLUIDO PARA RADIADORES HD-2",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_gl5_ls",
+    "name": "LUBRAX GL5 LS",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_gold_st",
+    "name": "LUBRAX GOLD ST",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_gold_xp",
+    "name": "LUBRAX GOLD XP",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_top_auto_5w_30_507_00_sintetico_p",
+    "name": "LUBRAX TOP AUTO 5W-30 507.00 SINTÉTICO PREMIUM",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_lubrax_top_auto_5w_30_c2_c3_sintetico",
+    "name": "LUBRAX TOP AUTO 5W-30 C2,C3 SINTÉTICO",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_lubrax_top_auto_5w_40_502_505_sintetico",
+    "name": "LUBRAX TOP AUTO 5W-40 502/505 SINTÉTICO PREMIUM",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_lubrax_top_turbo_10w_30_ck_4_228_31_semi",
+    "name": "LUBRAX TOP TURBO 10W-30 CK-4 228.31 SEMISSINTÉTICO PREMIUM",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "10W-30"
+    }
+  },
+  {
+    "code": "prd_lubrax_top_turbo_15w_40_ck_4_228_31_semi",
+    "name": "LUBRAX TOP TURBO 15W-40 CK-4 228.31 SEMISSINTÉTICO PREMIUM",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_lubrax_trm_5_hd",
+    "name": "LUBRAX TRM-5 HD",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_lubrax_trm_5_plus_80w90",
+    "name": "LUBRAX TRM 5 PLUS 80W90",
+    "brand_code": "brd_lubrax",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "80W90"
+    }
+  },
+  {
+    "code": "prd_lubrichemical_lubremex",
+    "name": "LUBREMEX",
+    "brand_code": "brd_lubrichemical",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_mann_filter_freciousplus",
+    "name": "FreciousPlus",
+    "brand_code": "brd_mann_filter",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_max_offroad_hawk_eyes",
+    "name": "Hawk Eyes",
+    "brand_code": "brd_max_offroad",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_michelin_latitude_cross",
+    "name": "Latitude Cross",
+    "brand_code": "brd_michelin",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_michelin_latitude_sport_3",
+    "name": "Latitude Sport 3",
+    "brand_code": "brd_michelin",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_michelin_latitude_tour_hp",
+    "name": "Latitude Tour HP",
+    "brand_code": "brd_michelin",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_michelin_ltx_force",
+    "name": "LTX Force",
+    "brand_code": "brd_michelin",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_michelin_ltx_trail",
+    "name": "LTX Trail",
+    "brand_code": "brd_michelin",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_michelin_x_lt_a_s_2",
+    "name": "X LT A/S 2",
+    "brand_code": "brd_michelin",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_milliati_m8",
+    "name": "M8",
+    "brand_code": "brd_milliati",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_milliati_pdm_5",
+    "name": "PDM-5",
+    "brand_code": "brd_milliati",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_mobil_1_esp_5w_30",
+    "name": "Mobil 1 ESP 5W-30",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_mobil_1_esp_x2_0w_20",
+    "name": "Mobil 1 ESP X2 0W-20",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "0W-20"
+    }
+  },
+  {
+    "code": "prd_mobil_1_esp_x4_0w_40",
+    "name": "Mobil 1 ESP X4 0W-40",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "0W-40"
+    }
+  },
+  {
+    "code": "prd_mobil_atf_multiveiculo",
+    "name": "Mobil ATF Multiveículo",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_mobil_cvt",
+    "name": "Mobil CVT",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_mobil_delvac_1_5w_40",
+    "name": "Mobil Delvac 1 5W-40",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_mobil_delvac_1_gear_oil_75w_90",
+    "name": "Mobil Delvac 1 Gear Oil 75W-90",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W-90"
+    }
+  },
+  {
+    "code": "prd_mobil_delvac_1_transmission_fluid_75w_80",
+    "name": "Mobil Delvac 1 Transmission Fluid 75W-80",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W-80"
+    }
+  },
+  {
+    "code": "prd_mobil_delvac_l_axle_oil_80w_90",
+    "name": "Mobil Delvac L Axle Oil 80W-90",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "80W-90"
+    }
+  },
+  {
+    "code": "prd_mobil_delvac_legend_15w_40_protection",
+    "name": "Mobil Delvac Legend 15W-40 Protection",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_mobil_gs_333_plus",
+    "name": "Mobil GS 333 Plus",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_mobil_super_10w_40_semissintetico",
+    "name": "Mobil Super 10W-40 Semissintético",
+    "brand_code": "brd_mobil",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "10W-40"
+    }
+  },
+  {
+    "code": "prd_monroe_intelligent_suspension",
+    "name": "Monroe Intelligent Suspension",
+    "brand_code": "brd_monroe",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_monroe_ridesense",
+    "name": "Monroe RideSense",
+    "brand_code": "brd_monroe",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_motorlub_15w40_ci4",
+    "name": "Motorlub 15W40 CI4",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-CI4",
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_motorlub_20w50_sl",
+    "name": "MOTORLUB 20W50 SL",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-SL",
+      "viscosity": "20W50"
+    }
+  },
+  {
+    "code": "prd_motorlub_80w90_gl5",
+    "name": "Motorlub 80W90 GL5",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-GL5",
+      "viscosity": "80W90"
+    }
+  },
+  {
+    "code": "prd_motorlub_gear_plus_90_gl5",
+    "name": "Motorlub GEAR PLUS 90 GL5",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-GL5"
+    }
+  },
+  {
+    "code": "prd_motorlub_multi_transmission_atf_dexron_v",
+    "name": "Motorlub Multi Transmission ATF Dexron VI",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motorlub_protection_15w40_sl",
+    "name": "MOTORLUB PROTECTION 15W40 SL",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-SL",
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_motorlub_semi_synt_10w40_sn",
+    "name": "MOTORLUB SEMI SYNT 10W40 SN",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-SN",
+      "viscosity": "10W40"
+    }
+  },
+  {
+    "code": "prd_motorlub_synthetic_5w40_sn",
+    "name": "MOTORLUB SYNTHETIC 5W40 SN",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-SN",
+      "viscosity": "5W40"
+    }
+  },
+  {
+    "code": "prd_motorlub_synthetic_advanced_5w30_sn",
+    "name": "MOTORLUB SYNTHETIC ADVANCED 5W30 SN",
+    "brand_code": "brd_motorlub",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "API-SN",
+      "viscosity": "5W30"
+    }
+  },
+  {
+    "code": "prd_motorola_solutions_mototrbo",
+    "name": "MOTOTRBO",
+    "brand_code": "brd_motorola_solutions",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_motorola_solutions_sl500",
+    "name": "SL500",
+    "brand_code": "brd_motorola_solutions",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_8100_eco_nergy_5w_30",
+    "name": "MOTUL 8100 ECO-NERGY 5W-30",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_motul_8100_x_cess_gen2_5w_40",
+    "name": "MOTUL 8100 X-CESS GEN2 5W-40",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_motul_8100_x_clean_gen2_5w_40",
+    "name": "MOTUL 8100 X-CLEAN GEN2 5W-40",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_motul_8100_x_max_0w_40",
+    "name": "MOTUL 8100 X-MAX 0W-40",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "0W-40"
+    }
+  },
+  {
+    "code": "prd_motul_8100_x_power_10w_60",
+    "name": "MOTUL 8100 X-POWER 10W-60",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "10W-60"
+    }
+  },
+  {
+    "code": "prd_motul_atf_vi",
+    "name": "MOTUL ATF VI",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_auto_cool_expert_ultra",
+    "name": "MOTUL AUTO COOL EXPERT ULTRA",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_cetane_booster_diesel",
+    "name": "MOTUL CETANE BOOSTER DIESEL",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_diesel_system_clean",
+    "name": "MOTUL DIESEL SYSTEM CLEAN",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_dot_3_4",
+    "name": "MOTUL DOT 3&4",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 3&4"
+    }
+  },
+  {
+    "code": "prd_motul_dot_5_1",
+    "name": "MOTUL DOT 5.1",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 5.1"
+    }
+  },
+  {
+    "code": "prd_motul_dpf_cleaner_diesel",
+    "name": "MOTUL DPF CLEANER DIESEL",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_engine_flush",
+    "name": "MOTUL ENGINE FLUSH",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_gear_300_75w_90",
+    "name": "MOTUL GEAR 300 75W-90",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W-90"
+    }
+  },
+  {
+    "code": "prd_motul_gear_300_ls_75w_90",
+    "name": "MOTUL GEAR 300 LS 75W-90",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W-90"
+    }
+  },
+  {
+    "code": "prd_motul_mocool",
+    "name": "MOTUL MOCOOL",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_motylgear_75w_90",
+    "name": "MOTUL MOTYLGEAR 75W-90",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "75W-90"
+    }
+  },
+  {
+    "code": "prd_motul_multi_atf",
+    "name": "MOTUL MULTI ATF",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_multi_cvtf",
+    "name": "MOTUL MULTI CVTF",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_multi_dctf",
+    "name": "MOTUL MULTI DCTF",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_motul_rbf_700",
+    "name": "MOTUL RBF 700",
+    "brand_code": "brd_motul",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_moura_automotiva_convencional",
+    "name": "Automotiva Convencional",
+    "brand_code": "brd_moura",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_moura_automotivas_agm",
+    "name": "Automotivas AGM",
+    "brand_code": "brd_moura",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_moura_automotivas_efb",
+    "name": "Automotivas EFB",
+    "brand_code": "brd_moura",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_moura_automotivas_litio",
+    "name": "Automotivas Lítio",
+    "brand_code": "brd_moura",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_neopwr_bateria_12_8v_314ah",
+    "name": "Bateria 12,8V-314Ah",
+    "brand_code": "brd_neopwr",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_neopwr_bateria_51_2v_100ah",
+    "name": "Bateria 51,2V-100Ah",
+    "brand_code": "brd_neopwr",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_nexen_roadian_at_pro_ra8",
+    "name": "Roadian AT Pro RA8",
+    "brand_code": "brd_nexen",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_ngk_g_power",
+    "name": "G-Power",
+    "brand_code": "brd_ngk",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_ngk_iridium_ix",
+    "name": "Iridium IX",
+    "brand_code": "brd_ngk",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_ngk_laser_iridium",
+    "name": "Laser Iridium",
+    "brand_code": "brd_ngk",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_ngk_laser_platinum",
+    "name": "Laser Platinum",
+    "brand_code": "brd_ngk",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_ngk_v_power",
+    "name": "V-Power",
+    "brand_code": "brd_ngk",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_offshox_fx5",
+    "name": "OffShox FX5",
+    "brand_code": "brd_offshox",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_offshox_fx6",
+    "name": "OffShox FX6",
+    "brand_code": "brd_offshox",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_offshox_fx7",
+    "name": "OffShox FX7",
+    "brand_code": "brd_offshox",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_offshox_fx8",
+    "name": "OffShox FX8",
+    "brand_code": "brd_offshox",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_offshox_fxm",
+    "name": "OffShox FXM",
+    "brand_code": "brd_offshox",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_old_man_emu_ome_bp_51",
+    "name": "OME BP-51",
+    "brand_code": "brd_old_man_emu",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_old_man_emu_ome_mt64",
+    "name": "OME MT64",
+    "brand_code": "brd_old_man_emu",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_old_man_emu_ome_nitrocharger_plus",
+    "name": "OME NITROCHARGER PLUS",
+    "brand_code": "brd_old_man_emu",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_old_man_emu_ome_nitrocharger_sport",
+    "name": "OME NITROCHARGER SPORT",
+    "brand_code": "brd_old_man_emu",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_orbi_cool_tech_aditivo_para_combustivel",
+    "name": "Orbi Cool Tech – Aditivo para Combustível – Diesel",
+    "brand_code": "brd_orbi",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_orbi_fuel_tech_limpa_bico_injetor_diesel",
+    "name": "Orbi Fuel Tech – Limpa Bico Injetor – Diesel",
+    "brand_code": "brd_orbi",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_orbi_protetivo_para_radiadores_azul",
+    "name": "Protetivo para Radiadores – Azul",
+    "brand_code": "brd_orbi",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_cool_blue_intense",
+    "name": "COOL BLUE INTENSE",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_ledriving_cube_mx85_sp",
+    "name": "LEDriving Cube MX85 SP",
+    "brand_code": "brd_osram",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_ledriving_cube_mx85_wd",
+    "name": "LEDriving Cube MX85 WD",
+    "brand_code": "brd_osram",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_night_breaker_220",
+    "name": "NIGHT BREAKER 220",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_night_breaker_laser",
+    "name": "NIGHT BREAKER LASER",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_night_breaker_silver",
+    "name": "NIGHT BREAKER SILVER",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_original_line",
+    "name": "ORIGINAL LINE",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_ultra_life",
+    "name": "ULTRA LIFE",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_osram_xenarc_night_breaker_220",
+    "name": "XENARC NIGHT BREAKER 220",
+    "brand_code": "brd_osram",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_pace_fortrak_m_t",
+    "name": "Fortrak M/T",
+    "brand_code": "brd_pace",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "mt"
+    }
+  },
+  {
+    "code": "prd_pace_impero",
+    "name": "Impero",
+    "brand_code": "brd_pace",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_pace_zivaro_a_t",
+    "name": "Zivaro A/T",
+    "brand_code": "brd_pace",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_penna_off_road_pennalizadora",
+    "name": "Pennalizadora",
+    "brand_code": "brd_penna_off_road",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_petrox_atfx",
+    "name": "PETROX ATFX",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_petrox_chassix_2",
+    "name": "PETROX CHASSIX 2",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_petrox_extrema_d_15w40_ch4",
+    "name": "PETROX EXTREMA D 15W40 – CH4",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_petrox_extrema_turbo_15w40",
+    "name": "PETROX EXTREMA TURBO 15W40",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W40"
+    }
+  },
+  {
+    "code": "prd_petrox_gpx_eco_5w30",
+    "name": "PETROX GPX ECO 5W30",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W30"
+    }
+  },
+  {
+    "code": "prd_petrox_gpx_syn_5w40",
+    "name": "PETROX GPX SYN 5W40",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W40"
+    }
+  },
+  {
+    "code": "prd_petrox_tranx",
+    "name": "PETROX TRANX",
+    "brand_code": "brd_petrox",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_bluevision",
+    "name": "Philips BlueVision",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_longlife_ecovision",
+    "name": "Philips LongLife EcoVision",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_standard",
+    "name": "Philips Standard",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_access_hl",
+    "name": "Philips Ultinon Access HL",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_drive_2000",
+    "name": "Ultinon Drive 2000",
+    "brand_code": "brd_philips",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_drive_5000",
+    "name": "Ultinon Drive 5000",
+    "brand_code": "brd_philips",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_drive_5002c",
+    "name": "Ultinon Drive 5002C",
+    "brand_code": "brd_philips",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_drive_5100",
+    "name": "Ultinon Drive 5100",
+    "brand_code": "brd_philips",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_led",
+    "name": "Philips Ultinon LED",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_ultinon_pro3000",
+    "name": "Philips Ultinon Pro3000",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_vision_led",
+    "name": "Philips Vision LED",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_x_tremevision_pro150",
+    "name": "Philips X-tremeVision Pro150",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_philips_xenon_vision",
+    "name": "Philips Xenon Vision",
+    "brand_code": "brd_philips",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_pirelli_scorpion_all_terrain_plus",
+    "name": "SCORPION ALL TERRAIN PLUS",
+    "brand_code": "brd_pirelli",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_pirelli_scorpion_atr",
+    "name": "SCORPION ATR",
+    "brand_code": "brd_pirelli",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_pirelli_scorpion_ht",
+    "name": "SCORPION HT",
+    "brand_code": "brd_pirelli",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_pirelli_scorpion_mtr",
+    "name": "SCORPION MTR",
+    "brand_code": "brd_pirelli",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_cyber_px360",
+    "name": "Cyber PX360",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_fx360",
+    "name": "FX360",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_hl200",
+    "name": "HL200",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_keyless_360_light",
+    "name": "KEYLESS 360 LIGHT",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_ps220",
+    "name": "PS220",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_px360bt_starter",
+    "name": "PX360BT Starter",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_sp2230bt",
+    "name": "SP2230BT",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_sp2240bt",
+    "name": "SP2240BT",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_positron_tr420",
+    "name": "TR420",
+    "brand_code": "brd_positron",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_agro_2_0",
+    "name": "Agro 2.0",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_amortecedor_2_0",
+    "name": "Amortecedor 2.0",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_bypass_2_5",
+    "name": "Bypass 2.5",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_coilover_2_0",
+    "name": "Coilover 2.0",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_coilover_2_5",
+    "name": "Coilover 2.5",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_expedition",
+    "name": "Expedition",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_extreme_duty",
+    "name": "Extreme Duty",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_jeep_2_0",
+    "name": "Jeep 2.0",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_overlanding_2_5",
+    "name": "Overlanding 2.5",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_premium_pick_ups_2_0",
+    "name": "Premium Pick Ups 2.0",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_premium_pick_ups_2_5",
+    "name": "Premium Pick Ups 2.5",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_ps_amortecedores_troller_lift",
+    "name": "Troller Lift",
+    "brand_code": "brd_ps_amortecedores",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_rancho_quicklift_loaded",
+    "name": "quickLIFT Loaded",
+    "brand_code": "brd_rancho",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_rancho_rockgear",
+    "name": "rockGEAR",
+    "brand_code": "brd_rancho",
+    "sheet_type": "suspension",
+    "specs": {}
+  },
+  {
+    "code": "prd_renogy_one_core",
+    "name": "Renogy ONE Core",
+    "brand_code": "brd_renogy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_renogy_shadowflux",
+    "name": "SHADOWFLUX",
+    "brand_code": "brd_renogy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadstar_dashcam_dvr",
+    "name": "Dashcam DVR",
+    "brand_code": "brd_roadstar",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadstar_kits_cameras_360o",
+    "name": "Kits Câmeras 360º",
+    "brand_code": "brd_roadstar",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadstar_kits_smart_line",
+    "name": "Kits Smart Line",
+    "brand_code": "brd_roadstar",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadstar_led_line",
+    "name": "Led Line",
+    "brand_code": "brd_roadstar",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadstar_pro_line",
+    "name": "Pro Line",
+    "brand_code": "brd_roadstar",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadstar_rs_231br_sc_pro_line",
+    "name": "RS-231BR SC Pro Line",
+    "brand_code": "brd_roadstar",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadx_rxquest_at",
+    "name": "RXQUEST AT",
+    "brand_code": "brd_roadx",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadx_rxquest_at61",
+    "name": "RXQUEST AT61",
+    "brand_code": "brd_roadx",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadx_rxquest_mt",
+    "name": "RXQUEST MT",
+    "brand_code": "brd_roadx",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_roadx_rxquest_su01",
+    "name": "RXQUEST SU01",
+    "brand_code": "brd_roadx",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_sabo_linha_classicos_sabo",
+    "name": "Linha Clássicos SABÓ",
+    "brand_code": "brd_sabo",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_sanfonar_capota_retratil_easy",
+    "name": "Capota Retrátil Easy",
+    "brand_code": "brd_sanfonar",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_sanfonar_capota_retratil_sanfonar",
+    "name": "Capota Retrátil SanfonaR",
+    "brand_code": "brd_sanfonar",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_schulz_air_plus",
+    "name": "Air Plus",
+    "brand_code": "brd_schulz",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_coolant_hd_ultra_concentrado",
+    "name": "Shell Coolant HD ULTRA Concentrado",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_coolant_longlife_pronto_para_uso",
+    "name": "Shell Coolant LONGLIFE Pronto para Uso",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_hx3",
+    "name": "Shell Helix HX3",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_hx6_flex_sl",
+    "name": "Shell Helix HX6 FLEX SL",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_hx7",
+    "name": "Shell Helix HX7",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_hx7_sp",
+    "name": "Shell Helix HX7 SP",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_hx8_professional_av",
+    "name": "Shell Helix HX8 PROFESSIONAL AV",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_hx8_sp",
+    "name": "Shell Helix HX8 SP",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_ultra_ect_c2",
+    "name": "Shell Helix ULTRA ECT C2",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_ultra_prof_av",
+    "name": "Shell Helix ULTRA PROF AV",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_helix_ultra_sp",
+    "name": "Shell Helix ULTRA SP",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_rimula_lme_plus",
+    "name": "Shell Rimula LME PLUS",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_rimula_r5_le",
+    "name": "Shell Rimula R5 LE",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_rimula_rt4x",
+    "name": "Shell Rimula RT4X",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_spirax_s2_a",
+    "name": "Shell Spirax S2 A",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_spirax_s3_atf_md3",
+    "name": "Shell Spirax S3 ATF MD3",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_spirax_s3_ax",
+    "name": "Shell Spirax S3 AX",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_spirax_s4_atf_hdx",
+    "name": "Shell Spirax S4 ATF HDX",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_spirax_s6_atf_x",
+    "name": "Shell Spirax S6 ATF X",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shell_spirax_s6_axme",
+    "name": "Shell Spirax S6 AXME",
+    "brand_code": "brd_shell",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_shocklight_kit_led_atmosfera_rgb",
+    "name": "KIT LED ATMOSFERA RGB",
+    "brand_code": "brd_shocklight",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_shocklight_kit_led_tuning_rgb",
+    "name": "KIT LED TUNING RGB",
+    "brand_code": "brd_shocklight",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_sumatra_pangolim",
+    "name": "Pangolim",
+    "brand_code": "brd_sumatra",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_tarponn_barra_de_led_pro_15_cm",
+    "name": "BARRA DE LED PRO 15 CM",
+    "brand_code": "brd_tarponn",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_tecfil_ecoligna",
+    "name": "EcoLigna",
+    "brand_code": "brd_tecfil",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_tecfil_max_vision",
+    "name": "Tecfil Max Vision",
+    "brand_code": "brd_tecfil",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_tecfil_max_vision_plus",
+    "name": "Tecfil Max Vision Plus",
+    "brand_code": "brd_tecfil",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_tendaro_spaco_150",
+    "name": "Spaco 150",
+    "brand_code": "brd_tendaro",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_tendaro_svelta_120",
+    "name": "Svelta 120",
+    "brand_code": "brd_tendaro",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_tendaro_toldo_lateral_tendaro",
+    "name": "Toldo Lateral Tendaro",
+    "brand_code": "brd_tendaro",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_texaco_marfak_mp2",
+    "name": "Marfak MP2",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_texaco_multigear_ep_sae_85w_140",
+    "name": "Multigear EP SAE 85W-140",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "85W-140"
+    }
+  },
+  {
+    "code": "prd_texaco_multigear_ep_sae_90",
+    "name": "Multigear EP SAE 90",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_texaco_multigear_premium_ep_sae_85w_140",
+    "name": "Multigear Premium EP SAE 85W-140",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "85W-140"
+    }
+  },
+  {
+    "code": "prd_texaco_texamatic_7045e",
+    "name": "Texamatic 7045E",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_texaco_texamatic_b",
+    "name": "Texamatic B",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_texaco_universal_ep_90",
+    "name": "Universal EP 90",
+    "brand_code": "brd_texaco",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_approach",
+    "name": "Approach",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_caprock",
+    "name": "Caprock",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_foothill",
+    "name": "Foothill",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_force_3",
+    "name": "Force 3",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_interstate",
+    "name": "Interstate",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_motion_3",
+    "name": "Motion 3",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_motion_xt",
+    "name": "Motion XT",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_outbound",
+    "name": "Outbound",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_pacific",
+    "name": "Pacific",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_pulse",
+    "name": "Pulse",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_pulse_2",
+    "name": "Pulse 2",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_ranger",
+    "name": "Ranger",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_sidekick",
+    "name": "Sidekick",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_slidebar_evo",
+    "name": "SlideBar Evo",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_smartrack_xt",
+    "name": "SmartRack XT",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_squarebar_evo",
+    "name": "SquareBar Evo",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_tepui_explorer_kukenam",
+    "name": "Tepui Explorer Kukenam",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_touring",
+    "name": "Touring",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_vector",
+    "name": "Vector",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_widesky",
+    "name": "Widesky",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_wingbar_edge",
+    "name": "WingBar Edge",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_thule_wingbar_evo",
+    "name": "WingBar Evo",
+    "brand_code": "brd_thule",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_tirreno_aditech_ot_c",
+    "name": "ADITECH OT-C",
+    "brand_code": "brd_tirreno",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_tirreno_fluidtech_fluido_para_freio_dot",
+    "name": "Fluidtech – Fluido para freio DOT 4 LV",
+    "brand_code": "brd_tirreno",
+    "sheet_type": "fluid",
+    "specs": {
+      "spec": "DOT 4 LV"
+    }
+  },
+  {
+    "code": "prd_totalenergies_classic_5_sl_sae_20w_50",
+    "name": "CLASSIC 5 SL SAE 20W-50",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "20W-50"
+    }
+  },
+  {
+    "code": "prd_totalenergies_classic_9_sn_5w_30",
+    "name": "CLASSIC 9 SN 5W-30",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_totalenergies_quartz_7000_10w_40",
+    "name": "QUARTZ 7000 10W-40",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "10W-40"
+    }
+  },
+  {
+    "code": "prd_totalenergies_quartz_7000_sn_15w_40",
+    "name": "QUARTZ 7000 SN 15W-40",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_totalenergies_quartz_9000_5w_40",
+    "name": "QUARTZ 9000 5W-40",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-40"
+    }
+  },
+  {
+    "code": "prd_totalenergies_quartz_9000_future_xt_5w_3",
+    "name": "QUARTZ 9000 FUTURE XT 5W-30",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_totalenergies_quartz_ineo_mc3_5w_30",
+    "name": "QUARTZ INEO MC3 5W-30",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_totalenergies_quartz_ineo_mdc_5w_30",
+    "name": "QUARTZ INEO MDC 5W-30",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "5W-30"
+    }
+  },
+  {
+    "code": "prd_totalenergies_rubia_optima_1100_15w_40",
+    "name": "Rubia Optima 1100 15W-40",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_totalenergies_rubia_tir_7400_15w_40",
+    "name": "Rubia TIR 7400 15W-40",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "15W-40"
+    }
+  },
+  {
+    "code": "prd_totalenergies_rubia_tir_8600_10w_40",
+    "name": "Rubia TIR 8600 10W-40",
+    "brand_code": "brd_totalenergies",
+    "sheet_type": "fluid",
+    "specs": {
+      "viscosity": "10W-40"
+    }
+  },
+  {
+    "code": "prd_toyo_tires_open_country_a_t_ii",
+    "name": "Open Country A/T II",
+    "brand_code": "brd_toyo_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_toyo_tires_open_country_a_t_iii",
+    "name": "Open Country A/T III",
+    "brand_code": "brd_toyo_tires",
+    "sheet_type": "tire",
+    "specs": {
+      "usage_type": "at"
+    }
+  },
+  {
+    "code": "prd_toyo_tires_open_country_h_t",
+    "name": "Open Country H/T",
+    "brand_code": "brd_toyo_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_toyo_tires_open_country_m_t",
+    "name": "Open Country M/T",
+    "brand_code": "brd_toyo_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_toyo_tires_open_country_r_t_trail",
+    "name": "Open Country R/T Trail",
+    "brand_code": "brd_toyo_tires",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_track_bed_rack",
+    "name": "Bed Rack",
+    "brand_code": "brd_track",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_track_truckliner",
+    "name": "Truckliner",
+    "brand_code": "brd_track",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_tudor_agm",
+    "name": "Tudor AGM",
+    "brand_code": "brd_tudor",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_tudor_efb",
+    "name": "Tudor EFB",
+    "brand_code": "brd_tudor",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_tudor_leve",
+    "name": "Tudor Leve",
+    "brand_code": "brd_tudor",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_usiquimica_ecotec_arla_32",
+    "name": "Ecotec ARLA 32",
+    "brand_code": "brd_usiquimica",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valeo_evollution",
+    "name": "Evollution",
+    "brand_code": "brd_valeo",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_valeo_evollution_extra",
+    "name": "Evollution Extra",
+    "brand_code": "brd_valeo",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_valeo_linha_cx",
+    "name": "Linha CX",
+    "brand_code": "brd_valeo",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_valeo_linha_plus",
+    "name": "Linha Plus",
+    "brand_code": "brd_valeo",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_advanced",
+    "name": "Advanced",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_advanced_gear_oil",
+    "name": "Advanced Gear Oil",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_competition",
+    "name": "Competition",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_competition_synthetic_blend",
+    "name": "Competition Synthetic Blend",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_hp_gear",
+    "name": "HP Gear",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_premium_blue",
+    "name": "Premium Blue",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_premium_protection",
+    "name": "Premium Protection",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_syn_gard",
+    "name": "Syn Gard",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_turbo_diesel",
+    "name": "Turbo Diesel",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_valvoline_turbo_diesel_transmission",
+    "name": "Turbo Diesel Transmission",
+    "brand_code": "brd_valvoline",
+    "sheet_type": "fluid",
+    "specs": {}
+  },
+  {
+    "code": "prd_victron_energy_inverter_rs_smart",
+    "name": "Inverter RS Smart",
+    "brand_code": "brd_victron_energy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_victron_energy_multiplus_ii",
+    "name": "Multiplus-II",
+    "brand_code": "brd_victron_energy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_victron_energy_orion_xs",
+    "name": "Orion XS",
+    "brand_code": "brd_victron_energy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_victron_energy_smartshunt",
+    "name": "SmartShunt",
+    "brand_code": "brd_victron_energy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_victron_energy_smartsolar",
+    "name": "SmartSolar",
+    "brand_code": "brd_victron_energy",
+    "sheet_type": "electrical",
+    "specs": {}
+  },
+  {
+    "code": "prd_warn_serie_20_xl",
+    "name": "Serie 20 XL",
+    "brand_code": "brd_warn",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_warn_vr_evo",
+    "name": "VR EVO",
+    "brand_code": "brd_warn",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_warn_zeon",
+    "name": "ZEON",
+    "brand_code": "brd_warn",
+    "sheet_type": "accessory",
+    "specs": {}
+  },
+  {
+    "code": "prd_wega_carga_pesada",
+    "name": "Carga Pesada",
+    "brand_code": "brd_wega",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_wega_flat_blade",
+    "name": "Flat Blade",
+    "brand_code": "brd_wega",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_wega_hibrida",
+    "name": "Híbrida",
+    "brand_code": "brd_wega",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_wega_multi_adaptadores",
+    "name": "Multi Adaptadores",
+    "brand_code": "brd_wega",
+    "sheet_type": "wear_part",
+    "specs": {}
+  },
+  {
+    "code": "prd_xbri_forza_at",
+    "name": "Forza AT",
+    "brand_code": "brd_xbri",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_xbri_forza_at2",
+    "name": "Forza AT2",
+    "brand_code": "brd_xbri",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_xbri_forza_ht",
+    "name": "Forza HT",
+    "brand_code": "brd_xbri",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_xbri_forza_mt",
+    "name": "Forza MT",
+    "brand_code": "brd_xbri",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_xbri_forza_mt2",
+    "name": "Forza MT2",
+    "brand_code": "brd_xbri",
+    "sheet_type": "tire",
+    "specs": {}
+  },
+  {
+    "code": "prd_yara_arla32_adblue",
+    "name": "ARLA32 (AdBlue)",
+    "brand_code": "brd_yara",
+    "sheet_type": "fluid",
+    "specs": {}
+  }
+]

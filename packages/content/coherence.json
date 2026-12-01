@@ -1,0 +1,377 @@
+[
+  {
+    "code": "coh_avance_sem_toldo",
+    "when": {
+      "record": {
+        "item_code": "itm_avance"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_toldo"
+      }
+    },
+    "question_key": "coherence.avance_sem_toldo"
+  },
+  {
+    "code": "coh_bandeja_sem_geladeira",
+    "when": {
+      "record": {
+        "item_code": "itm_bandeja_geladeira"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_geladeira"
+      }
+    },
+    "question_key": "coherence.bandeja_sem_geladeira"
+  },
+  {
+    "code": "coh_barraca_teto_sem_rack",
+    "when": {
+      "record": {
+        "item_code": "itm_barraca_teto"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_rack_teto"
+      }
+    },
+    "question_key": "coherence.barraca_teto_sem_rack"
+  },
+  {
+    "code": "coh_base_guincho_sem_guincho",
+    "when": {
+      "record": {
+        "item_code": "itm_base_guincho"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_guincho"
+      }
+    },
+    "question_key": "coherence.base_guincho_sem_guincho"
+  },
+  {
+    "code": "coh_bateria_menor",
+    "when": {
+      "record": {
+        "item_code": "itm_bateria"
+      },
+      "compare": {
+        "key": "capacity_ah",
+        "op": "lt"
+      }
+    },
+    "unless": null,
+    "question_key": "coherence.bateria_menor"
+  },
+  {
+    "code": "coh_bau_teto_sem_rack",
+    "when": {
+      "record": {
+        "item_code": "itm_bau_teto"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_rack_teto"
+      }
+    },
+    "question_key": "coherence.bau_teto_sem_rack"
+  },
+  {
+    "code": "coh_bomba_agua_sem_reservatorio",
+    "when": {
+      "record": {
+        "item_code": "itm_bomba_agua_camping"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_reservatorio_agua"
+      }
+    },
+    "question_key": "coherence.bomba_agua_sem_reservatorio"
+  },
+  {
+    "code": "coh_bomba_transferencia_sem_tanque",
+    "when": {
+      "record": {
+        "item_code": "itm_bomba_transferencia"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_tanque_suplementar"
+      }
+    },
+    "question_key": "coherence.bomba_transferencia_sem_tanque"
+  },
+  {
+    "code": "coh_cabo_guincho_sem_guincho",
+    "when": {
+      "record": {
+        "item_code": "itm_cabo_guincho"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_guincho"
+      }
+    },
+    "question_key": "coherence.cabo_guincho_sem_guincho"
+  },
+  {
+    "code": "coh_carregador_dcdc_sem_bateria_auxiliar",
+    "when": {
+      "record": {
+        "item_code": "itm_carregador_dcdc"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_bateria_auxiliar"
+      }
+    },
+    "question_key": "coherence.carregador_dcdc_sem_bateria_auxiliar"
+  },
+  {
+    "code": "coh_controlador_sem_painel_solar",
+    "when": {
+      "record": {
+        "item_code": "itm_controlador_carga"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_painel_solar"
+      }
+    },
+    "question_key": "coherence.controlador_sem_painel_solar"
+  },
+  {
+    "code": "coh_controle_guincho_sem_guincho",
+    "when": {
+      "record": {
+        "item_code": "itm_controle_guincho"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_guincho"
+      }
+    },
+    "question_key": "coherence.controle_guincho_sem_guincho"
+  },
+  {
+    "code": "coh_corretor_caster_sem_lift",
+    "when": {
+      "record": {
+        "item_code": "itm_corretor_caster"
+      }
+    },
+    "unless": {
+      "installed": {
+        "sheet_type": "suspension",
+        "has_field": "lift_height"
+      }
+    },
+    "question_key": "coherence.corretor_caster_sem_lift"
+  },
+  {
+    "code": "coh_gancho_guincho_sem_guincho",
+    "when": {
+      "record": {
+        "item_code": "itm_gancho_guincho"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_guincho"
+      }
+    },
+    "question_key": "coherence.gancho_guincho_sem_guincho"
+  },
+  {
+    "code": "coh_guia_cabo_sem_guincho",
+    "when": {
+      "record": {
+        "item_code": "itm_guia_cabo"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_guincho"
+      }
+    },
+    "question_key": "coherence.guia_cabo_sem_guincho"
+  },
+  {
+    "code": "coh_isolador_sem_bateria_auxiliar",
+    "when": {
+      "record": {
+        "item_code": "itm_isolador_baterias"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_bateria_auxiliar"
+      }
+    },
+    "question_key": "coherence.isolador_sem_bateria_auxiliar"
+  },
+  {
+    "code": "coh_lift_menor",
+    "when": {
+      "record": {
+        "sheet_type": "suspension"
+      },
+      "compare": {
+        "key": "lift_height",
+        "op": "lt"
+      }
+    },
+    "unless": null,
+    "question_key": "coherence.lift_menor"
+  },
+  {
+    "code": "coh_pia_sem_reservatorio",
+    "when": {
+      "record": {
+        "item_code": "itm_pia_embarcada"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_reservatorio_agua"
+      }
+    },
+    "question_key": "coherence.pia_sem_reservatorio"
+  },
+  {
+    "code": "coh_pneu_maior_sem_lift",
+    "when": {
+      "record": {
+        "sheet_type": "tire"
+      },
+      "compare": {
+        "key": "tire_size",
+        "op": "gt"
+      }
+    },
+    "unless": {
+      "installed": {
+        "sheet_type": "suspension",
+        "has_field": "lift_height"
+      }
+    },
+    "question_key": "coherence.pneu_maior_sem_lift"
+  },
+  {
+    "code": "coh_pneu_maior_sem_relacao",
+    "when": {
+      "record": {
+        "sheet_type": "tire"
+      },
+      "compare": {
+        "key": "tire_size",
+        "op": "gt"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_relacao_diferencial"
+      }
+    },
+    "question_key": "coherence.pneu_maior_sem_relacao"
+  },
+  {
+    "code": "coh_pneu_menor",
+    "when": {
+      "record": {
+        "sheet_type": "tire"
+      },
+      "compare": {
+        "key": "tire_size",
+        "op": "lt"
+      }
+    },
+    "unless": null,
+    "question_key": "coherence.pneu_menor"
+  },
+  {
+    "code": "coh_pre_filtro_sem_snorkel",
+    "when": {
+      "record": {
+        "item_code": "itm_pre_filtro_ciclonico"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_snorkel"
+      }
+    },
+    "question_key": "coherence.pre_filtro_sem_snorkel"
+  },
+  {
+    "code": "coh_prolongador_bieleta_sem_lift",
+    "when": {
+      "record": {
+        "item_code": "itm_prolongador_bieleta"
+      }
+    },
+    "unless": {
+      "installed": {
+        "sheet_type": "suspension",
+        "has_field": "lift_height"
+      }
+    },
+    "question_key": "coherence.prolongador_bieleta_sem_lift"
+  },
+  {
+    "code": "coh_radio_px_sem_antena",
+    "when": {
+      "record": {
+        "item_code": "itm_radio_px"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_antena"
+      }
+    },
+    "question_key": "coherence.radio_px_sem_antena"
+  },
+  {
+    "code": "coh_radio_vhf_sem_antena",
+    "when": {
+      "record": {
+        "item_code": "itm_radio_vhf"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_antena"
+      }
+    },
+    "question_key": "coherence.radio_vhf_sem_antena"
+  },
+  {
+    "code": "coh_solenoide_guincho_sem_guincho",
+    "when": {
+      "record": {
+        "item_code": "itm_solenoide_guincho"
+      }
+    },
+    "unless": {
+      "installed": {
+        "item_code": "itm_guincho"
+      }
+    },
+    "question_key": "coherence.solenoide_guincho_sem_guincho"
+  }
+]

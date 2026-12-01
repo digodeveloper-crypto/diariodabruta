@@ -1,0 +1,218 @@
+[
+  {
+    "code": "occ_travessia_agua",
+    "name": "Travessia de água",
+    "terrains": [
+      "ter_agua"
+    ],
+    "post_inspections": [
+      {
+        "inspection_key": "inspection.post_trip.agua_diferencial_dianteiro",
+        "component_code": "cmp_diferencial_dianteiro",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_diferencial_traseiro",
+        "component_code": "cmp_diferencial_traseiro",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_cambio",
+        "component_code": "cmp_cambio",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_caixa_transferencia",
+        "component_code": "cmp_caixa_transferencia",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_oleo_motor",
+        "component_code": "cmp_motor",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_filtro_ar",
+        "component_code": "cmp_admissao",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_freios",
+        "component_code": "cmp_freios",
+        "safety": true
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_rolamentos",
+        "component_code": "cmp_semieixos_cubos",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.agua_eletrica",
+        "component_code": "cmp_eletrica",
+        "safety": false
+      }
+    ],
+    "advance_reminders": []
+  },
+  {
+    "code": "occ_lama_pesada",
+    "name": "Lama pesada",
+    "terrains": [
+      "ter_lama"
+    ],
+    "post_inspections": [
+      {
+        "inspection_key": "inspection.post_trip.lama_freios",
+        "component_code": "cmp_freios",
+        "safety": true
+      },
+      {
+        "inspection_key": "inspection.post_trip.lama_lavagem",
+        "component_code": "cmp_carroceria",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.lama_radiador",
+        "component_code": "cmp_arrefecimento",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.lama_amortecedores_dianteiros",
+        "component_code": "cmp_suspensao_dianteira",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.lama_amortecedores_traseiros",
+        "component_code": "cmp_suspensao_traseira",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.lama_rodas",
+        "component_code": "cmp_rodas_pneus",
+        "safety": true
+      }
+    ],
+    "advance_reminders": []
+  },
+  {
+    "code": "occ_areia",
+    "name": "Areia",
+    "terrains": [
+      "ter_areia"
+    ],
+    "post_inspections": [
+      {
+        "inspection_key": "inspection.post_trip.areia_freios",
+        "component_code": "cmp_freios",
+        "safety": true
+      },
+      {
+        "inspection_key": "inspection.post_trip.areia_lavagem",
+        "component_code": "cmp_carroceria",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.areia_filtro_ar",
+        "component_code": "cmp_admissao",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.areia_rolamentos",
+        "component_code": "cmp_semieixos_cubos",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.areia_correias",
+        "component_code": "cmp_motor",
+        "safety": false
+      }
+    ],
+    "advance_reminders": []
+  },
+  {
+    "code": "occ_impacto_por_baixo",
+    "name": "Impacto por baixo",
+    "terrains": [
+      "ter_pedra"
+    ],
+    "post_inspections": [
+      {
+        "inspection_key": "inspection.post_trip.impacto_carter",
+        "component_code": "cmp_motor",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.impacto_tanque",
+        "component_code": "cmp_combustivel",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.impacto_cambio",
+        "component_code": "cmp_cambio",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.impacto_escape",
+        "component_code": "cmp_escape",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.impacto_direcao",
+        "component_code": "cmp_direcao",
+        "safety": true
+      },
+      {
+        "inspection_key": "inspection.post_trip.impacto_suspensao_dianteira",
+        "component_code": "cmp_suspensao_dianteira",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.impacto_suspensao_traseira",
+        "component_code": "cmp_suspensao_traseira",
+        "safety": false
+      }
+    ],
+    "advance_reminders": []
+  },
+  {
+    "code": "occ_superaquecimento",
+    "name": "Superaquecimento",
+    "terrains": [
+      "ter_serra",
+      "ter_lama"
+    ],
+    "post_inspections": [
+      {
+        "inspection_key": "inspection.post_trip.superaquecimento_nivel",
+        "component_code": "cmp_arrefecimento",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.superaquecimento_fluido",
+        "component_code": "cmp_arrefecimento",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.superaquecimento_mangueiras",
+        "component_code": "cmp_arrefecimento",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.superaquecimento_vazamento",
+        "component_code": "cmp_arrefecimento",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.superaquecimento_ventoinha",
+        "component_code": "cmp_arrefecimento",
+        "safety": false
+      },
+      {
+        "inspection_key": "inspection.post_trip.superaquecimento_oleo",
+        "component_code": "cmp_motor",
+        "safety": false
+      }
+    ],
+    "advance_reminders": []
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "code": "ter_agua",
+    "name": "Água",
+    "effects": [
+      {
+        "component_code": "cmp_admissao",
+        "inspection_key": "inspection.terrain.agua_tomada_ar",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_admissao",
+        "inspection_key": "inspection.terrain.agua_profundidade",
+        "safety": false
+      }
+    ]
+  },
+  {
+    "code": "ter_lama",
+    "name": "Lama",
+    "effects": [
+      {
+        "component_code": "cmp_arrefecimento",
+        "inspection_key": "inspection.terrain.lama_radiador",
+        "safety": false
+      }
+    ]
+  },
+  {
+    "code": "ter_areia",
+    "name": "Areia",
+    "effects": [
+      {
+        "component_code": "cmp_rodas_pneus",
+        "inspection_key": "inspection.terrain.areia_pneus",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_direcao",
+        "inspection_key": "inspection.terrain.areia_direcao",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_freios",
+        "inspection_key": "inspection.terrain.areia_freios",
+        "safety": true
+      }
+    ]
+  },
+  {
+    "code": "ter_serra",
+    "name": "Serra",
+    "effects": [
+      {
+        "component_code": "cmp_freios",
+        "inspection_key": "inspection.terrain.serra_fluido_freio",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_arrefecimento",
+        "inspection_key": "inspection.terrain.serra_arrefecimento",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_embreagem",
+        "inspection_key": "inspection.terrain.serra_embreagem",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_motor",
+        "inspection_key": "inspection.terrain.serra_correia_dentada",
+        "safety": false
+      }
+    ]
+  },
+  {
+    "code": "ter_pedra",
+    "name": "Pedra",
+    "effects": [
+      {
+        "component_code": "cmp_suspensao_dianteira",
+        "inspection_key": "inspection.terrain.pedra_reaperto_dianteira",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_suspensao_traseira",
+        "inspection_key": "inspection.terrain.pedra_reaperto_traseira",
+        "safety": true
+      }
+    ]
+  },
+  {
+    "code": "ter_poeira",
+    "name": "Poeira",
+    "effects": [
+      {
+        "component_code": "cmp_admissao",
+        "inspection_key": "inspection.terrain.poeira_filtro_ar",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_interior",
+        "inspection_key": "inspection.terrain.poeira_filtro_cabine",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_combustivel",
+        "inspection_key": "inspection.terrain.poeira_filtro_combustivel",
+        "safety": false
+      }
+    ]
+  },
+  {
+    "code": "ter_asfalto_longo",
+    "name": "Asfalto longo",
+    "effects": [
+      {
+        "component_code": "cmp_rodas_pneus",
+        "inspection_key": "inspection.terrain.asfalto_pneus",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_rodas_pneus",
+        "inspection_key": "inspection.terrain.asfalto_alinhamento",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_freios",
+        "inspection_key": "inspection.terrain.asfalto_freios",
+        "safety": true
+      },
+      {
+        "component_code": "cmp_eletrica",
+        "inspection_key": "inspection.terrain.asfalto_luzes",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_carroceria",
+        "inspection_key": "inspection.terrain.asfalto_limpador",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_arrefecimento",
+        "inspection_key": "inspection.terrain.asfalto_arrefecimento",
+        "safety": false
+      },
+      {
+        "component_code": "cmp_motor",
+        "inspection_key": "inspection.terrain.asfalto_oleo_motor",
+        "safety": false
+      }
+    ]
+  }
+]
