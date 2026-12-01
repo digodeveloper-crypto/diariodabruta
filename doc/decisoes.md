@@ -483,6 +483,49 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Alternativas consideradas:** esperar a B5, deixando a baseline sem textos até a onda 4; guardar as três formas em todas as chaves, mesmo quando a frase é igual; guardar a chave de cada opção dentro de `sheets.json`, o que mudaria o esquema da C1.
 - **Números:** a reserva da C2b passa a ser D-045 a D-048.
 
+## D-045. Intervalos da baseline: uma página por linha e a faixa pelo menor valor (C2b; BAS-01, BAS-02)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C2b, com o QA de acordo; registrada pelo orquestrador.
+- **O que aconteceu:** o PRD pede fonte anotada para todo intervalo, mas não diz o que fazer quando páginas diferentes dão números diferentes nem quando a página dá uma faixa.
+- **Decisão:**
+  1. Cada linha de `intervals.json` vem de uma página só, com o trecho lido e a data. Números de páginas diferentes não se misturam.
+  2. Só entra recomendação geral, nunca presa a um modelo de veículo.
+  3. Páginas aceitas: fabricante de componente ou de lubrificante, entidade do setor e imprensa técnica ou automotiva (BAS-02). Blog de loja ou de oficina, sozinho, não basta.
+  4. Quando a página dá uma faixa, entra o menor valor, e a faixa inteira fica no relatório do sistema. São 7 linhas: filtro de óleo, filtro de combustível, correia dentada, vela, óleo do diferencial, graxa do cardan e mangueira do radiador.
+  5. Para fluido e peça, o número é intervalo de troca; para serviço, é periodicidade.
+- **Motivo:** fato conferido ou fato fora. O menor valor da faixa é o lado prudente e continua sendo um número que a página traz.
+- **Aberto para o responsável:** confirmar a regra do menor valor ou escolher outra.
+
+## D-046. Fator de uso severo fica nulo (C2b; BAS-01)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C2b, depois da reprovação do QA; registrada pelo orquestrador.
+- **O que aconteceu:** a primeira entrega trazia o fator 0,50 para todo intervalo. As seis páginas lidas sustentam a metade do prazo só para óleo do motor, filtro de óleo e filtro de ar, e o app aplica o fator a todos os intervalos.
+- **Decisão:** o fator fica nulo na baseline. A proposta de 0,50, com as fontes, fica em `packages/content/reports/estrutura.md`.
+- **Motivo:** fato conferido ou fato fora; ninguém inventa intervalo.
+- **Aberto para o responsável:** adotar 0,50 com as fontes do relatório ou manter nulo.
+
+## D-047. Inspeções da baseline: fonte e marcação de segurança (C2b; BAS-01, BAS-08, CHK-05)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C2b, com o QA de acordo; registrada pelo orquestrador.
+- **Decisão:**
+  1. A página sustenta o que conferir; o momento vem do checklist. Páginas aceitas: fabricante, órgão público, entidade do setor e imprensa técnica ou automotiva.
+  2. Nenhum número e nenhuma marca no texto da inspeção.
+  3. Uma linha tem segurança verdadeiro quando o tema é um dos de BAS-08 (segue o item ou o componente) ou quando trata da fixação de algo preso ao carro (CHK-05).
+  4. A linha padrão da ficha de pneu tem segurança verdadeiro; as outras linhas padrão, não.
+- **Motivo:** BAS-08 lista os temas de segurança e CHK-05 trata do que vai preso ao carro; os dois juntos cobrem o que pode ferir alguém.
+- **Aberto para o responsável:** a segurança por fixação além dos temas de BAS-08; a linha padrão de pneu com segurança; os pivôs da suspensão, que ficaram sem a marca porque BAS-08 não os lista. Tudo isso entra na aprovação dos itens de segurança, na C5.
+
+## D-048. Onde fica a fonte de terrenos e ocorrências, e a forma dos textos da baseline (C2b; BAS-01, CHK-11, DSG-07)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C2b e orquestrador, com o QA de acordo.
+- **Decisão:**
+  1. Os esquemas de `terrains.json` e `occurrences.json` não têm campo de fonte. A página e o trecho de cada inspeção de saída e de volta ficam só nos relatórios de sistema.
+  2. Toda inspeção de linha com segurança verdadeiro (de item, padrão, de saída por terreno e de volta por ocorrência) e toda pergunta de coerência estão em texto neutro, sem primeira pessoa, no molde do `doc/DESIGN.md`, 11.2. Um teste do `pnpm check` confere.
+  3. As inspeções de linha sem segurança ficam na voz do carro (CHK-11). Nenhuma depende de gênero, por isso nenhuma chave precisou das três formas de apelido.
+  4. `packages/texts` ganhou `tsconfig.json` e o script de conferência de tipos, além do arquivo e do teste. Carregador, tipo e API são da B5.
+- **Motivo:** o `doc/DESIGN.md` (11.1 e 11.2) pede texto neutro em item de segurança e em aviso da interface, e a spec, seção 10, só dá voz a lembrete e checklist. A primeira entrega trazia esses textos na voz do carro; o orquestrador devolveu antes de integrar.
+- **Aberto para o responsável:** o `doc/DESIGN.md`, 11.1, cita a voz do checklist no cartão "Na trilha" e na frase do resumo. Se as instruções de inspeção sem segurança também tiverem de ser neutras, a troca é só de texto, em `packages/texts/baseline.json`.
+
 ## D-049. Medição da B3a no Cloud Run: o agente instala a ferramenta, cria o projeto e liga a cobrança (B3a; PLT-10)
 
 - **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
