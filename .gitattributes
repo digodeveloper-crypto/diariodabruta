@@ -1,0 +1,25 @@
+# Código e configuração: sempre LF, em qualquer máquina.
+* text=auto eol=lf
+
+# Documentos do projeto que já existiam: entram byte a byte como estão (GIT-09).
+CLAUDE.md -text
+doc/PRD.md -text
+doc/SPEC.md -text
+doc/SPLIT.md -text
+doc/PROGRESSO.md -text
+doc/brief-cinema-1-identidade.md -text
+doc/brief-cinema-2-prototipos.md -text
+
+# Registro de decisões, criado por B1: LF.
+doc/decisoes.md text eol=lf
+
+# Binários.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
