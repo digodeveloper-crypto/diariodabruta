@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "intervals.schema.json",
+  "title": "intervals.json",
+  "description": "Intervalos genéricos e fator de uso severo. Destino: dict_interval e dict_meta. Sem fonte, a linha não existe (BAS-02).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["severe_factor", "intervals"],
+  "properties": {
+    "severe_factor": {
+      "description": "Fator inicial de uso severo, com a fonte. Nulo se não houver fonte.",
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "source_title", "source_url", "checked_at"],
+          "properties": {
+            "value": { "type": "number", "minimum": 0.1, "maximum": 1, "multipleOf": 0.01 },
+            "source_title": { "$ref": "common.schema.json#/$defs/text" },
+            "source_url": { "$ref": "common.schema.json#/$defs/source_url" },
+            "checked_at": { "$ref": "common.schema.json#/$defs/date" }
+          }
+        }
+      ]
+    },
+    "intervals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["item_code", "source_title", "source_url", "checked_at"],
+        "properties": {
+          "item_code": { "$ref": "common.schema.json#/$defs/item_code" },
+          "km": {
+            "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/positive_integer" }]
+          },
+          "months": {
+            "description": "Meses de calendário.",
+            "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/positive_integer" }]
+          },
+          "source_title": { "$ref": "common.schema.json#/$defs/text" },
+          "source_url": { "$ref": "common.schema.json#/$defs/source_url" },
+          "checked_at": { "$ref": "common.schema.json#/$defs/date" },
+          "approved_by": {
+            "description": "Preenchido só pelo responsável (BAS-08).",
+            "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/text" }]
+          }
+        },
+        "anyOf": [
+          { "required": ["km"], "properties": { "km": { "type": "integer" } } },
+          { "required": ["months"], "properties": { "months": { "type": "integer" } } }
+        ]
+      }
+    }
+  }
+}

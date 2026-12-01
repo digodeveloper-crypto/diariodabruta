@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "coherence.schema.json",
+  "title": "coherence.json",
+  "description": "Regras de pergunta entre upgrades (DIC-19, UPG-11). Destino: dict_coherence_rule. O formato de when e unless é fechado: qualquer chave fora dele é recusada.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "when", "question_key"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/coherence_code" },
+      "when": {
+        "description": "Condição sobre o registro que está sendo salvo.",
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["record"],
+        "properties": {
+          "record": { "$ref": "#/$defs/match" },
+          "compare": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key", "op"],
+            "properties": {
+              "key": { "$ref": "common.schema.json#/$defs/field_key" },
+              "op": { "enum": ["gt", "lt"] }
+            }
+          }
+        }
+      },
+      "unless": {
+        "description": "Exceção: a regra não dispara se o veículo tem um upgrade instalado que casa.",
+        "anyOf": [
+          { "type": "null" },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["installed"],
+            "properties": {
+              "installed": { "$ref": "#/$defs/match" }
+            }
+          }
+        ]
+      },
+      "question_key": { "$ref": "common.schema.json#/$defs/texts_key" }
+    }
+  },
+  "$defs": {
+    "match": {
+      "description": "Casa quando todas as chaves presentes batem. Pelo menos uma chave.",
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "sheet_type": { "$ref": "common.schema.json#/$defs/sheet_type" },
+        "item_code": { "$ref": "common.schema.json#/$defs/item_code" },
+        "has_field": { "$ref": "common.schema.json#/$defs/field_key" }
+      }
+    }
+  }
+}

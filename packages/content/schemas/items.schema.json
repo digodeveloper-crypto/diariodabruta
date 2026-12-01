@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "items.schema.json",
+  "title": "items.json",
+  "description": "Itens. Destino: dict_item.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name", "sheet_type", "simple_service", "has_expiry", "safety"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/item_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "sheet_type": { "$ref": "common.schema.json#/$defs/sheet_type" },
+      "default_component": {
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/component_code" }]
+      },
+      "simple_service": { "type": "boolean" },
+      "has_expiry": { "type": "boolean" },
+      "safety": { "type": "boolean" },
+      "system": {
+        "description": "Sistema do veículo.",
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/text" }]
+      }
+    }
+  }
+}

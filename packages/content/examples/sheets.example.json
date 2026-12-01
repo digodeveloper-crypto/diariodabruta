@@ -1,0 +1,130 @@
+[
+  {
+    "type": "fluid",
+    "default_inspection_key": "inspection.default.fluid",
+    "fields": [
+      {
+        "key": "component",
+        "label_key": "sheet.field.component",
+        "kind": "option",
+        "essential": true,
+        "essential_when": null,
+        "options": null,
+        "unit": null,
+        "sort": 10
+      },
+      {
+        "key": "viscosity",
+        "label_key": "sheet.fluid.viscosity",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "spec",
+        "label_key": "sheet.fluid.spec",
+        "kind": "text",
+        "essential": false,
+        "sort": 30
+      }
+    ]
+  },
+  {
+    "type": "accessory",
+    "default_inspection_key": "inspection.default.accessory",
+    "fields": [
+      {
+        "key": "weight_kg",
+        "label_key": "sheet.accessory.weight_kg",
+        "kind": "measure",
+        "essential": false,
+        "unit": "kg",
+        "sort": 10
+      },
+      {
+        "key": "wiring",
+        "label_key": "sheet.accessory.wiring",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "direct",
+          "switched"
+        ],
+        "sort": 20
+      },
+      {
+        "key": "exemplo_opcao",
+        "label_key": "sheet.accessory.exemplo_opcao",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "a",
+          "b"
+        ],
+        "sort": 30
+      },
+      {
+        "key": "exemplo_detalhe",
+        "label_key": "sheet.accessory.exemplo_detalhe",
+        "kind": "text",
+        "essential": false,
+        "essential_when": {
+          "key": "exemplo_opcao",
+          "equals": "b"
+        },
+        "sort": 40
+      },
+      {
+        "key": "exemplo_data",
+        "label_key": "sheet.accessory.exemplo_data",
+        "kind": "date",
+        "essential": false,
+        "sort": 50
+      },
+      {
+        "key": "exemplo_sim_nao",
+        "label_key": "sheet.accessory.exemplo_sim_nao",
+        "kind": "boolean",
+        "essential": false,
+        "sort": 60
+      },
+      {
+        "key": "exemplo_numero",
+        "label_key": "sheet.accessory.exemplo_numero",
+        "kind": "number",
+        "essential": false,
+        "sort": 70
+      }
+    ]
+  },
+  {
+    "type": "service",
+    "default_inspection_key": "inspection.default.service",
+    "fields": [
+      {
+        "key": "oil_level",
+        "label_key": "sheet.service.oil_level",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "ok",
+          "low",
+          "not_checked"
+        ],
+        "sort": 10
+      },
+      {
+        "key": "tires_state",
+        "label_key": "sheet.service.tires_state",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "ok",
+          "attention",
+          "not_checked"
+        ],
+        "sort": 20
+      }
+    ]
+  }
+]

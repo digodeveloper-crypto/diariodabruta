@@ -1,0 +1,15 @@
+[
+  {
+    "code": "brd_marca_exemplo",
+    "name": "Marca Exemplo",
+    "categories": [
+      "wear_part",
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_outra_marca_exemplo",
+    "name": "Outra Marca Exemplo",
+    "categories": []
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "products.schema.json",
+  "title": "products.json",
+  "description": "Linhas principais de cada marca. Destino: dict_product.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name", "brand_code", "sheet_type", "specs"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/product_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "brand_code": { "$ref": "common.schema.json#/$defs/brand_code" },
+      "sheet_type": { "$ref": "common.schema.json#/$defs/sheet_type" },
+      "specs": {
+        "description": "Campos da ficha que o produto preenche, por chave de campo.",
+        "type": "object",
+        "propertyNames": { "$ref": "common.schema.json#/$defs/field_key" },
+        "additionalProperties": { "$ref": "common.schema.json#/$defs/field_value" }
+      }
+    }
+  }
+}

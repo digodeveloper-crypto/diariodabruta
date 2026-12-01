@@ -1,0 +1,15 @@
+[
+  {
+    "code": "cmp_exemplo_um",
+    "name": "Componente de exemplo um",
+    "optional": false,
+    "system": "sistema de exemplo",
+    "sort": 10
+  },
+  {
+    "code": "cmp_exemplo_dois",
+    "name": "Componente de exemplo dois",
+    "optional": true,
+    "sort": 20
+  }
+]

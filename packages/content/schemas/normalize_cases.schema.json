@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "normalize_cases.schema.json",
+  "title": "normalize_cases.json",
+  "description": "Casos de teste de normalize (spec, seção 5.2). Não vai para o banco. A lista ganha uma linha a cada erro encontrado.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["input", "output"],
+    "properties": {
+      "input": { "type": "string" },
+      "output": { "type": "string" }
+    }
+  }
+}

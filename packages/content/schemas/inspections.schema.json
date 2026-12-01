@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "inspections.schema.json",
+  "title": "inspections.json",
+  "description": "Inspeção pré-viagem específica de um item ou padrão de uma ficha. Destino: dict_inspection. Exatamente um entre item_code e sheet_type; a inspeção específica (com item_code) tem fonte.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["text_key", "safety"],
+    "properties": {
+      "item_code": {
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/item_code" }]
+      },
+      "sheet_type": {
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/sheet_type" }]
+      },
+      "text_key": { "$ref": "common.schema.json#/$defs/texts_key" },
+      "safety": { "type": "boolean" },
+      "source_url": {
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/source_url" }]
+      },
+      "approved_by": {
+        "description": "Preenchido só pelo responsável (BAS-08).",
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/text" }]
+      }
+    },
+    "oneOf": [
+      {
+        "required": ["item_code", "source_url"],
+        "properties": {
+          "item_code": { "type": "string" },
+          "sheet_type": { "type": "null" },
+          "source_url": { "type": "string" }
+        }
+      },
+      {
+        "required": ["sheet_type"],
+        "properties": {
+          "sheet_type": { "type": "string" },
+          "item_code": { "type": "null" }
+        }
+      }
+    ]
+  }
+}

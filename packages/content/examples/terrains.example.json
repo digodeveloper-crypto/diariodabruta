@@ -1,0 +1,23 @@
+[
+  {
+    "code": "ter_exemplo_um",
+    "name": "Terreno de exemplo um",
+    "effects": [
+      {
+        "component_code": "cmp_exemplo_um",
+        "inspection_key": "inspection.terrain.exemplo_um",
+        "safety": false
+      },
+      {
+        "item_code": "itm_exemplo_dois",
+        "inspection_key": "inspection.terrain.exemplo_dois",
+        "safety": false
+      }
+    ]
+  },
+  {
+    "code": "ter_exemplo_dois",
+    "name": "Terreno de exemplo dois",
+    "effects": []
+  }
+]

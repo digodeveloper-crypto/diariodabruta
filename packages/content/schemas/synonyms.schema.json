@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "synonyms.schema.json",
+  "title": "synonyms.json",
+  "description": "Sinônimos. Destino: dict_synonym.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["text", "item_code", "kind"],
+    "properties": {
+      "text": { "$ref": "common.schema.json#/$defs/text" },
+      "item_code": { "$ref": "common.schema.json#/$defs/item_code" },
+      "kind": { "enum": ["popular", "slang", "abbreviation", "misspelling"] }
+    }
+  }
+}

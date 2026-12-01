@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Formatos comuns aos arquivos da baseline",
+  "description": "Definições usadas pelos esquemas dos arquivos de packages/content (spec, seções 3.6 e 5.1). Campo opcional pode ser omitido ou vir como null.",
+  "$defs": {
+    "sheet_type": {
+      "description": "Uma das sete fichas.",
+      "enum": ["fluid", "wear_part", "tire", "suspension", "electrical", "accessory", "service"]
+    },
+    "item_code": {
+      "description": "Código de item da baseline.",
+      "type": "string",
+      "pattern": "^itm_[a-z0-9_]{3,40}$"
+    },
+    "brand_code": {
+      "description": "Código de marca da baseline.",
+      "type": "string",
+      "pattern": "^brd_[a-z0-9_]{3,40}$"
+    },
+    "product_code": {
+      "description": "Código de produto da baseline.",
+      "type": "string",
+      "pattern": "^prd_[a-z0-9_]{3,40}$"
+    },
+    "component_code": {
+      "description": "Código de componente.",
+      "type": "string",
+      "pattern": "^cmp_[a-z0-9_]{3,40}$"
+    },
+    "location_code": {
+      "description": "Código de local do carro.",
+      "type": "string",
+      "pattern": "^loc_[a-z0-9_]{3,40}$"
+    },
+    "terrain_code": {
+      "description": "Código de terreno.",
+      "type": "string",
+      "pattern": "^ter_[a-z0-9_]{3,40}$"
+    },
+    "occurrence_code": {
+      "description": "Código de ocorrência.",
+      "type": "string",
+      "pattern": "^occ_[a-z0-9_]{3,40}$"
+    },
+    "document_code": {
+      "description": "Código de modelo de documento.",
+      "type": "string",
+      "pattern": "^doc_[a-z0-9_]{3,40}$"
+    },
+    "coherence_code": {
+      "description": "Código de regra de coerência.",
+      "type": "string",
+      "pattern": "^coh_[a-z0-9_]{3,40}$"
+    },
+    "text": {
+      "description": "Texto de uma linha, sem espaço no começo nem no fim.",
+      "type": "string",
+      "pattern": "^\\S(.*\\S)?$"
+    },
+    "texts_key": {
+      "description": "Chave de um texto de packages/texts (text_key, inspection_key, label_key, question_key). Sem espaços.",
+      "type": "string",
+      "pattern": "^\\S+$"
+    },
+    "field_key": {
+      "description": "Chave de campo de ficha (dict_sheet_field.key). Sem espaços.",
+      "type": "string",
+      "pattern": "^\\S+$"
+    },
+    "field_value": {
+      "description": "Valor de um campo de ficha.",
+      "type": ["string", "number", "boolean"]
+    },
+    "source_url": {
+      "description": "Endereço da fonte.",
+      "type": "string",
+      "pattern": "^https?://\\S+$"
+    },
+    "date": {
+      "description": "Dia de calendário, AAAA-MM-DD.",
+      "type": "string",
+      "format": "date"
+    },
+    "unit": {
+      "description": "Unidade canônica de normalize (regras 2.9 e 2.10 da seção 5.2).",
+      "enum": ["a", "ah", "pol", "v", "w", "mm", "cm", "kg", "lb", "ml", "l", "psi", "bar", "km", "cv", "hp"]
+    },
+    "positive_integer": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

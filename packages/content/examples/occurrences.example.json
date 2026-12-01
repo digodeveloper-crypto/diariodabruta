@@ -1,0 +1,31 @@
+[
+  {
+    "code": "occ_exemplo_um",
+    "name": "Ocorrência de exemplo um",
+    "terrains": [
+      "ter_exemplo_um"
+    ],
+    "post_inspections": [
+      {
+        "inspection_key": "inspection.post_trip.exemplo_um",
+        "component_code": "cmp_exemplo_um",
+        "safety": false
+      }
+    ],
+    "advance_reminders": [
+      {
+        "item_code": "itm_exemplo_um",
+        "advance_km": 100,
+        "source_title": "Exemplo de formato: não é fonte real",
+        "source_url": "https://example.com/exemplo-de-fonte"
+      }
+    ]
+  },
+  {
+    "code": "occ_exemplo_nada",
+    "name": "Ocorrência de exemplo sem efeito",
+    "terrains": [],
+    "post_inspections": [],
+    "advance_reminders": []
+  }
+]

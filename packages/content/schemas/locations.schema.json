@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "locations.schema.json",
+  "title": "locations.json",
+  "description": "Locais do carro. Destino: dict_location.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/location_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" }
+    }
+  }
+}

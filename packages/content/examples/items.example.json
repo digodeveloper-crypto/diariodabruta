@@ -1,0 +1,30 @@
+[
+  {
+    "code": "itm_exemplo_um",
+    "name": "Item de exemplo um",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_exemplo_um",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "sistema de exemplo"
+  },
+  {
+    "code": "itm_exemplo_dois",
+    "name": "Item de exemplo dois",
+    "sheet_type": "accessory",
+    "simple_service": false,
+    "has_expiry": true,
+    "safety": false
+  },
+  {
+    "code": "itm_exemplo_tres",
+    "name": "Item de exemplo três",
+    "sheet_type": "service",
+    "default_component": null,
+    "simple_service": true,
+    "has_expiry": false,
+    "safety": false,
+    "system": null
+  }
+]

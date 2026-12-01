@@ -1,0 +1,21 @@
+[
+  {
+    "sheet_type": "wear_part",
+    "text_key": "inspection.default.wear_part",
+    "safety": false
+  },
+  {
+    "item_code": "itm_exemplo_um",
+    "text_key": "inspection.item.exemplo_um",
+    "safety": false,
+    "source_url": "https://example.com/exemplo-de-fonte",
+    "approved_by": null
+  },
+  {
+    "item_code": null,
+    "sheet_type": "accessory",
+    "text_key": "inspection.default.accessory",
+    "safety": false,
+    "source_url": null
+  }
+]

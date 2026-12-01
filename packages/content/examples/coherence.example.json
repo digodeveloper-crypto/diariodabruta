@@ -1,0 +1,31 @@
+[
+  {
+    "code": "coh_exemplo_pneu_maior",
+    "when": {
+      "record": {
+        "sheet_type": "tire"
+      },
+      "compare": {
+        "key": "tire_size",
+        "op": "gt"
+      }
+    },
+    "unless": {
+      "installed": {
+        "sheet_type": "suspension",
+        "has_field": "lift_height"
+      }
+    },
+    "question_key": "coherence.exemplo_pneu_maior"
+  },
+  {
+    "code": "coh_exemplo_item",
+    "when": {
+      "record": {
+        "item_code": "itm_exemplo_dois"
+      }
+    },
+    "unless": null,
+    "question_key": "coherence.exemplo_item"
+  }
+]

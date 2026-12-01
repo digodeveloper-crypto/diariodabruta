@@ -1,0 +1,14 @@
+[
+  {
+    "phrase": "troquei o item de exemplo um",
+    "term": "item de exemplo um",
+    "expected_item": "itm_exemplo_um",
+    "reserved": false
+  },
+  {
+    "phrase": "instalei o exemplão dois",
+    "term": "exemplão dois",
+    "expected_item": "itm_exemplo_dois",
+    "reserved": true
+  }
+]
