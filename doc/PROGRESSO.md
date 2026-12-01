@@ -8,10 +8,11 @@ Criado em 01/12/2026, a partir do split, com todas as tarefas como "a fazer".
 
 ## Onde estamos
 
-- Onda atual: 1 (identidade, servidor local e início da baseline). A onda 0 está concluída: B1 integrada.
-- B2 e C1 integradas. D1 em andamento com a Cinema (painel pane-875), na cópia de trabalho `C:\diariodabruta-wt\D1` (decisão D-012). QA ativo (painel pane-864).
-- C3 em andamento de novo (painel pane-874), depois das respostas do responsável (D-027). A Cinema abriu 2 designers (painéis pane-877 e pane-878).
-- Nenhuma pergunta aberta ao responsável. Faltam na onda 1: a escolha da identidade (fim da D1) e a revisão da lista de frases (C3).
+- Ondas abertas: a 1, só na trilha de design (D1), e a 2, na trilha técnica (exceção das ondas 1 a 3 do split). A trilha técnica da onda 1 está concluída: B2, C1 e C3 integradas.
+- D1 em andamento com a Cinema (painel pane-875), na cópia de trabalho `C:\diariodabruta-wt\D1` (decisão D-012). QA ativo (painel pane-864).
+- A Cinema trabalha com o diretor (pane-875) e 2 designers (pane-877 e pane-878). Falta na onda 1 a escolha da identidade pelo responsável, ao fim da D1.
+- Onda 2, trilha técnica: C2a, B3a e B3b delegadas. Paradas à espera do responsável: B3c (cinco notas fiscais reais e contas e chaves dos fornecedores de IA) e B3e (dois aparelhos Android de verdade). D2a espera a identidade escolhida.
+- Com a Cinema (3 painéis) e as três tarefas técnicas, os 6 painéis estão ocupados.
 - O repositório é público, por decisão do responsável, para a proteção do ramo principal funcionar na conta gratuita.
 
 ## Tarefas
@@ -22,13 +23,13 @@ Criado em 01/12/2026, a partir do split, com todas as tarefas como "a fazer".
 | 1 | D1 | Pedido 1 da Cinema: 10 direções de identidade | `feature/DSG-03-identidade` | em andamento | Delegada em 01/12/2026, depois das respostas do responsável (D-023): entrega em `doc/identidade/`; a Cinema é um diretor de design (painel pane-875, Opus 5.5, esforço alto) com até 2 designers. |
 | 1 | B2 | Supabase e sincronização locais, com a primeira tabela | `feature/DEF-01-servidor-local` | integrada | Aprovada pelo QA em 01/12/2026, na 1ª entrega. No `main` como `d342f26` (pull request 3, entrada por rebase). Agente: Fable 5.2, esforço alto (servidor e segurança). Decisões D-014 a D-022. O nome vazio no cadastro sem nome foi resolvido pelo responsável na D-028: a tela de cadastro pede o nome (B6). |
 | 1 | C1 | Esquemas da baseline, normalização e busca | `feature/BAS-05-esquemas-normalizacao` | integrada | Aprovada pelo QA em 01/12/2026, na 1ª entrega. No `main` como `5a2697e` (pull request 4, entrada por rebase, depois de trazida para cima da B2 sem mudança em `packages/`). Agente: Fable 5.2, esforço alto (regras de cálculo). Decisões D-025 e D-026; os onze padrões da D-026 foram aceitos pelo responsável (D-029). |
-| 1 | C3 | Lista de 200 frases de teste da baseline | `feature/BAS-11-frases-de-teste` | em andamento | Delegada em 01/12/2026. Agente: Sonnet 5.5, esforço alto (painel pane-874). Este agente não faz C2a, C2b nem C4. Parou antes de escrever e voltou a andar com a D-027: o agente escreve as 200 frases e o responsável troca as dele na revisão; o item esperado é código provisório, conciliado quando a baseline existir. |
+| 1 | C3 | Lista de 200 frases de teste da baseline | `feature/BAS-11-frases-de-teste` | integrada | Aprovada pelo QA em 01/12/2026, na 2ª entrega. Revisada pelo responsável em 01/12/2026: lista aprovada como está. No `main` como `2de4e16` (pull request 7, entrada por rebase). Agente: Sonnet 5.5, esforço alto; não faz C2a, C2b nem C4. Os códigos de item esperado são provisórios (D-027), a conciliar com a baseline. |
 | 2 | D2a | Pedido 2 da Cinema: 5 protótipos navegáveis | `feature/DSG-12-prototipos` | a fazer | |
-| 2 | C2a | Baseline, primeira parte: estrutura e amostra de itens | `feature/BAS-01-baseline-estrutura` | a fazer | |
-| 2 | B3a | Prova: registro sem sinal entre Android e web | `feature/PLT-10-prova-sincronizacao` | a fazer | |
-| 2 | B3b | Prova: mesmo código de tela no Android e na web | `feature/PLT-01-prova-tela-unica` | a fazer | |
-| 2 | B3c | Prova: foto de nota vira proposta, com custo medido | `feature/IA-02-prova-nota` | a fazer | |
-| 2 | B3e | Prova: notificação local com o app fechado | `feature/LEM-08-prova-notificacao` | a fazer | |
+| 2 | C2a | Baseline, primeira parte: estrutura e amostra de itens | `feature/BAS-01-baseline-estrutura` | em andamento | Delegada em 01/12/2026. Agente: Fable 5.2, esforço alto (o split pede o mais alto: conteúdo com fonte). Não é o agente da C3 e não lê a lista de frases. |
+| 2 | B3a | Prova: registro sem sinal entre Android e web | `feature/PLT-10-prova-sincronizacao` | em andamento | Delegada em 01/12/2026. Agente: Fable 5.2, esforço alto (sincronização). Decisões D-031 a D-035; vaga 1 do ambiente local (D-030). |
+| 2 | B3b | Prova: mesmo código de tela no Android e na web | `feature/PLT-01-prova-tela-unica` | em andamento | Delegada em 01/12/2026. Agente: Fable 5.2, esforço alto (sincronização e segurança). Decisões D-036 a D-040; vaga 2 do ambiente local (D-030). |
+| 2 | B3c | Prova: foto de nota vira proposta, com custo medido | `feature/IA-02-prova-nota` | parada | Trava: cinco notas fiscais reais cedidas pelo responsável e contas e chaves dos fornecedores de IA criadas por ele. |
+| 2 | B3e | Prova: notificação local com o app fechado | `feature/LEM-08-prova-notificacao` | parada | Trava: dois aparelhos Android de verdade, operados pelo responsável ou pelo QA. |
 | 3 | D2b | doc/DESIGN.md | `feature/DSG-12-design-md` | a fazer | |
 | 3 | C2b | Baseline, segunda parte: levantamento completo | `feature/BAS-01-baseline-completa` | a fazer | |
 | 3 | B3d | Prova: termo fora da baseline passa pelo funil | `feature/DIC-01-prova-funil` | a fazer | |
@@ -107,8 +108,8 @@ Só o responsável libera. A lista e a ordem são as do split.
 | --- | --- | --- |
 | 1 | Criação do repositório no GitHub e proteção do ramo principal (B1) | liberado em 01/12/2026: o agente cria o repositório privado `diariodabruta` na conta já logada; se a proteção não puder ser aplicada, para e o responsável decide. A conta gratuita recusou a proteção em repositório privado (erro 403); em 01/12/2026 o responsável decidiu tornar o repositório público |
 | 2 | Escolha da identidade entre as 10 direções (fim de D1) | não chegou |
-| 3 | Revisão da lista de frases de teste (C3) | não chegou |
-| 4 | Cinco notas fiscais reais e contas e chaves dos fornecedores de IA e de e-mail (B3c, B3d, B3f) | não chegou |
+| 3 | Revisão da lista de frases de teste (C3) | liberado em 01/12/2026: o responsável revisou a lista e aprovou como está; os 11 termos que não aparecem escritos na frase ficam mantidos |
+| 4 | Cinco notas fiscais reais e contas e chaves dos fornecedores de IA e de e-mail (B3c, B3d, B3f) | aguarda o responsável desde 01/12/2026, quando a onda 2 abriu na trilha técnica. A B3c está parada por isso |
 | 5 | Escolha do protótipo entre as 5 opções (fim de D2a) | não chegou |
 | 6 | Conta e serviço no Cloud Run (B4) | não chegou |
 | 7 | Aprovação de `doc/DESIGN.md` (D2b) | não chegou |
@@ -149,3 +150,8 @@ Só o responsável libera. A lista e a ordem são as do split.
 - 01/12/2026: D1 delegada à Cinema: diretor de design no painel pane-875 (Opus 5.5, esforço alto), com até 2 designers, na cópia de trabalho `C:\diariodabruta-wt\D1`. Opus 5.5 porque a entrega é de criação e o responsável escolhe entre as 10 direções; o QA confere contra o pedido.
 - 01/12/2026: lição do orquestrador: enquanto houver tarefa aberta que escreve em `doc/decisoes.md`, o orquestrador não acrescenta decisões ao arquivo; integra a tarefa primeiro e numera as suas depois. Uma renumeração pedida por engano à B2 foi desfeita antes da integração, e o commit integrado é o mesmo que o QA aprovou.
 - 01/12/2026: o responsável respondeu quatro perguntas, registradas em `doc/decisoes.md`: D-027 (o agente da C3 escreve as 200 frases e ele troca as dele na revisão; item esperado como código provisório), D-028 (a tela de cadastro por e-mail pede o nome; fica para a B6) e D-029 (os onze padrões da C1 passam a valer). C3 retomada no painel pane-874. A Cinema trabalha com o diretor (pane-875) e 2 designers (pane-877 e pane-878): com o QA à parte, são 4 painéis de tarefa, dentro do limite de 6.
+- 01/12/2026: QA reprovou a C3 pela primeira vez: uma frase reservada tinha o mesmo termo, depois de normalizado, que uma frase de ajuste, e um termo não aparecia na frase dele. Corrigido pelo agente.
+- 01/12/2026: QA aprovou a C3 na 2ª entrega (painel pane-864): 200 frases, 50 reservadas, 200 termos normalizados distintos, arquivo válido no esquema da C1, sem marca nem dado pessoal. Ressalvas para o responsável: códigos de item provisórios; 11 termos que não aparecem escritos na frase; possível peça repetida entre "pré-filtro de diesel" e "decantador", a resolver na conciliação com a baseline; todas as frases são do agente.
+- 01/12/2026: revisão da lista de frases pelo responsável (ponto de parada 3, e parte do "Pronto quando" da C3): lista aprovada como está, com os 11 termos mantidos. As frases dele e dos comentários do perfil podem entrar depois, por tarefa nova, antes da C4.
+- 01/12/2026: C3 integrada. Ramo trazido para cima do `main` sem mudança no arquivo; `pnpm check` passou. Pull request 7, entrada por rebase; no `main` como `2de4e16`. Nenhuma esteira do GitHub rodou. Painel pane-874 fechado, cópia de trabalho e ramos apagados. Trilha técnica da onda 1 concluída.
+- 01/12/2026: trilha técnica da onda 2 aberta, sem esperar a escolha da identidade (exceção das ondas 1 a 3). C2a, B3a e B3b delegadas, as três em Fable 5.2 com esforço alto, como o split pede. B3c e B3e paradas, à espera de material do responsável. D2a espera a identidade. Decisão D-030 do orquestrador: como as provas sobem e ficam guardadas, faixas de números de decisão, emuladores e vagas.

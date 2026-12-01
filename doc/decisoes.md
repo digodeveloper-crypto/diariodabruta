@@ -240,3 +240,15 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
 - **Decisão:** os onze padrões listados na D-026 deixam de ser provisórios e passam a valer como estão. Se algum incomodar no uso real, muda por tarefa nova, com teste.
 - **Alternativas apresentadas:** rever um por um agora; manter como provisórios até o fim da prova técnica.
+
+## D-030. Provas técnicas (B3a a B3f): o que sobe, como o ramo fica guardado, numeração, emuladores e vagas (orquestrador)
+
+- **Data:** 01/12/2026. **Decidido por:** orquestrador.
+- **O que aconteceu:** o split diz que o código das provas é descartável e fica no ramo da tarefa, guardado sem integrar, e que só sobem `doc/decisoes.md` e os conjuntos de teste reaproveitáveis de `e2e/`. Não diz como separar as duas partes num ramo só. Além disso, várias provas escrevem em `doc/decisoes.md` ao mesmo tempo, e a máquina tem emuladores Android de outro projeto.
+- **Decisão:**
+  1. Depois da aprovação do QA, o agente deixa o ramo com dois commits: o primeiro só com o que sobe (`doc/decisoes.md` e, se houver, os testes reaproveitáveis de `e2e/`), o segundo com o código de prova. O orquestrador integra só o primeiro, por pull request. Depois, o ramo da tarefa fica no GitHub com o código de prova por cima do `main`, sem pull request: é assim que ele fica guardado.
+  2. Cada prova recebe do orquestrador, ao ser delegada, uma faixa de números de decisão, para duas provas não usarem o mesmo número: B3a, de D-031 a D-035; B3b, de D-036 a D-040. Número da faixa que não for usado fica sem uso. Quem precisar de mais pede ao orquestrador.
+  3. Cada prova que usa emulador cria o seu, com nome começando por `ddb-`, a partir de imagem de sistema já instalada na máquina, e o apaga ao terminar. Nenhuma prova toca em emulador de outro projeto. Baixar componente que peça aceite de licença é ponto de parada: o agente para e o orquestrador chama o responsável.
+  4. Cada prova sobe o próprio ambiente local numa vaga diferente (D-017): B3a na vaga 1, B3b na vaga 2.
+- **Motivo:** um ramo por tarefa, como manda o `CLAUDE.md`; nenhum código descartável no ramo principal; nenhuma renumeração de decisão depois da aprovação do QA.
+- **Alternativas:** dois ramos por prova (foge de "um ramo por tarefa"); guardar o ramo de prova só na máquina (perde-se com a pasta); numerar as decisões na hora da integração (muda o commit que o QA aprovou).
