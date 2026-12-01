@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folha de avaliação · Diário da Bruta</title>
+<link rel="stylesheet" href="../identidade/fontes/archivo/fonte.css">
+<link rel="stylesheet" href="comum/base.css">
+<style>
+  .av-linha { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--pg-linha); }
+  @media (min-width: 720px) { .av-linha { grid-template-columns: 300px 1fr; align-items: center; } }
+  .av-linha b { font-size: 15px; }
+  .av-linha small { display: block; color: var(--pg-suave); font-weight: 400; }
+  .av-notas { display: flex; gap: 6px; flex-wrap: wrap; margin: 0; padding: 0; border: 0; min-width: 0; }
+  .av-notas label { position: relative; }
+  .av-notas input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .av-notas span { display: inline-flex; width: 48px; height: 48px; align-items: center; justify-content: center; border: 1px solid #8a8a86; border-radius: 8px; font-weight: 700; background: #fff; }
+  .av-notas input:checked + span { background: #1b1b1b; color: #fff; border-color: #1b1b1b; }
+  .av-notas input:focus-visible + span { outline: 3px solid #2f5d8a; outline-offset: 2px; }
+  .av-obs { width: 100%; min-height: 64px; margin-top: 6px; font: inherit; padding: 8px; border: 1px solid #8a8a86; border-radius: 8px; }
+  .av-botoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+  .av-botao { font: inherit; padding: 10px 16px; border-radius: 8px; border: 1px solid #1b1b1b; background: #fff; color: #1b1b1b; cursor: pointer; min-height: 48px; }
+  .av-botao.principal { background: #1b1b1b; color: #fff; }
+  .av-rolagem { overflow-x: auto; }
+  .av-tabela { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .av-tabela th, .av-tabela td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--pg-linha); }
+  .av-tabela thead th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--pg-suave); }
+  .av-folha h2 a { text-decoration: none; }
+  .av-folha h2 a:hover { text-decoration: underline; }
+  .av-rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; }
+  .av-rodape a { text-decoration: none; padding: 10px 14px; border: 1px solid var(--pg-linha); border-radius: 8px; background: #fff; }
+  @media print { .pt-topo, .av-botoes, .av-rodape { display: none; } body { background: #fff; } .pt-secao { break-inside: avoid-page; } }
+</style>
+</head>
+<body>
+<nav class="pt-topo" aria-label="Entrega"><a class="pt-topo-titulo" href="index.html">Diário da Bruta · 5 protótipos</a><span class="pt-topo-onde">Folha de avaliação</span><span class="pt-topo-mais"><a href="index.html">Os 5 protótipos</a><a href="comparacao.html">Comparação</a></span></nav>
+<main class="pt-conteudo">
+  <h1>Folha de avaliação</h1>
+  <p class="pt-intro">Para cada protótipo, dê de 1 a 5 em cada critério (1 = não, 5 = muito). Vale testar ao ar livre, com sol, e com uma mão só. As notas ficam guardadas só neste navegador; no fim, use "Copiar minhas notas" para mandar o resultado. A escolha é sua.</p>
+
+  <section class="pt-secao">
+    <h2>Critérios</h2>
+    <div class="av-rolagem"><table class="av-tabela">
+      <thead><tr><th>Critério</th><th>Pergunta</th></tr></thead>
+      <tbody id="criterios"></tbody>
+    </table></div>
+  </section>
+
+  <div id="folhas"></div>
+
+  <section class="pt-secao">
+    <h2>Resumo</h2>
+    <div class="av-rolagem"><table class="av-tabela" id="resumo" style="min-width:760px"></table></div>
+    <div class="av-botoes">
+      <button type="button" class="av-botao principal" id="copiar">Copiar minhas notas</button>
+      <button type="button" class="av-botao" id="imprimir">Imprimir</button>
+      <button type="button" class="av-botao" id="limpar">Apagar minhas notas</button>
+      <span id="aviso" class="pt-legenda" role="status" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <footer class="av-rodape"><a href="comparacao.html">← Comparação</a><a href="recomendacao.html">Recomendação da Cinema (por último) →</a></footer>
+</main>
+<script>
+(function () {
+  /* Os critérios e as perguntas são os do pedido, na mesma ordem. */
+  var CRITERIOS = [
+    ['primeira', 'Primeira impressão', 'Parece um app feito por quem tem 4x4?'],
+    ['clareza', 'Clareza', 'Em cada tela, fica óbvio o que fazer?'],
+    ['lancar', 'Lançar', 'Registrar um serviço é rápido e gostoso?'],
+    ['lembrete', 'Lembrete', 'O aviso chama a atenção na medida certa?'],
+    ['achar', 'Achar', 'Encontro o fusível da tomada em segundos?'],
+    ['checklist', 'Checklist', 'Eu usaria isso antes de sair para a trilha?'],
+    ['sol', 'Sol e uma mão', 'Dá para usar na rua, com uma mão?'],
+    ['seriedade', 'Seriedade', 'O relatório e a página da oficina passam confiança?'],
+    ['bruta', 'A Bruta', 'A voz do carro está bem aproveitada, sem exagero?']
+  ];
+  var PROTOS = [
+    { id: 'p1', numero: 1, nome: 'Painel', arquivo: 'p1-painel.html' },
+    { id: 'p2', numero: 2, nome: 'Diário', arquivo: 'p2-diario.html' },
+    { id: 'p3', numero: 3, nome: 'O carro', arquivo: 'p3-o-carro.html' },
+    { id: 'p4', numero: 4, nome: 'Conversa', arquivo: 'p4-conversa.html' },
+    { id: 'p5', numero: 5, nome: 'Trilha', arquivo: 'p5-trilha.html' }
+  ];
+  var CHAVE = 'diariodabruta-prototipos-avaliacao-v1';
+  var notas = {};
+  try { notas = JSON.parse(localStorage.getItem(CHAVE) || '{}') || {}; } catch (e) { notas = {}; }
+  function guardar() { try { localStorage.setItem(CHAVE, JSON.stringify(notas)); } catch (e) {} }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  document.getElementById('criterios').innerHTML = CRITERIOS.map(function (c) { return '<tr><th scope="row">' + c[1] + '</th><td>' + c[2] + '</td></tr>'; }).join('');
+
+  var html = '';
+  PROTOS.forEach(function (x) {
+    html += '<section class="pt-secao av-folha" id="av-' + x.id + '"><h2><a href="' + x.arquivo + '#t04">' + x.numero + '. ' + x.nome + '</a></h2>';
+    CRITERIOS.forEach(function (c) {
+      var nome = x.id + '-' + c[0];
+      html += '<div class="av-linha"><b id="r-' + nome + '">' + c[1] + '<small>' + c[2] + '</small></b><fieldset class="av-notas" aria-labelledby="r-' + nome + '">';
+      for (var n = 1; n <= 5; n++) html += '<label><input type="radio" name="' + nome + '" value="' + n + '" data-d="' + x.id + '" data-c="' + c[0] + '" aria-label="' + n + '"><span>' + n + '</span></label>';
+      html += '</fieldset></div>';
+    });
+    html += '<p style="margin:12px 0 0"><label class="pt-legenda" for="obs-' + x.id + '">Observações (opcional)</label><textarea class="av-obs" id="obs-' + x.id + '" data-d="' + x.id + '"></textarea></p></section>';
+  });
+  document.getElementById('folhas').innerHTML = html;
+
+  document.querySelectorAll('.av-notas input').forEach(function (i) {
+    var v = notas[i.dataset.d] && notas[i.dataset.d][i.dataset.c];
+    if (String(v) === i.value) i.checked = true;
+    i.addEventListener('change', function () {
+      notas[i.dataset.d] = notas[i.dataset.d] || {};
+      notas[i.dataset.d][i.dataset.c] = Number(i.value);
+      guardar(); resumo();
+    });
+  });
+  document.querySelectorAll('.av-obs').forEach(function (t) {
+    t.value = (notas[t.dataset.d] && notas[t.dataset.d].obs) || '';
+    t.addEventListener('input', function () { notas[t.dataset.d] = notas[t.dataset.d] || {}; notas[t.dataset.d].obs = t.value; guardar(); });
+  });
+
+  function soma(id) {
+    var n = notas[id] || {}, s = 0, q = 0;
+    CRITERIOS.forEach(function (c) { if (n[c[0]]) { s += n[c[0]]; q++; } });
+    return { s: s, q: q };
+  }
+  function resumo() {
+    var h = '<thead><tr><th>Protótipo</th>' + CRITERIOS.map(function (c) { return '<th>' + c[1] + '</th>'; }).join('') + '<th>Soma</th></tr></thead><tbody>';
+    PROTOS.forEach(function (x) {
+      var n = notas[x.id] || {}, t = soma(x.id);
+      h += '<tr><th scope="row"><a href="#av-' + x.id + '">' + x.numero + '. ' + x.nome + '</a></th>' + CRITERIOS.map(function (c) { return '<td>' + (n[c[0]] || '·') + '</td>'; }).join('') + '<td><b>' + t.s + '</b> <span class="pt-legenda">(' + t.q + ' de ' + CRITERIOS.length + ')</span></td></tr>';
+    });
+    document.getElementById('resumo').innerHTML = h + '</tbody>';
+  }
+  resumo();
+
+  function aviso(t) { document.getElementById('aviso').textContent = t; }
+  document.getElementById('copiar').addEventListener('click', function () {
+    var linhas = ['Avaliação dos 5 protótipos · Diário da Bruta', 'Critérios: ' + CRITERIOS.map(function (c) { return c[1]; }).join(', '), ''];
+    PROTOS.forEach(function (x) {
+      var n = notas[x.id] || {}, t = soma(x.id);
+      linhas.push(x.numero + '. ' + x.nome + ': ' + CRITERIOS.map(function (c) { return c[1] + ' ' + (n[c[0]] || '-'); }).join(', ') + ' · soma ' + t.s + ' (' + t.q + ' de ' + CRITERIOS.length + ')' + (n.obs ? ' · obs.: ' + n.obs.replace(/\s+/g, ' ') : ''));
+    });
+    var texto = linhas.join('\n');
+    function semApi() {
+      var ta = document.createElement('textarea'); ta.value = texto; document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+      ta.remove(); aviso(ok ? 'Notas copiadas.' : 'Não deu para copiar sozinho: selecione o resumo acima e copie.');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(function () { aviso('Notas copiadas.'); }, semApi);
+    else semApi();
+  });
+  document.getElementById('imprimir').addEventListener('click', function () { window.print(); });
+  document.getElementById('limpar').addEventListener('click', function () {
+    var b = this;
+    if (b.dataset.confirmar !== '1') { b.dataset.confirmar = '1'; b.textContent = 'Toque de novo para apagar'; return; }
+    notas = {}; guardar();
+    document.querySelectorAll('.av-notas input').forEach(function (i) { i.checked = false; });
+    document.querySelectorAll('.av-obs').forEach(function (t) { t.value = ''; });
+    b.dataset.confirmar = ''; b.textContent = 'Apagar minhas notas'; resumo(); aviso('Notas apagadas.');
+  });
+})();
+</script>
+</body>
+</html>
