@@ -527,3 +527,15 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
   12. Confirmados o botão principal em grafite com fio laranja no modo claro e o que o documento acrescentou ao protótipo: estados dos componentes, comportamento em 200%, respiro e tamanhos mínimos do logotipo.
 - **Alternativas apresentadas:** no ponto 1, seis posições, ou as cinco abas da spec com o Lançar flutuando; no ponto 10, perguntar a carroceria no cadastro e ter um segundo desenho, de jipe; no ponto 11, balão sempre, ou nenhum balão na tela inicial; nos outros nove, ver um a um as opções que o documento lista.
 - **Efeito:** por decisão do responsável, a seção 7 da spec (mapa do app) e, no split, o texto da B5 e a linha de navegação da tabela de riscos passam a citar a barra do protótipo 3. O ponto 11 cabe no que a seção 10 da spec já diz (voz só em lembrete e checklist), e ela não muda. A Cinema troca a seção 14 do documento pelo registro destas decisões; o documento entra no ramo principal depois do aceite final do responsável.
+
+## D-053. B4 em duas fases: a parte local agora, a nuvem depois (B4; PLT-02, PLT-05)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável, por pergunta do orquestrador.
+- **O que aconteceu:** com a B3a e a B3b integradas, a B4 ficou liberada pelas tarefas anteriores. A parte da nuvem continua presa ao ponto de parada 6: a conta do Google Cloud do responsável não tem conta de cobrança aberta (D-051), e login, pagamento e aceite de contrato são dele.
+- **Decisão:** a B4 começa pela parte local e para antes de qualquer coisa na nuvem.
+  1. Fase 1: o arquivo Android instalável por build local, instalado num emulador da tarefa; a imagem do serviço que vai para o Cloud Run, montada e testada no Docker desta máquina; os comandos de publicação escritos e conferidos com a documentação oficial, sem rodar. Nenhum comando que crie, altere ou leia a conta do Google Cloud.
+  2. A chave de assinatura definitiva do Android não é gerada na fase 1: é segredo e ação sem volta. O agente usa chave de teste descartável, fora do repositório, e propõe como a definitiva nasce e onde fica guardada. Quem decide é o responsável.
+  3. Fase 2: publicar no Cloud Run, abrir no endereço `run.app` e fazer a medição herdada da B3a. Só começa com conta de cobrança aberta e nova autorização do responsável, que antes recebe a lista do que será criado na nuvem e o custo esperado.
+  4. O QA confere a fase 1 como entrega parcial. A aprovação final e o commit único da tarefa só vêm depois da fase 2. A faixa de decisões da B4 é de D-054 a D-058.
+- **Motivo:** a parte local não depende da nuvem nem custa nada, e adianta o que a B5 vai usar (o build do Android). O que pede conta, pagamento ou aceite continua parado, como manda o `CLAUDE.md`.
+- **Alternativas apresentadas:** esperar a conta de cobrança para começar a tarefa inteira; conferir uma conta de cobrança já aberta e delegar a tarefa inteira.
