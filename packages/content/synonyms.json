@@ -1,0 +1,3657 @@
+[
+  {
+    "text": "troca de óleo",
+    "item_code": "itm_oleo_motor",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo lubrificante",
+    "item_code": "itm_oleo_motor",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo do cárter",
+    "item_code": "itm_oleo_motor",
+    "kind": "popular"
+  },
+  {
+    "text": "lubrificante do motor",
+    "item_code": "itm_oleo_motor",
+    "kind": "popular"
+  },
+  {
+    "text": "olio do motor",
+    "item_code": "itm_oleo_motor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "filtro de óleo do motor",
+    "item_code": "itm_filtro_oleo",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro do lubrificante",
+    "item_code": "itm_filtro_oleo",
+    "kind": "popular"
+  },
+  {
+    "text": "elemento do filtro de óleo",
+    "item_code": "itm_filtro_oleo",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de óleo lubrificante",
+    "item_code": "itm_filtro_oleo",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de olio",
+    "item_code": "itm_filtro_oleo",
+    "kind": "misspelling"
+  },
+  {
+    "text": "correia de distribuição",
+    "item_code": "itm_correia_dentada",
+    "kind": "popular"
+  },
+  {
+    "text": "correia do comando",
+    "item_code": "itm_correia_dentada",
+    "kind": "popular"
+  },
+  {
+    "text": "kit de correia dentada",
+    "item_code": "itm_correia_dentada",
+    "kind": "popular"
+  },
+  {
+    "text": "correia de sincronismo",
+    "item_code": "itm_correia_dentada",
+    "kind": "popular"
+  },
+  {
+    "text": "correia dentado",
+    "item_code": "itm_correia_dentada",
+    "kind": "misspelling"
+  },
+  {
+    "text": "corrêa dentada",
+    "item_code": "itm_correia_dentada",
+    "kind": "misspelling"
+  },
+  {
+    "text": "correia do alternador",
+    "item_code": "itm_correia_acessorios",
+    "kind": "popular"
+  },
+  {
+    "text": "correia auxiliar",
+    "item_code": "itm_correia_acessorios",
+    "kind": "popular"
+  },
+  {
+    "text": "correia de serviço",
+    "item_code": "itm_correia_acessorios",
+    "kind": "popular"
+  },
+  {
+    "text": "correia do ar-condicionado",
+    "item_code": "itm_correia_acessorios",
+    "kind": "popular"
+  },
+  {
+    "text": "correia estriada",
+    "item_code": "itm_correia_acessorios",
+    "kind": "popular"
+  },
+  {
+    "text": "correia de acesorios",
+    "item_code": "itm_correia_acessorios",
+    "kind": "misspelling"
+  },
+  {
+    "text": "tensionador",
+    "item_code": "itm_tensor_correia",
+    "kind": "popular"
+  },
+  {
+    "text": "esticador da correia",
+    "item_code": "itm_tensor_correia",
+    "kind": "popular"
+  },
+  {
+    "text": "rolamento tensor",
+    "item_code": "itm_tensor_correia",
+    "kind": "popular"
+  },
+  {
+    "text": "polia tensora",
+    "item_code": "itm_tensor_correia",
+    "kind": "popular"
+  },
+  {
+    "text": "tencionador",
+    "item_code": "itm_tensor_correia",
+    "kind": "misspelling"
+  },
+  {
+    "text": "jogo de velas",
+    "item_code": "itm_vela_ignicao",
+    "kind": "popular"
+  },
+  {
+    "text": "vela do motor",
+    "item_code": "itm_vela_ignicao",
+    "kind": "popular"
+  },
+  {
+    "text": "troca de velas",
+    "item_code": "itm_vela_ignicao",
+    "kind": "popular"
+  },
+  {
+    "text": "vela de iguinição",
+    "item_code": "itm_vela_ignicao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "vela de ignissão",
+    "item_code": "itm_vela_ignicao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo da caixa de câmbio",
+    "item_code": "itm_oleo_cambio",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo da caixa de marcha",
+    "item_code": "itm_oleo_cambio",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo de transmissão",
+    "item_code": "itm_oleo_cambio",
+    "kind": "popular"
+  },
+  {
+    "text": "fluido do câmbio automático",
+    "item_code": "itm_oleo_cambio",
+    "kind": "popular"
+  },
+  {
+    "text": "ATF",
+    "item_code": "itm_oleo_cambio",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "oleo do canbio",
+    "item_code": "itm_oleo_cambio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo da reduzida",
+    "item_code": "itm_oleo_caixa_transferencia",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo da caixa de redução",
+    "item_code": "itm_oleo_caixa_transferencia",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo da transfer",
+    "item_code": "itm_oleo_caixa_transferencia",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo da caixa de tração",
+    "item_code": "itm_oleo_caixa_transferencia",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo da caixa de tranferência",
+    "item_code": "itm_oleo_caixa_transferencia",
+    "kind": "misspelling"
+  },
+  {
+    "text": "embreagem",
+    "item_code": "itm_kit_embreagem",
+    "kind": "popular"
+  },
+  {
+    "text": "disco de embreagem",
+    "item_code": "itm_kit_embreagem",
+    "kind": "popular"
+  },
+  {
+    "text": "platô e disco",
+    "item_code": "itm_kit_embreagem",
+    "kind": "popular"
+  },
+  {
+    "text": "platô",
+    "item_code": "itm_kit_embreagem",
+    "kind": "popular"
+  },
+  {
+    "text": "embreajem",
+    "item_code": "itm_kit_embreagem",
+    "kind": "misspelling"
+  },
+  {
+    "text": "kit embreagen",
+    "item_code": "itm_kit_embreagem",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cardan",
+    "item_code": "itm_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "cardã",
+    "item_code": "itm_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "árvore de transmissão",
+    "item_code": "itm_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "eixo cardã",
+    "item_code": "itm_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "cardam",
+    "item_code": "itm_cardan",
+    "kind": "misspelling"
+  },
+  {
+    "text": "eixo kardan",
+    "item_code": "itm_cardan",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cruzeta",
+    "item_code": "itm_cruzeta_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "cruzeta do cardã",
+    "item_code": "itm_cruzeta_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "junta universal",
+    "item_code": "itm_cruzeta_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "cruseta",
+    "item_code": "itm_cruzeta_cardan",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cruzeta do cardam",
+    "item_code": "itm_cruzeta_cardan",
+    "kind": "misspelling"
+  },
+  {
+    "text": "engraxar o cardan",
+    "item_code": "itm_graxa_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "lubrificação do cardan",
+    "item_code": "itm_graxa_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "graxa nas cruzetas",
+    "item_code": "itm_graxa_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "engraxamento",
+    "item_code": "itm_graxa_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "graxa do cardã",
+    "item_code": "itm_graxa_cardan",
+    "kind": "popular"
+  },
+  {
+    "text": "gracha do cardan",
+    "item_code": "itm_graxa_cardan",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo do eixo",
+    "item_code": "itm_oleo_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo do diferencial traseiro",
+    "item_code": "itm_oleo_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo do diferencial dianteiro",
+    "item_code": "itm_oleo_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo dif",
+    "item_code": "itm_oleo_diferencial",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "óleo do diferensial",
+    "item_code": "itm_oleo_diferencial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo do deferencial",
+    "item_code": "itm_oleo_diferencial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bloqueio",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "blocante",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "diferencial blocante",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "bloqueio traseiro",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "locker",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "bloqueio pneumático",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "bloqueio elétrico",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "bloqueio de diferensial",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "coroa e pinhão",
+    "item_code": "itm_relacao_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "relação curta",
+    "item_code": "itm_relacao_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "relação longa",
+    "item_code": "itm_relacao_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "troca de relação",
+    "item_code": "itm_relacao_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "relasão de diferencial",
+    "item_code": "itm_relacao_diferencial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "coroa e pião",
+    "item_code": "itm_relacao_diferencial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "homocinética",
+    "item_code": "itm_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "junta do semieixo",
+    "item_code": "itm_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "junta de transmissão",
+    "item_code": "itm_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "homosinética",
+    "item_code": "itm_homocinetica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "omocinética",
+    "item_code": "itm_homocinetica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "coifa",
+    "item_code": "itm_coifa_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "guarda-pó da homocinética",
+    "item_code": "itm_coifa_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "borracha da homocinética",
+    "item_code": "itm_coifa_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "coifa do semieixo",
+    "item_code": "itm_coifa_homocinetica",
+    "kind": "popular"
+  },
+  {
+    "text": "coifa da homosinética",
+    "item_code": "itm_coifa_homocinetica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "rolamento do cubo",
+    "item_code": "itm_rolamento_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "rolamento dianteiro",
+    "item_code": "itm_rolamento_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "rolamento traseiro",
+    "item_code": "itm_rolamento_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "cubo de roda",
+    "item_code": "itm_rolamento_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "rolameto de roda",
+    "item_code": "itm_rolamento_roda",
+    "kind": "misspelling"
+  },
+  {
+    "text": "rolemento de roda",
+    "item_code": "itm_rolamento_roda",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cubo de roda livre",
+    "item_code": "itm_roda_livre",
+    "kind": "popular"
+  },
+  {
+    "text": "roda livre manual",
+    "item_code": "itm_roda_livre",
+    "kind": "popular"
+  },
+  {
+    "text": "roda livre automática",
+    "item_code": "itm_roda_livre",
+    "kind": "popular"
+  },
+  {
+    "text": "roda libre",
+    "item_code": "itm_roda_livre",
+    "kind": "misspelling"
+  },
+  {
+    "text": "amortecedor dianteiro",
+    "item_code": "itm_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "amortecedor traseiro",
+    "item_code": "itm_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "jogo de amortecedores",
+    "item_code": "itm_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "amortecedor a gás",
+    "item_code": "itm_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "amortesedor",
+    "item_code": "itm_amortecedor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "amortcedor",
+    "item_code": "itm_amortecedor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "mola espiral",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "popular"
+  },
+  {
+    "text": "molas da suspensão",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "popular"
+  },
+  {
+    "text": "mola dianteira",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "popular"
+  },
+  {
+    "text": "jogo de molas",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "popular"
+  },
+  {
+    "text": "mola elicoidal",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "misspelling"
+  },
+  {
+    "text": "mola helicoidau",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "misspelling"
+  },
+  {
+    "text": "molejo",
+    "item_code": "itm_feixe_molas",
+    "kind": "popular"
+  },
+  {
+    "text": "mola semielíptica",
+    "item_code": "itm_feixe_molas",
+    "kind": "popular"
+  },
+  {
+    "text": "lâmina de mola",
+    "item_code": "itm_feixe_molas",
+    "kind": "popular"
+  },
+  {
+    "text": "mola mestra",
+    "item_code": "itm_feixe_molas",
+    "kind": "popular"
+  },
+  {
+    "text": "fecho de molas",
+    "item_code": "itm_feixe_molas",
+    "kind": "misspelling"
+  },
+  {
+    "text": "feiche de molas",
+    "item_code": "itm_feixe_molas",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lift",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "lift de suspensão",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "levantamento de suspensão",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "suspensão elevada",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "calço de suspensão",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "espaçador de suspensão",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "body lift",
+    "item_code": "itm_kit_lift",
+    "kind": "popular"
+  },
+  {
+    "text": "kit lifit",
+    "item_code": "itm_kit_lift",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bucha",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "buchas da bandeja",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "bucha de PU",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "bucha de poliuretano",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "bucha do feixe de molas",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "buxa da suspensão",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bucha da suspenção",
+    "item_code": "itm_bucha_suspensao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pivô",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "pivô da bandeja",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "junta esférica",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "pivô inferior",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "pivô superior",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "pivor",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pivo de suspenção",
+    "item_code": "itm_pivo_suspensao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "estabilizadora",
+    "item_code": "itm_barra_estabilizadora",
+    "kind": "popular"
+  },
+  {
+    "text": "barra estabilizadora dianteira",
+    "item_code": "itm_barra_estabilizadora",
+    "kind": "popular"
+  },
+  {
+    "text": "barra anti-rolagem",
+    "item_code": "itm_barra_estabilizadora",
+    "kind": "popular"
+  },
+  {
+    "text": "barra estabilisadora",
+    "item_code": "itm_barra_estabilizadora",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barra establizadora",
+    "item_code": "itm_barra_estabilizadora",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bieleta da barra estabilizadora",
+    "item_code": "itm_bieleta",
+    "kind": "popular"
+  },
+  {
+    "text": "haste da barra estabilizadora",
+    "item_code": "itm_bieleta",
+    "kind": "popular"
+  },
+  {
+    "text": "tirante da estabilizadora",
+    "item_code": "itm_bieleta",
+    "kind": "popular"
+  },
+  {
+    "text": "bileta",
+    "item_code": "itm_bieleta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bialeta",
+    "item_code": "itm_bieleta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bielheta",
+    "item_code": "itm_bieleta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bandeja",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "braço oscilante",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "balança",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "leque",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "bandeja inferior",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "bandeja superior",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "popular"
+  },
+  {
+    "text": "bandeija",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bandeja de suspenção",
+    "item_code": "itm_bandeja_suspensao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "coxim da suspensão",
+    "item_code": "itm_coxim_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "suporte do amortecedor",
+    "item_code": "itm_coxim_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "coxim dianteiro",
+    "item_code": "itm_coxim_amortecedor",
+    "kind": "popular"
+  },
+  {
+    "text": "cochim do amortecedor",
+    "item_code": "itm_coxim_amortecedor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "coxin do amortecedor",
+    "item_code": "itm_coxim_amortecedor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "setor de direção",
+    "item_code": "itm_caixa_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "caixa de direção hidráulica",
+    "item_code": "itm_caixa_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "cremalheira",
+    "item_code": "itm_caixa_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "caxa de direção",
+    "item_code": "itm_caixa_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "caixa de diressão",
+    "item_code": "itm_caixa_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "terminal",
+    "item_code": "itm_terminal_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "ponteira de direção",
+    "item_code": "itm_terminal_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "terminal da barra de direção",
+    "item_code": "itm_terminal_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "pivô de direção",
+    "item_code": "itm_terminal_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "terminau de direção",
+    "item_code": "itm_terminal_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "terminal de diressão",
+    "item_code": "itm_terminal_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "terminal axial",
+    "item_code": "itm_barra_axial",
+    "kind": "popular"
+  },
+  {
+    "text": "braço axial",
+    "item_code": "itm_barra_axial",
+    "kind": "popular"
+  },
+  {
+    "text": "articulação axial",
+    "item_code": "itm_barra_axial",
+    "kind": "popular"
+  },
+  {
+    "text": "axial",
+    "item_code": "itm_barra_axial",
+    "kind": "popular"
+  },
+  {
+    "text": "barra achial",
+    "item_code": "itm_barra_axial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barra acsial",
+    "item_code": "itm_barra_axial",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barra longa da direção",
+    "item_code": "itm_barra_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "barra de ligação",
+    "item_code": "itm_barra_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "barra curta da direção",
+    "item_code": "itm_barra_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "barra de diressão",
+    "item_code": "itm_barra_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bara de direção",
+    "item_code": "itm_barra_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo da direção",
+    "item_code": "itm_fluido_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo de direção hidráulica",
+    "item_code": "itm_fluido_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "fluido da direção",
+    "item_code": "itm_fluido_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "óleo do hidráulico",
+    "item_code": "itm_fluido_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "fluido de direção idráulica",
+    "item_code": "itm_fluido_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo da diressão",
+    "item_code": "itm_fluido_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "estabilizador de direção",
+    "item_code": "itm_amortecedor_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "amortecedor da barra de direção",
+    "item_code": "itm_amortecedor_direcao",
+    "kind": "popular"
+  },
+  {
+    "text": "amortesedor de direção",
+    "item_code": "itm_amortecedor_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "amortecedor de diressão",
+    "item_code": "itm_amortecedor_direcao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pastilha",
+    "item_code": "itm_pastilha_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "pastilhas dianteiras",
+    "item_code": "itm_pastilha_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "jogo de pastilhas",
+    "item_code": "itm_pastilha_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "pastilha traseira",
+    "item_code": "itm_pastilha_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "pastinha de freio",
+    "item_code": "itm_pastilha_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pastilia de freio",
+    "item_code": "itm_pastilha_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "disco dianteiro",
+    "item_code": "itm_disco_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "disco traseiro",
+    "item_code": "itm_disco_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "par de discos",
+    "item_code": "itm_disco_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "disco ventilado",
+    "item_code": "itm_disco_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "disco de freiu",
+    "item_code": "itm_disco_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "disko de freio",
+    "item_code": "itm_disco_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lona",
+    "item_code": "itm_lona_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "sapata de freio",
+    "item_code": "itm_lona_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "patim de freio",
+    "item_code": "itm_lona_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "lona traseira",
+    "item_code": "itm_lona_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "lona de freo",
+    "item_code": "itm_lona_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "tambor",
+    "item_code": "itm_tambor_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "tambor traseiro",
+    "item_code": "itm_tambor_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "campana",
+    "item_code": "itm_tambor_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "panela de freio",
+    "item_code": "itm_tambor_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "tanbor de freio",
+    "item_code": "itm_tambor_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "óleo de freio",
+    "item_code": "itm_fluido_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "troca do fluido de freio",
+    "item_code": "itm_fluido_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "líquido de freio",
+    "item_code": "itm_fluido_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "DOT 4",
+    "item_code": "itm_fluido_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "DOT 3",
+    "item_code": "itm_fluido_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "fluido de freiu",
+    "item_code": "itm_fluido_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "flexível",
+    "item_code": "itm_flexivel_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira de freio",
+    "item_code": "itm_flexivel_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "mangote de freio",
+    "item_code": "itm_flexivel_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "flexível de malha de aço",
+    "item_code": "itm_flexivel_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "flecsível de freio",
+    "item_code": "itm_flexivel_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "frexível de freio",
+    "item_code": "itm_flexivel_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pinça",
+    "item_code": "itm_pinca_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "cáliper",
+    "item_code": "itm_pinca_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "reparo da pinça",
+    "item_code": "itm_pinca_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "pinça dianteira",
+    "item_code": "itm_pinca_freio",
+    "kind": "popular"
+  },
+  {
+    "text": "pinsa de freio",
+    "item_code": "itm_pinca_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pinssa de freio",
+    "item_code": "itm_pinca_freio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cilindro mestre de freio",
+    "item_code": "itm_cilindro_mestre",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de freio",
+    "item_code": "itm_cilindro_mestre",
+    "kind": "popular"
+  },
+  {
+    "text": "cilindro principal",
+    "item_code": "itm_cilindro_mestre",
+    "kind": "popular"
+  },
+  {
+    "text": "cilindro mestri",
+    "item_code": "itm_cilindro_mestre",
+    "kind": "misspelling"
+  },
+  {
+    "text": "silindro mestre",
+    "item_code": "itm_cilindro_mestre",
+    "kind": "misspelling"
+  },
+  {
+    "text": "burrinho de roda",
+    "item_code": "itm_cilindro_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "cilindro de freio traseiro",
+    "item_code": "itm_cilindro_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "burrinho de freio",
+    "item_code": "itm_cilindro_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "silindro de roda",
+    "item_code": "itm_cilindro_roda",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cilindo de roda",
+    "item_code": "itm_cilindro_roda",
+    "kind": "misspelling"
+  },
+  {
+    "text": "jogo de pneus",
+    "item_code": "itm_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "troca de pneus",
+    "item_code": "itm_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "pneu novo",
+    "item_code": "itm_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "pneu AT",
+    "item_code": "itm_pneu",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "pneu MT",
+    "item_code": "itm_pneu",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "pneu HT",
+    "item_code": "itm_pneu",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "pneu lameiro",
+    "item_code": "itm_pneu",
+    "kind": "slang"
+  },
+  {
+    "text": "pneu all terrain",
+    "item_code": "itm_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "pneu mud terrain",
+    "item_code": "itm_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "pineu",
+    "item_code": "itm_pneu",
+    "kind": "misspelling"
+  },
+  {
+    "text": "peneu",
+    "item_code": "itm_pneu",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pneu reserva",
+    "item_code": "itm_estepe",
+    "kind": "popular"
+  },
+  {
+    "text": "pneu sobressalente",
+    "item_code": "itm_estepe",
+    "kind": "popular"
+  },
+  {
+    "text": "roda reserva",
+    "item_code": "itm_estepe",
+    "kind": "popular"
+  },
+  {
+    "text": "step",
+    "item_code": "itm_estepe",
+    "kind": "misspelling"
+  },
+  {
+    "text": "stepe",
+    "item_code": "itm_estepe",
+    "kind": "misspelling"
+  },
+  {
+    "text": "estepi",
+    "item_code": "itm_estepe",
+    "kind": "misspelling"
+  },
+  {
+    "text": "rodízio",
+    "item_code": "itm_rodizio_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "rodízio das rodas",
+    "item_code": "itm_rodizio_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "revezamento de pneus",
+    "item_code": "itm_rodizio_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "troca de posição dos pneus",
+    "item_code": "itm_rodizio_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "rodisio de pneus",
+    "item_code": "itm_rodizio_pneus",
+    "kind": "misspelling"
+  },
+  {
+    "text": "rodizio de pineus",
+    "item_code": "itm_rodizio_pneus",
+    "kind": "misspelling"
+  },
+  {
+    "text": "remendo de pneu",
+    "item_code": "itm_reparo_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "conserto de pneu",
+    "item_code": "itm_reparo_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "pneu furado",
+    "item_code": "itm_reparo_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "vulcanização",
+    "item_code": "itm_reparo_pneu",
+    "kind": "popular"
+  },
+  {
+    "text": "macarrão no pneu",
+    "item_code": "itm_reparo_pneu",
+    "kind": "slang"
+  },
+  {
+    "text": "reparo de pineu",
+    "item_code": "itm_reparo_pneu",
+    "kind": "misspelling"
+  },
+  {
+    "text": "remendo de peneu",
+    "item_code": "itm_reparo_pneu",
+    "kind": "misspelling"
+  },
+  {
+    "text": "calibragem",
+    "item_code": "itm_calibragem_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "calibrar os pneus",
+    "item_code": "itm_calibragem_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "pressão dos pneus",
+    "item_code": "itm_calibragem_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "encher os pneus",
+    "item_code": "itm_calibragem_pneus",
+    "kind": "popular"
+  },
+  {
+    "text": "calibrajem",
+    "item_code": "itm_calibragem_pneus",
+    "kind": "misspelling"
+  },
+  {
+    "text": "calibragem dos pineus",
+    "item_code": "itm_calibragem_pneus",
+    "kind": "misspelling"
+  },
+  {
+    "text": "alinhamento de direção",
+    "item_code": "itm_alinhamento",
+    "kind": "popular"
+  },
+  {
+    "text": "geometria",
+    "item_code": "itm_alinhamento",
+    "kind": "popular"
+  },
+  {
+    "text": "alinhar as rodas",
+    "item_code": "itm_alinhamento",
+    "kind": "popular"
+  },
+  {
+    "text": "alinhamento 3D",
+    "item_code": "itm_alinhamento",
+    "kind": "popular"
+  },
+  {
+    "text": "alinhamento e cambagem",
+    "item_code": "itm_alinhamento",
+    "kind": "popular"
+  },
+  {
+    "text": "alinhameto",
+    "item_code": "itm_alinhamento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "alinhamentu",
+    "item_code": "itm_alinhamento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "balanceamento das rodas",
+    "item_code": "itm_balanceamento",
+    "kind": "popular"
+  },
+  {
+    "text": "balancear as rodas",
+    "item_code": "itm_balanceamento",
+    "kind": "popular"
+  },
+  {
+    "text": "balanceamento de pneus",
+    "item_code": "itm_balanceamento",
+    "kind": "popular"
+  },
+  {
+    "text": "balanciamento",
+    "item_code": "itm_balanceamento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "balançamento",
+    "item_code": "itm_balanceamento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "jogo de rodas",
+    "item_code": "itm_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "roda de liga leve",
+    "item_code": "itm_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "roda de ferro",
+    "item_code": "itm_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "roda de aço",
+    "item_code": "itm_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "aro",
+    "item_code": "itm_roda",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria principal",
+    "item_code": "itm_bateria",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria do carro",
+    "item_code": "itm_bateria",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria de partida",
+    "item_code": "itm_bateria",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria automotiva",
+    "item_code": "itm_bateria",
+    "kind": "popular"
+  },
+  {
+    "text": "bateira",
+    "item_code": "itm_bateria",
+    "kind": "misspelling"
+  },
+  {
+    "text": "batiria",
+    "item_code": "itm_bateria",
+    "kind": "misspelling"
+  },
+  {
+    "text": "gerador",
+    "item_code": "itm_alternador",
+    "kind": "popular"
+  },
+  {
+    "text": "alternador de maior amperagem",
+    "item_code": "itm_alternador",
+    "kind": "popular"
+  },
+  {
+    "text": "revisão do alternador",
+    "item_code": "itm_alternador",
+    "kind": "popular"
+  },
+  {
+    "text": "auternador",
+    "item_code": "itm_alternador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "alternadro",
+    "item_code": "itm_alternador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "motor de arranque",
+    "item_code": "itm_motor_partida",
+    "kind": "popular"
+  },
+  {
+    "text": "arranque",
+    "item_code": "itm_motor_partida",
+    "kind": "popular"
+  },
+  {
+    "text": "partida",
+    "item_code": "itm_motor_partida",
+    "kind": "popular"
+  },
+  {
+    "text": "automático de partida",
+    "item_code": "itm_motor_partida",
+    "kind": "popular"
+  },
+  {
+    "text": "motor de patida",
+    "item_code": "itm_motor_partida",
+    "kind": "misspelling"
+  },
+  {
+    "text": "farol de milha",
+    "item_code": "itm_farol_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "milha",
+    "item_code": "itm_farol_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "faróis de longo alcance",
+    "item_code": "itm_farol_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "farol de LED auxiliar",
+    "item_code": "itm_farol_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "farol de milia",
+    "item_code": "itm_farol_auxiliar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "farou auxiliar",
+    "item_code": "itm_farol_auxiliar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barra de luz",
+    "item_code": "itm_barra_led",
+    "kind": "popular"
+  },
+  {
+    "text": "led bar",
+    "item_code": "itm_barra_led",
+    "kind": "popular"
+  },
+  {
+    "text": "lightbar",
+    "item_code": "itm_barra_led",
+    "kind": "popular"
+  },
+  {
+    "text": "barra de LED auxiliar",
+    "item_code": "itm_barra_led",
+    "kind": "popular"
+  },
+  {
+    "text": "bara de led",
+    "item_code": "itm_barra_led",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barra de lede",
+    "item_code": "itm_barra_led",
+    "kind": "misspelling"
+  },
+  {
+    "text": "acendedor",
+    "item_code": "itm_tomada_12v",
+    "kind": "popular"
+  },
+  {
+    "text": "tomada de acendedor",
+    "item_code": "itm_tomada_12v",
+    "kind": "popular"
+  },
+  {
+    "text": "tomada auxiliar",
+    "item_code": "itm_tomada_12v",
+    "kind": "popular"
+  },
+  {
+    "text": "acendedor de cigarro",
+    "item_code": "itm_tomada_12v",
+    "kind": "popular"
+  },
+  {
+    "text": "tomada doze volts",
+    "item_code": "itm_tomada_12v",
+    "kind": "popular"
+  },
+  {
+    "text": "carregador USB",
+    "item_code": "itm_tomada_usb",
+    "kind": "popular"
+  },
+  {
+    "text": "porta USB",
+    "item_code": "itm_tomada_usb",
+    "kind": "popular"
+  },
+  {
+    "text": "entrada USB",
+    "item_code": "itm_tomada_usb",
+    "kind": "popular"
+  },
+  {
+    "text": "saída USB",
+    "item_code": "itm_tomada_usb",
+    "kind": "popular"
+  },
+  {
+    "text": "segunda bateria",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria estacionária",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria secundária",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria extra",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "dual battery",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "popular"
+  },
+  {
+    "text": "bateria ausiliar",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bateira auxiliar",
+    "item_code": "itm_bateria_auxiliar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "PX",
+    "item_code": "itm_radio_px",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "rádio amador",
+    "item_code": "itm_radio_px",
+    "kind": "popular"
+  },
+  {
+    "text": "rádio comunicador",
+    "item_code": "itm_radio_px",
+    "kind": "popular"
+  },
+  {
+    "text": "rádio faixa do cidadão",
+    "item_code": "itm_radio_px",
+    "kind": "popular"
+  },
+  {
+    "text": "rádio de comunicação",
+    "item_code": "itm_radio_px",
+    "kind": "popular"
+  },
+  {
+    "text": "fusível queimado",
+    "item_code": "itm_fusivel",
+    "kind": "popular"
+  },
+  {
+    "text": "fusível lâmina",
+    "item_code": "itm_fusivel",
+    "kind": "popular"
+  },
+  {
+    "text": "troca de fusível",
+    "item_code": "itm_fusivel",
+    "kind": "popular"
+  },
+  {
+    "text": "fuzível",
+    "item_code": "itm_fusivel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "fusivil",
+    "item_code": "itm_fusivel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "inversor",
+    "item_code": "itm_inversor",
+    "kind": "popular"
+  },
+  {
+    "text": "inversor de energia",
+    "item_code": "itm_inversor",
+    "kind": "popular"
+  },
+  {
+    "text": "inversor 12v 110v",
+    "item_code": "itm_inversor",
+    "kind": "popular"
+  },
+  {
+    "text": "inversor de voltagem",
+    "item_code": "itm_inversor",
+    "kind": "popular"
+  },
+  {
+    "text": "inverçor",
+    "item_code": "itm_inversor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "inversor de tenção",
+    "item_code": "itm_inversor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lâmpada",
+    "item_code": "itm_lampada_farol",
+    "kind": "popular"
+  },
+  {
+    "text": "lâmpada queimada",
+    "item_code": "itm_lampada_farol",
+    "kind": "popular"
+  },
+  {
+    "text": "farol queimado",
+    "item_code": "itm_lampada_farol",
+    "kind": "popular"
+  },
+  {
+    "text": "lâmpada de LED",
+    "item_code": "itm_lampada_farol",
+    "kind": "popular"
+  },
+  {
+    "text": "lâmpada do farol baixo",
+    "item_code": "itm_lampada_farol",
+    "kind": "popular"
+  },
+  {
+    "text": "lampida do farol",
+    "item_code": "itm_lampada_farol",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lâmpada do farou",
+    "item_code": "itm_lampada_farol",
+    "kind": "misspelling"
+  },
+  {
+    "text": "aditivo do radiador",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "popular"
+  },
+  {
+    "text": "água do radiador",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "popular"
+  },
+  {
+    "text": "fluido de arrefecimento",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "popular"
+  },
+  {
+    "text": "aditivo",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "popular"
+  },
+  {
+    "text": "coolant",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "popular"
+  },
+  {
+    "text": "líquido do radiador",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "popular"
+  },
+  {
+    "text": "liquido de arefecimento",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "líquido de arrefessimento",
+    "item_code": "itm_liquido_arrefecimento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "radiador do motor",
+    "item_code": "itm_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "radiador de água",
+    "item_code": "itm_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "limpeza do radiador",
+    "item_code": "itm_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "colmeia do radiador",
+    "item_code": "itm_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "rediador",
+    "item_code": "itm_radiador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "radiadro",
+    "item_code": "itm_radiador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bomba d'água do motor",
+    "item_code": "itm_bomba_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba do arrefecimento",
+    "item_code": "itm_bomba_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de água do radiador",
+    "item_code": "itm_bomba_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba dagua",
+    "item_code": "itm_bomba_agua",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bonba d'água",
+    "item_code": "itm_bomba_agua",
+    "kind": "misspelling"
+  },
+  {
+    "text": "termostato",
+    "item_code": "itm_valvula_termostatica",
+    "kind": "popular"
+  },
+  {
+    "text": "termostática",
+    "item_code": "itm_valvula_termostatica",
+    "kind": "popular"
+  },
+  {
+    "text": "válvula do termostato",
+    "item_code": "itm_valvula_termostatica",
+    "kind": "popular"
+  },
+  {
+    "text": "válvula termoestática",
+    "item_code": "itm_valvula_termostatica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "valvula termostatca",
+    "item_code": "itm_valvula_termostatica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "mangueira de arrefecimento",
+    "item_code": "itm_mangueira_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "mangote do radiador",
+    "item_code": "itm_mangueira_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira superior do radiador",
+    "item_code": "itm_mangueira_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira inferior do radiador",
+    "item_code": "itm_mangueira_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira d'água",
+    "item_code": "itm_mangueira_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "mangera do radiador",
+    "item_code": "itm_mangueira_radiador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "tampa do reservatório de expansão",
+    "item_code": "itm_tampa_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "tampa do vaso de expansão",
+    "item_code": "itm_tampa_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "tampa do reservatório de água",
+    "item_code": "itm_tampa_radiador",
+    "kind": "popular"
+  },
+  {
+    "text": "tanpa do radiador",
+    "item_code": "itm_tampa_radiador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "ventoinha",
+    "item_code": "itm_ventoinha",
+    "kind": "popular"
+  },
+  {
+    "text": "eletroventilador",
+    "item_code": "itm_ventoinha",
+    "kind": "popular"
+  },
+  {
+    "text": "ventilador do radiador",
+    "item_code": "itm_ventoinha",
+    "kind": "popular"
+  },
+  {
+    "text": "hélice do radiador",
+    "item_code": "itm_ventoinha",
+    "kind": "popular"
+  },
+  {
+    "text": "ventoinha elétrica",
+    "item_code": "itm_ventoinha",
+    "kind": "popular"
+  },
+  {
+    "text": "ventuinha",
+    "item_code": "itm_ventoinha",
+    "kind": "misspelling"
+  },
+  {
+    "text": "eletro ventilador",
+    "item_code": "itm_ventoinha",
+    "kind": "misspelling"
+  },
+  {
+    "text": "filtro de diesel",
+    "item_code": "itm_filtro_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de gasolina",
+    "item_code": "itm_filtro_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "elemento do filtro de combustível",
+    "item_code": "itm_filtro_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de conbustível",
+    "item_code": "itm_filtro_combustivel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "filtro de combustivil",
+    "item_code": "itm_filtro_combustivel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "separador de água",
+    "item_code": "itm_filtro_separador",
+    "kind": "popular"
+  },
+  {
+    "text": "pré-filtro de combustível",
+    "item_code": "itm_filtro_separador",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro sedimentador",
+    "item_code": "itm_filtro_separador",
+    "kind": "popular"
+  },
+  {
+    "text": "copo sedimentador",
+    "item_code": "itm_filtro_separador",
+    "kind": "popular"
+  },
+  {
+    "text": "pré-filtro do diesel",
+    "item_code": "itm_filtro_separador",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro ceparador de água",
+    "item_code": "itm_filtro_separador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bomba de gasolina",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba elétrica de combustível",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de baixa",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba do tanque",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de diesel",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "popular"
+  },
+  {
+    "text": "bonba de combustível",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bomba de combustivil",
+    "item_code": "itm_bomba_combustivel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bico",
+    "item_code": "itm_bico_injetor",
+    "kind": "popular"
+  },
+  {
+    "text": "injetor",
+    "item_code": "itm_bico_injetor",
+    "kind": "popular"
+  },
+  {
+    "text": "bico de injeção",
+    "item_code": "itm_bico_injetor",
+    "kind": "popular"
+  },
+  {
+    "text": "jogo de bicos",
+    "item_code": "itm_bico_injetor",
+    "kind": "popular"
+  },
+  {
+    "text": "limpeza de bicos",
+    "item_code": "itm_bico_injetor",
+    "kind": "popular"
+  },
+  {
+    "text": "bico ingetor",
+    "item_code": "itm_bico_injetor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bico enjetor",
+    "item_code": "itm_bico_injetor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bomba de alta",
+    "item_code": "itm_bomba_alta",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba injetora",
+    "item_code": "itm_bomba_alta",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de alta do diesel",
+    "item_code": "itm_bomba_alta",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba common rail",
+    "item_code": "itm_bomba_alta",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de auta pressão",
+    "item_code": "itm_bomba_alta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bomba de alta preção",
+    "item_code": "itm_bomba_alta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "filtro de ar do motor",
+    "item_code": "itm_filtro_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "elemento filtrante",
+    "item_code": "itm_filtro_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de ar esportivo",
+    "item_code": "itm_filtro_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de ar lavável",
+    "item_code": "itm_filtro_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "refil do filtro de ar",
+    "item_code": "itm_filtro_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro di ar",
+    "item_code": "itm_filtro_ar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "fitro de ar",
+    "item_code": "itm_filtro_ar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "tomada de ar elevada",
+    "item_code": "itm_snorkel",
+    "kind": "popular"
+  },
+  {
+    "text": "snorkel de admissão",
+    "item_code": "itm_snorkel",
+    "kind": "popular"
+  },
+  {
+    "text": "snorkle",
+    "item_code": "itm_snorkel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "snorquel",
+    "item_code": "itm_snorkel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "esnorquel",
+    "item_code": "itm_snorkel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "isnorkel",
+    "item_code": "itm_snorkel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "snorkeu",
+    "item_code": "itm_snorkel",
+    "kind": "misspelling"
+  },
+  {
+    "text": "resfriador de ar",
+    "item_code": "itm_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "radiador do turbo",
+    "item_code": "itm_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "intercoler",
+    "item_code": "itm_intercooler",
+    "kind": "misspelling"
+  },
+  {
+    "text": "inter cooler",
+    "item_code": "itm_intercooler",
+    "kind": "misspelling"
+  },
+  {
+    "text": "interculer",
+    "item_code": "itm_intercooler",
+    "kind": "misspelling"
+  },
+  {
+    "text": "turbo",
+    "item_code": "itm_turbina",
+    "kind": "popular"
+  },
+  {
+    "text": "turbocompressor",
+    "item_code": "itm_turbina",
+    "kind": "popular"
+  },
+  {
+    "text": "turbina do motor",
+    "item_code": "itm_turbina",
+    "kind": "popular"
+  },
+  {
+    "text": "reparo da turbina",
+    "item_code": "itm_turbina",
+    "kind": "popular"
+  },
+  {
+    "text": "turbo compressor",
+    "item_code": "itm_turbina",
+    "kind": "misspelling"
+  },
+  {
+    "text": "tubina",
+    "item_code": "itm_turbina",
+    "kind": "misspelling"
+  },
+  {
+    "text": "turbna",
+    "item_code": "itm_turbina",
+    "kind": "misspelling"
+  },
+  {
+    "text": "mangote do intercooler",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira do turbo",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "mangote da turbina",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira de pressurização",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "mangote de pressurização",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "popular"
+  },
+  {
+    "text": "mangueira do intercoler",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "misspelling"
+  },
+  {
+    "text": "mangera do intercooler",
+    "item_code": "itm_mangueira_intercooler",
+    "kind": "misspelling"
+  },
+  {
+    "text": "escape",
+    "item_code": "itm_escapamento",
+    "kind": "popular"
+  },
+  {
+    "text": "cano de escape",
+    "item_code": "itm_escapamento",
+    "kind": "popular"
+  },
+  {
+    "text": "cano de descarga",
+    "item_code": "itm_escapamento",
+    "kind": "popular"
+  },
+  {
+    "text": "descarga",
+    "item_code": "itm_escapamento",
+    "kind": "popular"
+  },
+  {
+    "text": "escapamento completo",
+    "item_code": "itm_escapamento",
+    "kind": "popular"
+  },
+  {
+    "text": "escapameto",
+    "item_code": "itm_escapamento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "iscapamento",
+    "item_code": "itm_escapamento",
+    "kind": "misspelling"
+  },
+  {
+    "text": "abafador",
+    "item_code": "itm_silencioso",
+    "kind": "popular"
+  },
+  {
+    "text": "silenciador",
+    "item_code": "itm_silencioso",
+    "kind": "popular"
+  },
+  {
+    "text": "panela do escapamento",
+    "item_code": "itm_silencioso",
+    "kind": "popular"
+  },
+  {
+    "text": "silencioso traseiro",
+    "item_code": "itm_silencioso",
+    "kind": "popular"
+  },
+  {
+    "text": "silencioso intermediário",
+    "item_code": "itm_silencioso",
+    "kind": "popular"
+  },
+  {
+    "text": "silensioso",
+    "item_code": "itm_silencioso",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cilencioso",
+    "item_code": "itm_silencioso",
+    "kind": "misspelling"
+  },
+  {
+    "text": "conversor catalítico",
+    "item_code": "itm_catalisador",
+    "kind": "popular"
+  },
+  {
+    "text": "catalisador do escapamento",
+    "item_code": "itm_catalisador",
+    "kind": "popular"
+  },
+  {
+    "text": "catalítico",
+    "item_code": "itm_catalisador",
+    "kind": "popular"
+  },
+  {
+    "text": "catalizador",
+    "item_code": "itm_catalisador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "coletor de escapamento",
+    "item_code": "itm_coletor_escape",
+    "kind": "popular"
+  },
+  {
+    "text": "coletor de descarga",
+    "item_code": "itm_coletor_escape",
+    "kind": "popular"
+  },
+  {
+    "text": "coletor de exaustão",
+    "item_code": "itm_coletor_escape",
+    "kind": "popular"
+  },
+  {
+    "text": "coletor de iscape",
+    "item_code": "itm_coletor_escape",
+    "kind": "misspelling"
+  },
+  {
+    "text": "DPF",
+    "item_code": "itm_filtro_particulas",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "FAP",
+    "item_code": "itm_filtro_particulas",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "filtro de partículas diesel",
+    "item_code": "itm_filtro_particulas",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro DPF",
+    "item_code": "itm_filtro_particulas",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de fuligem",
+    "item_code": "itm_filtro_particulas",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de partícolas",
+    "item_code": "itm_filtro_particulas",
+    "kind": "misspelling"
+  },
+  {
+    "text": "overbumper",
+    "item_code": "itm_para_choque_impulsao",
+    "kind": "popular"
+  },
+  {
+    "text": "impulsão",
+    "item_code": "itm_para_choque_impulsao",
+    "kind": "popular"
+  },
+  {
+    "text": "para-choque dianteiro de aço",
+    "item_code": "itm_para_choque_impulsao",
+    "kind": "popular"
+  },
+  {
+    "text": "parachoque de impulsão",
+    "item_code": "itm_para_choque_impulsao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "para-choque de impulção",
+    "item_code": "itm_para_choque_impulsao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "over bumper",
+    "item_code": "itm_para_choque_impulsao",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bull bar",
+    "item_code": "itm_quebra_mato",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor frontal",
+    "item_code": "itm_quebra_mato",
+    "kind": "popular"
+  },
+  {
+    "text": "quebramato",
+    "item_code": "itm_quebra_mato",
+    "kind": "misspelling"
+  },
+  {
+    "text": "quebra-matu",
+    "item_code": "itm_quebra_mato",
+    "kind": "misspelling"
+  },
+  {
+    "text": "qebra mato",
+    "item_code": "itm_quebra_mato",
+    "kind": "misspelling"
+  },
+  {
+    "text": "peito de aço",
+    "item_code": "itm_protetor_carter",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor do motor",
+    "item_code": "itm_protetor_carter",
+    "kind": "popular"
+  },
+  {
+    "text": "chapa de proteção",
+    "item_code": "itm_protetor_carter",
+    "kind": "popular"
+  },
+  {
+    "text": "skid plate",
+    "item_code": "itm_protetor_carter",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor de cárter de aço",
+    "item_code": "itm_protetor_carter",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor de cater",
+    "item_code": "itm_protetor_carter",
+    "kind": "misspelling"
+  },
+  {
+    "text": "estribo lateral",
+    "item_code": "itm_estribo",
+    "kind": "popular"
+  },
+  {
+    "text": "estribo tubular",
+    "item_code": "itm_estribo",
+    "kind": "popular"
+  },
+  {
+    "text": "estribo de alumínio",
+    "item_code": "itm_estribo",
+    "kind": "popular"
+  },
+  {
+    "text": "degrau lateral",
+    "item_code": "itm_estribo",
+    "kind": "popular"
+  },
+  {
+    "text": "estrivo",
+    "item_code": "itm_estribo",
+    "kind": "misspelling"
+  },
+  {
+    "text": "istribo",
+    "item_code": "itm_estribo",
+    "kind": "misspelling"
+  },
+  {
+    "text": "slider",
+    "item_code": "itm_rock_slider",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor de soleira",
+    "item_code": "itm_rock_slider",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor lateral",
+    "item_code": "itm_rock_slider",
+    "kind": "popular"
+  },
+  {
+    "text": "rock rail",
+    "item_code": "itm_rock_slider",
+    "kind": "popular"
+  },
+  {
+    "text": "rock slaider",
+    "item_code": "itm_rock_slider",
+    "kind": "misspelling"
+  },
+  {
+    "text": "roque slider",
+    "item_code": "itm_rock_slider",
+    "kind": "misspelling"
+  },
+  {
+    "text": "rockslider",
+    "item_code": "itm_rock_slider",
+    "kind": "misspelling"
+  },
+  {
+    "text": "roll bar",
+    "item_code": "itm_santo_antonio",
+    "kind": "popular"
+  },
+  {
+    "text": "barra de proteção da caçamba",
+    "item_code": "itm_santo_antonio",
+    "kind": "popular"
+  },
+  {
+    "text": "arco de proteção",
+    "item_code": "itm_santo_antonio",
+    "kind": "popular"
+  },
+  {
+    "text": "santo antônio duplo",
+    "item_code": "itm_santo_antonio",
+    "kind": "popular"
+  },
+  {
+    "text": "sto antonio",
+    "item_code": "itm_santo_antonio",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "santantonio",
+    "item_code": "itm_santo_antonio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "santo antonho",
+    "item_code": "itm_santo_antonio",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lona marítima",
+    "item_code": "itm_capota_maritima",
+    "kind": "popular"
+  },
+  {
+    "text": "capota da caçamba",
+    "item_code": "itm_capota_maritima",
+    "kind": "popular"
+  },
+  {
+    "text": "lona da caçamba",
+    "item_code": "itm_capota_maritima",
+    "kind": "popular"
+  },
+  {
+    "text": "capota de lona",
+    "item_code": "itm_capota_maritima",
+    "kind": "popular"
+  },
+  {
+    "text": "capota maritma",
+    "item_code": "itm_capota_maritima",
+    "kind": "misspelling"
+  },
+  {
+    "text": "capota marítina",
+    "item_code": "itm_capota_maritima",
+    "kind": "misspelling"
+  },
+  {
+    "text": "revestimento da caçamba",
+    "item_code": "itm_protetor_cacamba",
+    "kind": "popular"
+  },
+  {
+    "text": "forro da caçamba",
+    "item_code": "itm_protetor_cacamba",
+    "kind": "popular"
+  },
+  {
+    "text": "bedliner",
+    "item_code": "itm_protetor_cacamba",
+    "kind": "popular"
+  },
+  {
+    "text": "liner da caçamba",
+    "item_code": "itm_protetor_cacamba",
+    "kind": "popular"
+  },
+  {
+    "text": "protetor de cassamba",
+    "item_code": "itm_protetor_cacamba",
+    "kind": "misspelling"
+  },
+  {
+    "text": "protetor de caçanba",
+    "item_code": "itm_protetor_cacamba",
+    "kind": "misspelling"
+  },
+  {
+    "text": "bagageiro",
+    "item_code": "itm_rack_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "bagageiro de teto",
+    "item_code": "itm_rack_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "rack",
+    "item_code": "itm_rack_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "barras de teto",
+    "item_code": "itm_rack_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "longarina de teto",
+    "item_code": "itm_rack_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "travessas de teto",
+    "item_code": "itm_rack_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "rak de teto",
+    "item_code": "itm_rack_teto",
+    "kind": "misspelling"
+  },
+  {
+    "text": "raque de teto",
+    "item_code": "itm_rack_teto",
+    "kind": "misspelling"
+  },
+  {
+    "text": "engate",
+    "item_code": "itm_engate_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "engate traseiro",
+    "item_code": "itm_engate_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "bola de reboque",
+    "item_code": "itm_engate_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "engate removível",
+    "item_code": "itm_engate_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "engate de reboqui",
+    "item_code": "itm_engate_reboque",
+    "kind": "misspelling"
+  },
+  {
+    "text": "emgate de reboque",
+    "item_code": "itm_engate_reboque",
+    "kind": "misspelling"
+  },
+  {
+    "text": "palheta",
+    "item_code": "itm_palheta_limpador",
+    "kind": "popular"
+  },
+  {
+    "text": "palheta do para-brisa",
+    "item_code": "itm_palheta_limpador",
+    "kind": "popular"
+  },
+  {
+    "text": "limpador de para-brisa",
+    "item_code": "itm_palheta_limpador",
+    "kind": "popular"
+  },
+  {
+    "text": "borracha do limpador",
+    "item_code": "itm_palheta_limpador",
+    "kind": "popular"
+  },
+  {
+    "text": "palheta traseira",
+    "item_code": "itm_palheta_limpador",
+    "kind": "popular"
+  },
+  {
+    "text": "paleta do limpador",
+    "item_code": "itm_palheta_limpador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "palheta do linpador",
+    "item_code": "itm_palheta_limpador",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lavagem por baixo",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "popular"
+  },
+  {
+    "text": "lavagem de chassi",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "popular"
+  },
+  {
+    "text": "lavagem pós-trilha",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "popular"
+  },
+  {
+    "text": "lavagem completa",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "popular"
+  },
+  {
+    "text": "lavagem detalhada",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "popular"
+  },
+  {
+    "text": "lavajem técnica",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "lavagen tecnica",
+    "item_code": "itm_lavagem_tecnica",
+    "kind": "misspelling"
+  },
+  {
+    "text": "filtro do ar-condicionado",
+    "item_code": "itm_filtro_cabine",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro antipólen",
+    "item_code": "itm_filtro_cabine",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de pólen",
+    "item_code": "itm_filtro_cabine",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de ar da cabine",
+    "item_code": "itm_filtro_cabine",
+    "kind": "popular"
+  },
+  {
+    "text": "filtro de cabini",
+    "item_code": "itm_filtro_cabine",
+    "kind": "misspelling"
+  },
+  {
+    "text": "filtro de gabine",
+    "item_code": "itm_filtro_cabine",
+    "kind": "misspelling"
+  },
+  {
+    "text": "limpeza do ar-condicionado",
+    "item_code": "itm_higienizacao_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "higienização",
+    "item_code": "itm_higienizacao_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "higienização do ar",
+    "item_code": "itm_higienizacao_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "higienisação do ar-condicionado",
+    "item_code": "itm_higienizacao_ar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "igienização do ar-condicionado",
+    "item_code": "itm_higienizacao_ar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "jogo de tapetes",
+    "item_code": "itm_tapete",
+    "kind": "popular"
+  },
+  {
+    "text": "tapete de borracha",
+    "item_code": "itm_tapete",
+    "kind": "popular"
+  },
+  {
+    "text": "tapete bandeja",
+    "item_code": "itm_tapete",
+    "kind": "popular"
+  },
+  {
+    "text": "tapete do porta-malas",
+    "item_code": "itm_tapete",
+    "kind": "popular"
+  },
+  {
+    "text": "tapeti",
+    "item_code": "itm_tapete",
+    "kind": "misspelling"
+  },
+  {
+    "text": "capa de couro",
+    "item_code": "itm_capa_banco",
+    "kind": "popular"
+  },
+  {
+    "text": "capa impermeável",
+    "item_code": "itm_capa_banco",
+    "kind": "popular"
+  },
+  {
+    "text": "revestimento dos bancos",
+    "item_code": "itm_capa_banco",
+    "kind": "popular"
+  },
+  {
+    "text": "jogo de capas",
+    "item_code": "itm_capa_banco",
+    "kind": "popular"
+  },
+  {
+    "text": "capa de banko",
+    "item_code": "itm_capa_banco",
+    "kind": "misspelling"
+  },
+  {
+    "text": "multimídia",
+    "item_code": "itm_multimidia",
+    "kind": "popular"
+  },
+  {
+    "text": "som automotivo",
+    "item_code": "itm_multimidia",
+    "kind": "popular"
+  },
+  {
+    "text": "rádio do carro",
+    "item_code": "itm_multimidia",
+    "kind": "popular"
+  },
+  {
+    "text": "kit multimídia",
+    "item_code": "itm_multimidia",
+    "kind": "popular"
+  },
+  {
+    "text": "tela multimídia",
+    "item_code": "itm_multimidia",
+    "kind": "popular"
+  },
+  {
+    "text": "central mutimídia",
+    "item_code": "itm_multimidia",
+    "kind": "misspelling"
+  },
+  {
+    "text": "central multimidea",
+    "item_code": "itm_multimidia",
+    "kind": "misspelling"
+  },
+  {
+    "text": "guincho elétrico",
+    "item_code": "itm_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "guincho mecânico",
+    "item_code": "itm_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "guincho hidráulico",
+    "item_code": "itm_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "winch",
+    "item_code": "itm_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "guincho dianteiro",
+    "item_code": "itm_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "guinxo",
+    "item_code": "itm_guincho",
+    "kind": "misspelling"
+  },
+  {
+    "text": "gincho",
+    "item_code": "itm_guincho",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cabo de aço do guincho",
+    "item_code": "itm_cabo_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo sintético",
+    "item_code": "itm_cabo_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "corda do guincho",
+    "item_code": "itm_cabo_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo de aço",
+    "item_code": "itm_cabo_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo sintético do guincho",
+    "item_code": "itm_cabo_guincho",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo do guinxo",
+    "item_code": "itm_cabo_guincho",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cabo do gincho",
+    "item_code": "itm_cabo_guincho",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cinta",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "cinta de resgate",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "cinta de arrasto",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "fita de reboque",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "cinta cinética",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "cinta de ancoragem",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
+    "text": "sinta de reboque",
+    "item_code": "itm_cinta_reboque",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cinta de reboqui",
+    "item_code": "itm_cinta_reboque",
+    "kind": "misspelling"
+  },
+  {
+    "text": "manilha de reboque",
+    "item_code": "itm_manilha",
+    "kind": "popular"
+  },
+  {
+    "text": "manilha de aço",
+    "item_code": "itm_manilha",
+    "kind": "popular"
+  },
+  {
+    "text": "manilha sintética",
+    "item_code": "itm_manilha",
+    "kind": "popular"
+  },
+  {
+    "text": "manilha de resgate",
+    "item_code": "itm_manilha",
+    "kind": "popular"
+  },
+  {
+    "text": "manília",
+    "item_code": "itm_manilha",
+    "kind": "misspelling"
+  },
+  {
+    "text": "manila",
+    "item_code": "itm_manilha",
+    "kind": "misspelling"
+  },
+  {
+    "text": "macaco hidráulico",
+    "item_code": "itm_macaco",
+    "kind": "popular"
+  },
+  {
+    "text": "macaco jacaré",
+    "item_code": "itm_macaco",
+    "kind": "popular"
+  },
+  {
+    "text": "macaco sanfona",
+    "item_code": "itm_macaco",
+    "kind": "popular"
+  },
+  {
+    "text": "macaco garrafa",
+    "item_code": "itm_macaco",
+    "kind": "popular"
+  },
+  {
+    "text": "macaquo",
+    "item_code": "itm_macaco",
+    "kind": "misspelling"
+  },
+  {
+    "text": "makaco",
+    "item_code": "itm_macaco",
+    "kind": "misspelling"
+  },
+  {
+    "text": "extintor de incêndio",
+    "item_code": "itm_extintor",
+    "kind": "popular"
+  },
+  {
+    "text": "extintor ABC",
+    "item_code": "itm_extintor",
+    "kind": "popular"
+  },
+  {
+    "text": "extintor veicular",
+    "item_code": "itm_extintor",
+    "kind": "popular"
+  },
+  {
+    "text": "extintor do carro",
+    "item_code": "itm_extintor",
+    "kind": "popular"
+  },
+  {
+    "text": "estintor",
+    "item_code": "itm_extintor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "ixtintor",
+    "item_code": "itm_extintor",
+    "kind": "misspelling"
+  },
+  {
+    "text": "primeiros socorros",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "popular"
+  },
+  {
+    "text": "estojo de primeiros socorros",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "popular"
+  },
+  {
+    "text": "caixa de primeiros socorros",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "popular"
+  },
+  {
+    "text": "kit socorro",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "popular"
+  },
+  {
+    "text": "farmacinha",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "slang"
+  },
+  {
+    "text": "kit de primeros socorros",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "misspelling"
+  },
+  {
+    "text": "kit de primeiros socoros",
+    "item_code": "itm_kit_primeiros_socorros",
+    "kind": "misspelling"
+  },
+  {
+    "text": "prancha de desatolamento",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "popular"
+  },
+  {
+    "text": "prancha",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "popular"
+  },
+  {
+    "text": "esteira de desatolar",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "popular"
+  },
+  {
+    "text": "prancha de areia",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "popular"
+  },
+  {
+    "text": "prancha de resgate",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "popular"
+  },
+  {
+    "text": "prancha de dezatolagem",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pranxa de desatolagem",
+    "item_code": "itm_prancha_desatolagem",
+    "kind": "misspelling"
+  },
+  {
+    "text": "compressor",
+    "item_code": "itm_compressor_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "compressor 12v",
+    "item_code": "itm_compressor_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "bomba de encher pneu",
+    "item_code": "itm_compressor_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "mini compressor",
+    "item_code": "itm_compressor_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "compressor portátil",
+    "item_code": "itm_compressor_ar",
+    "kind": "popular"
+  },
+  {
+    "text": "compresor de ar",
+    "item_code": "itm_compressor_ar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "conpressor de ar",
+    "item_code": "itm_compressor_ar",
+    "kind": "misspelling"
+  },
+  {
+    "text": "polia de resgate",
+    "item_code": "itm_patesca",
+    "kind": "popular"
+  },
+  {
+    "text": "moitão",
+    "item_code": "itm_patesca",
+    "kind": "popular"
+  },
+  {
+    "text": "roldana",
+    "item_code": "itm_patesca",
+    "kind": "popular"
+  },
+  {
+    "text": "snatch block",
+    "item_code": "itm_patesca",
+    "kind": "popular"
+  },
+  {
+    "text": "polia do guincho",
+    "item_code": "itm_patesca",
+    "kind": "popular"
+  },
+  {
+    "text": "pateska",
+    "item_code": "itm_patesca",
+    "kind": "misspelling"
+  },
+  {
+    "text": "pateca",
+    "item_code": "itm_patesca",
+    "kind": "misspelling"
+  },
+  {
+    "text": "chupeta",
+    "item_code": "itm_cabo_chupeta",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo de transferência de carga",
+    "item_code": "itm_cabo_chupeta",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo auxiliar de partida",
+    "item_code": "itm_cabo_chupeta",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo para chupeta",
+    "item_code": "itm_cabo_chupeta",
+    "kind": "popular"
+  },
+  {
+    "text": "cabo de xupeta",
+    "item_code": "itm_cabo_chupeta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "cabo de chupeita",
+    "item_code": "itm_cabo_chupeta",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barraca",
+    "item_code": "itm_barraca_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "barraca automotiva",
+    "item_code": "itm_barraca_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "tenda de teto",
+    "item_code": "itm_barraca_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "rooftop tent",
+    "item_code": "itm_barraca_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "barraca de teto rígida",
+    "item_code": "itm_barraca_teto",
+    "kind": "popular"
+  },
+  {
+    "text": "baraca de teto",
+    "item_code": "itm_barraca_teto",
+    "kind": "misspelling"
+  },
+  {
+    "text": "barraca de tetu",
+    "item_code": "itm_barraca_teto",
+    "kind": "misspelling"
+  },
+  {
+    "text": "toldo lateral",
+    "item_code": "itm_toldo",
+    "kind": "popular"
+  },
+  {
+    "text": "toldo retrátil",
+    "item_code": "itm_toldo",
+    "kind": "popular"
+  },
+  {
+    "text": "toldo 270",
+    "item_code": "itm_toldo",
+    "kind": "popular"
+  },
+  {
+    "text": "awning",
+    "item_code": "itm_toldo",
+    "kind": "popular"
+  },
+  {
+    "text": "toudo",
+    "item_code": "itm_toldo",
+    "kind": "misspelling"
+  },
+  {
+    "text": "toldu",
+    "item_code": "itm_toldo",
+    "kind": "misspelling"
+  },
+  {
+    "text": "geladeira",
+    "item_code": "itm_geladeira",
+    "kind": "popular"
+  },
+  {
+    "text": "geladeira 12v",
+    "item_code": "itm_geladeira",
+    "kind": "popular"
+  },
+  {
+    "text": "geladeira automotiva",
+    "item_code": "itm_geladeira",
+    "kind": "popular"
+  },
+  {
+    "text": "freezer portátil",
+    "item_code": "itm_geladeira",
+    "kind": "popular"
+  },
+  {
+    "text": "cooler elétrico",
+    "item_code": "itm_geladeira",
+    "kind": "popular"
+  },
+  {
+    "text": "geladera portátil",
+    "item_code": "itm_geladeira",
+    "kind": "misspelling"
+  },
+  {
+    "text": "jeladeira portátil",
+    "item_code": "itm_geladeira",
+    "kind": "misspelling"
+  },
+  {
+    "text": "gavetas",
+    "item_code": "itm_gaveteiro",
+    "kind": "popular"
+  },
+  {
+    "text": "sistema de gavetas",
+    "item_code": "itm_gaveteiro",
+    "kind": "popular"
+  },
+  {
+    "text": "gaveteiro de caçamba",
+    "item_code": "itm_gaveteiro",
+    "kind": "popular"
+  },
+  {
+    "text": "gaveta do porta-malas",
+    "item_code": "itm_gaveteiro",
+    "kind": "popular"
+  },
+  {
+    "text": "gaveteiro overland",
+    "item_code": "itm_gaveteiro",
+    "kind": "popular"
+  },
+  {
+    "text": "gavetero",
+    "item_code": "itm_gaveteiro",
+    "kind": "misspelling"
+  },
+  {
+    "text": "gaveiteiro",
+    "item_code": "itm_gaveteiro",
+    "kind": "misspelling"
+  },
+  {
+    "text": "caixa d'água",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "tanque de água",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "galão de água",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "bombona de água",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "reservatório de água potável",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "popular"
+  },
+  {
+    "text": "resevatório de água",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "misspelling"
+  },
+  {
+    "text": "rezervatório de água",
+    "item_code": "itm_reservatorio_agua",
+    "kind": "misspelling"
+  },
+  {
+    "text": "reaperto das rodas",
+    "item_code": "itm_reaperto",
+    "kind": "popular"
+  },
+  {
+    "text": "reaperto da suspensão",
+    "item_code": "itm_reaperto",
+    "kind": "popular"
+  },
+  {
+    "text": "reapertar os parafusos",
+    "item_code": "itm_reaperto",
+    "kind": "popular"
+  },
+  {
+    "text": "reaperto geral",
+    "item_code": "itm_reaperto",
+    "kind": "popular"
+  },
+  {
+    "text": "conferir o aperto",
+    "item_code": "itm_reaperto",
+    "kind": "popular"
+  },
+  {
+    "text": "re-aperto",
+    "item_code": "itm_reaperto",
+    "kind": "misspelling"
+  },
+  {
+    "text": "reapertu",
+    "item_code": "itm_reaperto",
+    "kind": "misspelling"
+  },
+  {
+    "text": "conferência do mês",
+    "item_code": "itm_conferencia_mensal",
+    "kind": "popular"
+  },
+  {
+    "text": "checagem mensal",
+    "item_code": "itm_conferencia_mensal",
+    "kind": "popular"
+  },
+  {
+    "text": "verificação mensal",
+    "item_code": "itm_conferencia_mensal",
+    "kind": "popular"
+  },
+  {
+    "text": "conferida mensal",
+    "item_code": "itm_conferencia_mensal",
+    "kind": "popular"
+  },
+  {
+    "text": "conferencia mençal",
+    "item_code": "itm_conferencia_mensal",
+    "kind": "misspelling"
+  },
+  {
+    "text": "conferênsia mensal",
+    "item_code": "itm_conferencia_mensal",
+    "kind": "misspelling"
+  }
+]

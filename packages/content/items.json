@@ -1,0 +1,1212 @@
+[
+  {
+    "code": "itm_oleo_motor",
+    "name": "Óleo do motor",
+    "sheet_type": "fluid",
+    "default_component": "cmp_motor",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "motor"
+  },
+  {
+    "code": "itm_filtro_oleo",
+    "name": "Filtro de óleo",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_motor",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "motor"
+  },
+  {
+    "code": "itm_correia_dentada",
+    "name": "Correia dentada",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_motor",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "motor"
+  },
+  {
+    "code": "itm_correia_acessorios",
+    "name": "Correia de acessórios",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_motor",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "motor"
+  },
+  {
+    "code": "itm_tensor_correia",
+    "name": "Tensor da correia",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_motor",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "motor"
+  },
+  {
+    "code": "itm_vela_ignicao",
+    "name": "Vela de ignição",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_motor",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "motor"
+  },
+  {
+    "code": "itm_oleo_cambio",
+    "name": "Óleo do câmbio",
+    "sheet_type": "fluid",
+    "default_component": "cmp_cambio",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "transmissão"
+  },
+  {
+    "code": "itm_oleo_caixa_transferencia",
+    "name": "Óleo da caixa de transferência",
+    "sheet_type": "fluid",
+    "default_component": "cmp_caixa_transferencia",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "transmissão"
+  },
+  {
+    "code": "itm_kit_embreagem",
+    "name": "Kit de embreagem",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_embreagem",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "transmissão"
+  },
+  {
+    "code": "itm_cardan",
+    "name": "Eixo cardan",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_cardans",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "transmissão"
+  },
+  {
+    "code": "itm_cruzeta_cardan",
+    "name": "Cruzeta do cardan",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_cardans",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "transmissão"
+  },
+  {
+    "code": "itm_graxa_cardan",
+    "name": "Graxa do cardan",
+    "sheet_type": "fluid",
+    "default_component": "cmp_cardans",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "transmissão"
+  },
+  {
+    "code": "itm_oleo_diferencial",
+    "name": "Óleo do diferencial",
+    "sheet_type": "fluid",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_bloqueio_diferencial",
+    "name": "Bloqueio de diferencial",
+    "sheet_type": "accessory",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_relacao_diferencial",
+    "name": "Relação de diferencial",
+    "sheet_type": "accessory",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_homocinetica",
+    "name": "Junta homocinética",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_semieixos_cubos",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_coifa_homocinetica",
+    "name": "Coifa da homocinética",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_semieixos_cubos",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_rolamento_roda",
+    "name": "Rolamento de roda",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_semieixos_cubos",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_roda_livre",
+    "name": "Roda livre",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_semieixos_cubos",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "eixos"
+  },
+  {
+    "code": "itm_amortecedor",
+    "name": "Amortecedor",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_mola_helicoidal",
+    "name": "Mola helicoidal",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_feixe_molas",
+    "name": "Feixe de molas",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_kit_lift",
+    "name": "Kit de lift",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_bucha_suspensao",
+    "name": "Bucha da suspensão",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_pivo_suspensao",
+    "name": "Pivô de suspensão",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_barra_estabilizadora",
+    "name": "Barra estabilizadora",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_bieleta",
+    "name": "Bieleta",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_bandeja_suspensao",
+    "name": "Bandeja de suspensão",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_coxim_amortecedor",
+    "name": "Coxim do amortecedor",
+    "sheet_type": "suspension",
+    "default_component": null,
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "suspensão"
+  },
+  {
+    "code": "itm_caixa_direcao",
+    "name": "Caixa de direção",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_direcao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "direção"
+  },
+  {
+    "code": "itm_terminal_direcao",
+    "name": "Terminal de direção",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_direcao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "direção"
+  },
+  {
+    "code": "itm_barra_axial",
+    "name": "Barra axial",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_direcao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "direção"
+  },
+  {
+    "code": "itm_barra_direcao",
+    "name": "Barra de direção",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_direcao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "direção"
+  },
+  {
+    "code": "itm_fluido_direcao",
+    "name": "Fluido de direção hidráulica",
+    "sheet_type": "fluid",
+    "default_component": "cmp_direcao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "direção"
+  },
+  {
+    "code": "itm_amortecedor_direcao",
+    "name": "Amortecedor de direção",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_direcao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "direção"
+  },
+  {
+    "code": "itm_pastilha_freio",
+    "name": "Pastilha de freio",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_disco_freio",
+    "name": "Disco de freio",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_lona_freio",
+    "name": "Lona de freio",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_tambor_freio",
+    "name": "Tambor de freio",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_fluido_freio",
+    "name": "Fluido de freio",
+    "sheet_type": "fluid",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_flexivel_freio",
+    "name": "Flexível de freio",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_pinca_freio",
+    "name": "Pinça de freio",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_cilindro_mestre",
+    "name": "Cilindro mestre",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_cilindro_roda",
+    "name": "Cilindro de roda",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_freios",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "freios"
+  },
+  {
+    "code": "itm_pneu",
+    "name": "Pneu",
+    "sheet_type": "tire",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_estepe",
+    "name": "Estepe",
+    "sheet_type": "tire",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_rodizio_pneus",
+    "name": "Rodízio de pneus",
+    "sheet_type": "tire",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": true,
+    "has_expiry": false,
+    "safety": false,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_reparo_pneu",
+    "name": "Reparo de pneu",
+    "sheet_type": "tire",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_calibragem_pneus",
+    "name": "Calibragem dos pneus",
+    "sheet_type": "service",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": true,
+    "has_expiry": false,
+    "safety": false,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_alinhamento",
+    "name": "Alinhamento",
+    "sheet_type": "service",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_balanceamento",
+    "name": "Balanceamento",
+    "sheet_type": "service",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_roda",
+    "name": "Roda",
+    "sheet_type": "accessory",
+    "default_component": "cmp_rodas_pneus",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "rodas"
+  },
+  {
+    "code": "itm_bateria",
+    "name": "Bateria",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_alternador",
+    "name": "Alternador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_motor_partida",
+    "name": "Motor de partida",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_farol_auxiliar",
+    "name": "Farol auxiliar",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_barra_led",
+    "name": "Barra de LED",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_tomada_12v",
+    "name": "Tomada 12 V",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_tomada_usb",
+    "name": "Tomada USB",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_bateria_auxiliar",
+    "name": "Bateria auxiliar",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_radio_px",
+    "name": "Rádio PX",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_fusivel",
+    "name": "Fusível",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_inversor",
+    "name": "Inversor de tensão",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_lampada_farol",
+    "name": "Lâmpada do farol",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
+    "code": "itm_liquido_arrefecimento",
+    "name": "Líquido de arrefecimento",
+    "sheet_type": "fluid",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_radiador",
+    "name": "Radiador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_bomba_agua",
+    "name": "Bomba d'água",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_valvula_termostatica",
+    "name": "Válvula termostática",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_mangueira_radiador",
+    "name": "Mangueira do radiador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_tampa_radiador",
+    "name": "Tampa do radiador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_ventoinha",
+    "name": "Ventoinha do radiador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_arrefecimento",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "arrefecimento"
+  },
+  {
+    "code": "itm_filtro_combustivel",
+    "name": "Filtro de combustível",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_combustivel",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "combustível"
+  },
+  {
+    "code": "itm_filtro_separador",
+    "name": "Filtro separador de água",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_combustivel",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "combustível"
+  },
+  {
+    "code": "itm_bomba_combustivel",
+    "name": "Bomba de combustível",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_combustivel",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "combustível"
+  },
+  {
+    "code": "itm_bico_injetor",
+    "name": "Bico injetor",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_combustivel",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "combustível"
+  },
+  {
+    "code": "itm_bomba_alta",
+    "name": "Bomba de alta pressão",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_combustivel",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "combustível"
+  },
+  {
+    "code": "itm_filtro_ar",
+    "name": "Filtro de ar",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_admissao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "admissão"
+  },
+  {
+    "code": "itm_snorkel",
+    "name": "Snorkel",
+    "sheet_type": "accessory",
+    "default_component": "cmp_admissao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "admissão"
+  },
+  {
+    "code": "itm_intercooler",
+    "name": "Intercooler",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_turbo",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "admissão"
+  },
+  {
+    "code": "itm_turbina",
+    "name": "Turbina",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_turbo",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "admissão"
+  },
+  {
+    "code": "itm_mangueira_intercooler",
+    "name": "Mangueira do intercooler",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_turbo",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "admissão"
+  },
+  {
+    "code": "itm_escapamento",
+    "name": "Escapamento",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_escape",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "escape"
+  },
+  {
+    "code": "itm_silencioso",
+    "name": "Silencioso",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_escape",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "escape"
+  },
+  {
+    "code": "itm_catalisador",
+    "name": "Catalisador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_escape",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "escape"
+  },
+  {
+    "code": "itm_coletor_escape",
+    "name": "Coletor de escape",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_escape",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "escape"
+  },
+  {
+    "code": "itm_filtro_particulas",
+    "name": "Filtro de partículas",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_escape",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "escape"
+  },
+  {
+    "code": "itm_para_choque_impulsao",
+    "name": "Para-choque de impulsão",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_quebra_mato",
+    "name": "Quebra-mato",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_protetor_carter",
+    "name": "Protetor de cárter",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_estribo",
+    "name": "Estribo",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_rock_slider",
+    "name": "Rock slider",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_santo_antonio",
+    "name": "Santo-antônio",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_capota_maritima",
+    "name": "Capota marítima",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_protetor_cacamba",
+    "name": "Protetor de caçamba",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_rack_teto",
+    "name": "Rack de teto",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_engate_reboque",
+    "name": "Engate de reboque",
+    "sheet_type": "accessory",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_palheta_limpador",
+    "name": "Palheta do limpador",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_carroceria",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_lavagem_tecnica",
+    "name": "Lavagem técnica",
+    "sheet_type": "service",
+    "default_component": "cmp_carroceria",
+    "simple_service": true,
+    "has_expiry": false,
+    "safety": false,
+    "system": "carroceria"
+  },
+  {
+    "code": "itm_filtro_cabine",
+    "name": "Filtro de cabine",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_interior",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "interior"
+  },
+  {
+    "code": "itm_higienizacao_ar",
+    "name": "Higienização do ar-condicionado",
+    "sheet_type": "service",
+    "default_component": "cmp_interior",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "interior"
+  },
+  {
+    "code": "itm_tapete",
+    "name": "Tapete",
+    "sheet_type": "accessory",
+    "default_component": "cmp_interior",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "interior"
+  },
+  {
+    "code": "itm_capa_banco",
+    "name": "Capa de banco",
+    "sheet_type": "accessory",
+    "default_component": "cmp_interior",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "interior"
+  },
+  {
+    "code": "itm_multimidia",
+    "name": "Central multimídia",
+    "sheet_type": "electrical",
+    "default_component": "cmp_interior",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "interior"
+  },
+  {
+    "code": "itm_guincho",
+    "name": "Guincho",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_cabo_guincho",
+    "name": "Cabo do guincho",
+    "sheet_type": "wear_part",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": true,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_cinta_reboque",
+    "name": "Cinta de reboque",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": true,
+    "safety": true,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_manilha",
+    "name": "Manilha",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": true,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_macaco",
+    "name": "Macaco",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": true,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_extintor",
+    "name": "Extintor",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": true,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_kit_primeiros_socorros",
+    "name": "Kit de primeiros socorros",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": true,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_prancha_desatolagem",
+    "name": "Prancha de desatolagem",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_compressor_ar",
+    "name": "Compressor de ar",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_patesca",
+    "name": "Patesca",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_cabo_chupeta",
+    "name": "Cabo de chupeta",
+    "sheet_type": "accessory",
+    "default_component": "cmp_recuperacao",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "recuperação"
+  },
+  {
+    "code": "itm_barraca_teto",
+    "name": "Barraca de teto",
+    "sheet_type": "accessory",
+    "default_component": "cmp_camping",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "camping embarcado"
+  },
+  {
+    "code": "itm_toldo",
+    "name": "Toldo",
+    "sheet_type": "accessory",
+    "default_component": "cmp_camping",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "camping embarcado"
+  },
+  {
+    "code": "itm_geladeira",
+    "name": "Geladeira portátil",
+    "sheet_type": "accessory",
+    "default_component": "cmp_camping",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "camping embarcado"
+  },
+  {
+    "code": "itm_gaveteiro",
+    "name": "Gaveteiro",
+    "sheet_type": "accessory",
+    "default_component": "cmp_camping",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "camping embarcado"
+  },
+  {
+    "code": "itm_reservatorio_agua",
+    "name": "Reservatório de água",
+    "sheet_type": "accessory",
+    "default_component": "cmp_camping",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "camping embarcado"
+  },
+  {
+    "code": "itm_reaperto",
+    "name": "Reaperto",
+    "sheet_type": "service",
+    "default_component": null,
+    "simple_service": true,
+    "has_expiry": false,
+    "safety": false,
+    "system": null
+  },
+  {
+    "code": "itm_conferencia_mensal",
+    "name": "Conferência mensal",
+    "sheet_type": "service",
+    "default_component": null,
+    "simple_service": true,
+    "has_expiry": false,
+    "safety": false,
+    "system": null
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "code": "loc_cofre_motor",
+    "name": "Cofre do motor"
+  },
+  {
+    "code": "loc_painel",
+    "name": "Painel"
+  },
+  {
+    "code": "loc_console_central",
+    "name": "Console central"
+  },
+  {
+    "code": "loc_porta_luvas",
+    "name": "Porta-luvas"
+  },
+  {
+    "code": "loc_cabine",
+    "name": "Cabine"
+  },
+  {
+    "code": "loc_bancos_dianteiros",
+    "name": "Bancos dianteiros"
+  },
+  {
+    "code": "loc_sob_banco_dianteiro",
+    "name": "Sob o banco dianteiro"
+  },
+  {
+    "code": "loc_banco_traseiro",
+    "name": "Banco traseiro"
+  },
+  {
+    "code": "loc_sob_banco_traseiro",
+    "name": "Sob o banco traseiro"
+  },
+  {
+    "code": "loc_assoalho",
+    "name": "Assoalho"
+  },
+  {
+    "code": "loc_teto_interno",
+    "name": "Teto interno"
+  },
+  {
+    "code": "loc_teto",
+    "name": "Teto"
+  },
+  {
+    "code": "loc_rack_teto",
+    "name": "Rack de teto"
+  },
+  {
+    "code": "loc_capo",
+    "name": "Capô"
+  },
+  {
+    "code": "loc_grade_dianteira",
+    "name": "Grade dianteira"
+  },
+  {
+    "code": "loc_para_choque_dianteiro",
+    "name": "Para-choque dianteiro"
+  },
+  {
+    "code": "loc_para_choque_traseiro",
+    "name": "Para-choque traseiro"
+  },
+  {
+    "code": "loc_para_brisa",
+    "name": "Para-brisa"
+  },
+  {
+    "code": "loc_coluna_para_brisa",
+    "name": "Coluna do para-brisa"
+  },
+  {
+    "code": "loc_retrovisores",
+    "name": "Retrovisores"
+  },
+  {
+    "code": "loc_para_lamas_dianteiros",
+    "name": "Para-lamas dianteiros"
+  },
+  {
+    "code": "loc_para_lamas_traseiros",
+    "name": "Para-lamas traseiros"
+  },
+  {
+    "code": "loc_portas",
+    "name": "Portas"
+  },
+  {
+    "code": "loc_lateral",
+    "name": "Lateral do veículo"
+  },
+  {
+    "code": "loc_cacamba",
+    "name": "Caçamba"
+  },
+  {
+    "code": "loc_tampa_cacamba",
+    "name": "Tampa da caçamba"
+  },
+  {
+    "code": "loc_porta_malas",
+    "name": "Porta-malas"
+  },
+  {
+    "code": "loc_tampa_traseira",
+    "name": "Tampa traseira"
+  },
+  {
+    "code": "loc_eixo_dianteiro",
+    "name": "Eixo dianteiro"
+  },
+  {
+    "code": "loc_eixo_traseiro",
+    "name": "Eixo traseiro"
+  },
+  {
+    "code": "loc_chassi",
+    "name": "Chassi"
+  },
+  {
+    "code": "loc_embaixo_veiculo",
+    "name": "Embaixo do veículo"
+  },
+  {
+    "code": "loc_caixas_roda",
+    "name": "Caixas de roda"
+  },
+  {
+    "code": "loc_rodas",
+    "name": "Rodas"
+  },
+  {
+    "code": "loc_suporte_estepe",
+    "name": "Suporte do estepe"
+  },
+  {
+    "code": "loc_caixa_fusiveis",
+    "name": "Caixa de fusíveis"
+  }
+]
