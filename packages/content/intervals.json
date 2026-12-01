@@ -1,0 +1,213 @@
+{
+  "severe_factor": null,
+  "intervals": [
+    {
+      "item_code": "itm_alinhamento",
+      "km": 5000,
+      "months": 6,
+      "source_title": "Alinhamento e balanceamento se faz a cada 5 mil km ou 6 meses, explica Goodyear (Revista O Mecânico)",
+      "source_url": "https://omecanico.com.br/alinhamento-e-balanceamento-se-faz-cada-5-mil-km-ou-6-meses-explica-goodyear/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_amortecedor",
+      "km": 40000,
+      "months": null,
+      "source_title": "Magneti Marelli reforça manutenção preventiva em amortecedores (Revista O Mecânico)",
+      "source_url": "https://omecanico.com.br/?p=50501",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_balanceamento",
+      "km": 5000,
+      "months": 6,
+      "source_title": "Alinhamento e balanceamento se faz a cada 5 mil km ou 6 meses, explica Goodyear (Revista O Mecânico)",
+      "source_url": "https://omecanico.com.br/alinhamento-e-balanceamento-se-faz-cada-5-mil-km-ou-6-meses-explica-goodyear/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_calibragem_pneus",
+      "km": null,
+      "months": 1,
+      "source_title": "Calibragem do Pneu - Cuidados com o pneu (Hankook Tire Brasil)",
+      "source_url": "https://www.hankooktire.com/br/pt/help-support/care-guide/tire-pressure.html",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_correia_dentada",
+      "km": 50000,
+      "months": 36,
+      "source_title": "Correta manutenção da correia dentada evita maiores problemas (Portal da Autopeça, Sincopeças-SP)",
+      "source_url": "https://portaldaautopeca.com.br/noticias/local/correta-manutencao-da-correia-dentada-evita-maiores-problemas/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_filtro_ar",
+      "km": 10000,
+      "months": 12,
+      "source_title": "Como saber se é a hora de trocar o filtro de ar? (Tecfil)",
+      "source_url": "https://www.tecfil.com.br/como-saber-se-e-a-hora-de-trocar-o-filtro-de-ar/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_filtro_cabine",
+      "km": 15000,
+      "months": 12,
+      "source_title": "Precisa trocar o filtro do ar-condicionado do carro? (Autoesporte)",
+      "source_url": "https://autoesporte.globo.com/servicos/noticia/2020/10/precisa-trocar-o-filtro-do-ar-condicionado-do-carro.ghtml",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_filtro_combustivel",
+      "km": 10000,
+      "months": null,
+      "source_title": "Saiba tudo sobre os filtros automotivos (Tecfil)",
+      "source_url": "https://tecfil.com.br/saiba-tudo-sobre-os-filtros-automotivos",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_filtro_oleo",
+      "km": 10000,
+      "months": null,
+      "source_title": "Qual a função do filtro de combustível e quando devo trocá-lo? (Tecfil)",
+      "source_url": "https://www.tecfil.com.br/qual-a-funcao-do-filtro-de-combustivel-e-quando-devo-troca-lo/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_filtro_separador",
+      "km": 25000,
+      "months": null,
+      "source_title": "Filtro separador de água prolonga o tempo de vida dos componentes da injeção diesel (Oficina Brasil)",
+      "source_url": "https://oficinabrasil.com.br/noticia/reparador-diesel/filtro-separador-de-agua-prolonga-o-tempo-de-vida-dos-componentes-da-injecao-diesel",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_fluido_direcao",
+      "km": 40000,
+      "months": null,
+      "source_title": "Manutenção preventiva: os 5 fluidos que você não pode esquecer (Motul)",
+      "source_url": "https://www.motul.com/pt-BR/dicas-e-tutoriais/manutencao-preventiva-fluidos",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_fluido_freio",
+      "km": 10000,
+      "months": 12,
+      "source_title": "Cobreq reforça a qualidade dos seus fluidos e apresenta algumas dicas importantes (Oficina Brasil)",
+      "source_url": "https://oficinabrasil.com.br/noticia/pitstop/cobreq-reforca-a-qualidade-dos-seus-fluidos-e-apresenta-algumas-dicas-importantes",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_graxa_cardan",
+      "km": 8000,
+      "months": 1,
+      "source_title": "Cuidados na lubrificação de cardans: acompanhe o procedimento (Dana Brasil)",
+      "source_url": "https://dana.com.br/dana-informa/cuidados-na-lubrificacao-de-cardans",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_higienizacao_ar",
+      "km": null,
+      "months": 6,
+      "source_title": "Higienização do ar-condicionado: como, quando e por que fazer (Tecfil)",
+      "source_url": "https://tecfil.com.br/higienizacao-do-ar-condicionado-como-quando-e-por-que-fazer",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_liquido_arrefecimento",
+      "km": null,
+      "months": 24,
+      "source_title": "Líquido de arrefecimento: quando trocar? Pode ser completado com água? (AutoPapo)",
+      "source_url": "https://autopapo.com.br/noticia/liquido-arrefecimento-manutancao/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_mangueira_radiador",
+      "km": null,
+      "months": 48,
+      "source_title": "Cuidados de Segurança com Mangueiras Automotivas (Jamaica Mangueiras)",
+      "source_url": "https://jamaicamangueiras.com.br/cuidados-de-seguranca-com-mangueiras-automotivas",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_oleo_cambio",
+      "km": 50000,
+      "months": null,
+      "source_title": "Troca do óleo do câmbio manual: quando fazer e qual óleo usar; Mecânico Responde (Revista O Mecânico)",
+      "source_url": "https://omecanico.com.br/?p=124486",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_oleo_diferencial",
+      "km": 30000,
+      "months": null,
+      "source_title": "Atenção aos intervalos e cuidados na troca do óleo do diferencial (Dana Brasil)",
+      "source_url": "https://dana.com.br/atencao-aos-intervalos-e-cuidados-na-troca-do-oleo-do-diferencial",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_oleo_motor",
+      "km": 10000,
+      "months": 12,
+      "source_title": "5 dicas para o motor do seu carro durar mais tempo (Autoesporte)",
+      "source_url": "https://autoesporte.globo.com/servicos/manutencao-de-automoveis/noticia/2024/04/5-dicas-para-o-motor-do-seu-carro-durar-mais-tempo.ghtml",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_palheta_limpador",
+      "km": null,
+      "months": 12,
+      "source_title": "Bosch dá dicas de manutenção de palhetas (Revista O Mecânico)",
+      "source_url": "https://omecanico.com.br/bosch-da-dicas-de-manutencao-de-palhetas",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_revisao_freio",
+      "km": 5000,
+      "months": null,
+      "source_title": "Freio de carro: veja quando trocar pastilhas, fluido e demais itens (AutoPapo)",
+      "source_url": "https://autopapo.com.br/noticia/freio-de-carro-manutencao-troca-disco-pastilha-fluido",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_revisao_guincho",
+      "km": null,
+      "months": 12,
+      "source_title": "Como Devem Ser Mantidos Os Guinchos Elétricos? Garanta O Desempenho Máximo E A Fiabilidade (Garlway Machinery)",
+      "source_url": "https://pt.garlway.com/faqs/how-should-electric-winches-be-maintained",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_revisao_suspensao",
+      "km": 10000,
+      "months": null,
+      "source_title": "Como e quando fazer a manutenção da suspensão do carro? (Autoesporte)",
+      "source_url": "https://autoesporte.globo.com/servicos/manutencao-de-automoveis/noticia/2025/08/como-fazer-manutencao-suspensao-carro.ghtml",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_rodizio_pneus",
+      "km": 10000,
+      "months": null,
+      "source_title": "Confira como e quando é necessário fazer o rodízio dos pneus (Webmotors)",
+      "source_url": "https://www.webmotors.com.br/wm1/dicas/confira-como-quando-rodizio-pneus",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_tampa_radiador",
+      "km": 30000,
+      "months": 12,
+      "source_title": "Dicas Técnicas Automotivas - Manutenção e Cuidados (Gonel)",
+      "source_url": "https://gonel.com.br/tips",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "item_code": "itm_vela_ignicao",
+      "km": 30000,
+      "months": null,
+      "source_title": "Vela de ignição: Como aumentar a vida útil do componente? (Oficina Brasil)",
+      "source_url": "https://oficinabrasil.com.br/noticia/pitstop/vela-de-ignicao-como-aumentar-a-vida-util-do-componente",
+      "checked_at": "2026-12-01"
+    }
+  ]
+}

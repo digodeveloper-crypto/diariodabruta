@@ -1,0 +1,1461 @@
+[
+  {
+    "code": "brd_4wd_brasil",
+    "name": "4WD Brasil",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_70mai",
+    "name": "70mai",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_acdelco",
+    "name": "ACDelco",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_aikon",
+    "name": "Aikon",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_aquario",
+    "name": "Aquário",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_arb",
+    "name": "ARB",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_arlazul",
+    "name": "Arlazul",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_ate",
+    "name": "ATE",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_atos",
+    "name": "Atos",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_atturo",
+    "name": "Atturo",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_autoimpact",
+    "name": "Autoimpact",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_autotrac",
+    "name": "Autotrac",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_baofeng",
+    "name": "Baofeng",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_bardahl",
+    "name": "Bardahl",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_been_brasil",
+    "name": "BEEN BRASIL",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_behr",
+    "name": "Behr",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_bepo",
+    "name": "Bepo",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_bfgoodrich",
+    "name": "BFGoodrich",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_bilstein",
+    "name": "Bilstein",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_bioarla",
+    "name": "Bioarla",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_bluetti",
+    "name": "BLUETTI",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_borkar",
+    "name": "Borkar",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_bosch",
+    "name": "Bosch",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_braza_tents",
+    "name": "Braza Tents",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_bridgestone",
+    "name": "Bridgestone",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_brucke",
+    "name": "Brucke",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_buffalo_4x4",
+    "name": "Buffalo 4x4",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_bump_amortecedores",
+    "name": "Bump Amortecedores",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_castrol",
+    "name": "Castrol",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_champion",
+    "name": "Champion",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_clevite",
+    "name": "Clevite",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_cms_molas",
+    "name": "CMS Molas",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_cobreq",
+    "name": "Cobreq",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_cofap",
+    "name": "Cofap",
+    "categories": [
+      "wear_part",
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_comforser",
+    "name": "Comforser",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_continental",
+    "name": "Continental",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_controil",
+    "name": "Controil",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_cooper_tires",
+    "name": "Cooper Tires",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_cral",
+    "name": "Cral",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_cst",
+    "name": "CST",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_dandaro",
+    "name": "Dandaro",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_dayco",
+    "name": "Dayco",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_delinte",
+    "name": "Delinte",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_denso",
+    "name": "Denso",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_dobinsons",
+    "name": "Dobinsons",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_dometic",
+    "name": "Dometic",
+    "categories": [
+      "electrical",
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_dulub",
+    "name": "Dulub",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_dunlop",
+    "name": "Dunlop",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_ecoflow",
+    "name": "EcoFlow",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_elber",
+    "name": "Elber",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_elf",
+    "name": "ELF",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_empotech",
+    "name": "Empotech",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_eneos",
+    "name": "ENEOS",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_eqmax",
+    "name": "EQMAX",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_faaftech",
+    "name": "Faaftech",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_fabrini",
+    "name": "Fabrini",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_falken",
+    "name": "Falken",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_firestone",
+    "name": "Firestone",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_flash_cover",
+    "name": "Flash Cover",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_flash_tapetes",
+    "name": "Flash Tapetes",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_fort_acessorios",
+    "name": "Fort Acessórios",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_fox",
+    "name": "FOX",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_fras_le",
+    "name": "Fras-le",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_fremax",
+    "name": "Fremax",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_fuchs",
+    "name": "FUCHS",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_garmin",
+    "name": "Garmin",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_gates",
+    "name": "Gates",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_general_tire",
+    "name": "General Tire",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_genio_4x4",
+    "name": "Genio 4x4",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_globalbat",
+    "name": "GlobalBat",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_goodride",
+    "name": "Goodride",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_goodyear",
+    "name": "Goodyear",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_gt_oil",
+    "name": "GT-OIL",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_gtnox",
+    "name": "GTNOX",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_gtop_gbr",
+    "name": "GTOP-GBR",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_hankook",
+    "name": "Hankook",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_havoline",
+    "name": "Havoline",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_heliar",
+    "name": "Heliar",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_hella",
+    "name": "Hella",
+    "categories": [
+      "wear_part",
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_hi_lift",
+    "name": "Hi-Lift",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_hipper_freios",
+    "name": "Hipper Freios",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_hoopson",
+    "name": "Hoopson",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_hvs_lift",
+    "name": "HVS Lift",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_icom",
+    "name": "Icom",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_idemitsu",
+    "name": "Idemitsu",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_indisa",
+    "name": "Indisa",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_innova_lite",
+    "name": "Innova Lite",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_ipiranga",
+    "name": "Ipiranga",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_ironman_4x4",
+    "name": "Ironman 4x4",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_ituran",
+    "name": "Ituran",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_izumi",
+    "name": "Izumi",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_jackery",
+    "name": "Jackery",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_jh_power",
+    "name": "JH Power",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_jmb_capotas",
+    "name": "JMB Capotas",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_kapazi",
+    "name": "Kapazi",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_keko",
+    "name": "Keko",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_kelly_tires",
+    "name": "Kelly Tires",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_kelpen_oil",
+    "name": "Kelpen Oil",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_knecht",
+    "name": "Knecht",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_knup",
+    "name": "Knup",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_konect",
+    "name": "Konect",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_koube",
+    "name": "Koube",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_krmai",
+    "name": "KRMAI",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_kumho",
+    "name": "Kumho",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_kx3",
+    "name": "KX3",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_kyb",
+    "name": "KYB",
+    "categories": [
+      "wear_part",
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_line_x",
+    "name": "LINE-X",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_linglong",
+    "name": "LingLong",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_liqui_moly",
+    "name": "LIQUI MOLY",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_lubrax",
+    "name": "Lubrax",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_lubrichemical",
+    "name": "Lubrichemical",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_magneti_marelli",
+    "name": "Magneti Marelli",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_mahle",
+    "name": "Mahle",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_mann_filter",
+    "name": "Mann-Filter",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_mavs_buchas",
+    "name": "Mavs Buchas",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_max_offroad",
+    "name": "Max OffRoad",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_maxxis",
+    "name": "Maxxis",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_metal_leve",
+    "name": "Metal Leve",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_michelin",
+    "name": "Michelin",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_milliati",
+    "name": "Milliati",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_mkk_off_road",
+    "name": "MKK Off Road",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_mlc",
+    "name": "MLC",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_mobil",
+    "name": "Mobil",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_molas_carlon",
+    "name": "Molas Carlon",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_molas_kuzma",
+    "name": "Molas Kuzma",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_monroe",
+    "name": "Monroe",
+    "categories": [
+      "wear_part",
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_monroe_axios",
+    "name": "Monroe Axios",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_motorlub",
+    "name": "MotorLub",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_motorola_solutions",
+    "name": "Motorola Solutions",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_motul",
+    "name": "Motul",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_moura",
+    "name": "Moura",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_mte_thomson",
+    "name": "MTE-Thomson",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_nakata",
+    "name": "Nakata",
+    "categories": [
+      "wear_part",
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_neopwr",
+    "name": "NeoPWR",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_nexen",
+    "name": "Nexen",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_ngk",
+    "name": "NGK",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_nhk",
+    "name": "NHK",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_ntk",
+    "name": "NTK",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_offshox",
+    "name": "OffShox",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_ogz",
+    "name": "OGZ",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_old_man_emu",
+    "name": "Old Man Emu",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_orbi",
+    "name": "Orbi",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_osram",
+    "name": "Osram",
+    "categories": [
+      "wear_part",
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_pace",
+    "name": "Pace",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_penna_off_road",
+    "name": "Penna Off-Road",
+    "categories": [
+      "suspension",
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_petrox",
+    "name": "PETROX",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_philips",
+    "name": "Philips",
+    "categories": [
+      "wear_part",
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_pioneiro_escapamentos",
+    "name": "Pioneiro Escapamentos",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_pirelli",
+    "name": "Pirelli",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_positron",
+    "name": "Pósitron",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_precision_suspension_parts",
+    "name": "Precision Suspension Parts",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_predador_4x4",
+    "name": "Predador 4x4",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_ps_amortecedores",
+    "name": "PS Amortecedores",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_racc_do_brasil",
+    "name": "RACC do Brasil",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_rancho",
+    "name": "Rancho",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_reboques_uniao",
+    "name": "Reboques União",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_renogy",
+    "name": "Renogy",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_roadstar",
+    "name": "Roadstar",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_roadx",
+    "name": "Roadx",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_sabo",
+    "name": "Sabó",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_sachs",
+    "name": "SACHS",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_sampel",
+    "name": "Sampel",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_sanfonar",
+    "name": "SanfonaR",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_sascar",
+    "name": "Sascar",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_schadek",
+    "name": "Schadek",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_schaeffler",
+    "name": "Schaeffler",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_schulz",
+    "name": "Schulz",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_shell",
+    "name": "Shell",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_shocklight",
+    "name": "Shocklight",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_skf",
+    "name": "SKF",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_solar_capotas",
+    "name": "Solar Capotas",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_sparta_acessorios",
+    "name": "Sparta Acessórios",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_sumatra",
+    "name": "Sumatra",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_superwinch",
+    "name": "Superwinch",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_tadsson",
+    "name": "Tadsson",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_tarponn",
+    "name": "Tarponn",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_tecfil",
+    "name": "Tecfil",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_tendaro",
+    "name": "Tendaro",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_texaco",
+    "name": "Texaco",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_textar",
+    "name": "Textar",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_tg_poli",
+    "name": "TG Poli",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_thule",
+    "name": "Thule",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_tirreno",
+    "name": "Tirreno",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_torden_adventure",
+    "name": "Torden Adventure",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_totalenergies",
+    "name": "TotalEnergies",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_toyo_tires",
+    "name": "Toyo Tires",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_tracao_off_road",
+    "name": "Tração Off Road",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_track",
+    "name": "Track",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_tranquillo_molas",
+    "name": "Tranquillo Molas",
+    "categories": [
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_trekmaster",
+    "name": "Trekmaster",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_trw",
+    "name": "TRW",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_tudor",
+    "name": "Tudor",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_unipac",
+    "name": "Unipac",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_usiquimica",
+    "name": "Usiquimica",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_valeo",
+    "name": "Valeo",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_valvoline",
+    "name": "Valvoline",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_victron_energy",
+    "name": "Victron Energy",
+    "categories": [
+      "electrical"
+    ]
+  },
+  {
+    "code": "brd_viemar",
+    "name": "Viemar",
+    "categories": [
+      "wear_part",
+      "suspension"
+    ]
+  },
+  {
+    "code": "brd_volpato",
+    "name": "Volpato",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_warn",
+    "name": "Warn",
+    "categories": [
+      "accessory"
+    ]
+  },
+  {
+    "code": "brd_wega",
+    "name": "Wega",
+    "categories": [
+      "wear_part"
+    ]
+  },
+  {
+    "code": "brd_westlake",
+    "name": "Westlake",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_wurth",
+    "name": "Wurth",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_xbri",
+    "name": "XBRI",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_yara",
+    "name": "Yara",
+    "categories": [
+      "fluid"
+    ]
+  },
+  {
+    "code": "brd_yokohama",
+    "name": "Yokohama",
+    "categories": [
+      "tire"
+    ]
+  },
+  {
+    "code": "brd_zemix",
+    "name": "Zemix",
+    "categories": [
+      "electrical"
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "text": "porra",
+    "reason": "profanity"
+  },
+  {
+    "text": "caralho",
+    "reason": "profanity"
+  },
+  {
+    "text": "cacete",
+    "reason": "profanity"
+  },
+  {
+    "text": "merda",
+    "reason": "profanity"
+  },
+  {
+    "text": "bosta",
+    "reason": "profanity"
+  },
+  {
+    "text": "foda",
+    "reason": "profanity"
+  },
+  {
+    "text": "foda-se",
+    "reason": "profanity"
+  },
+  {
+    "text": "fodido",
+    "reason": "profanity"
+  },
+  {
+    "text": "puta",
+    "reason": "profanity"
+  },
+  {
+    "text": "puta que pariu",
+    "reason": "profanity"
+  },
+  {
+    "text": "filho da puta",
+    "reason": "profanity"
+  },
+  {
+    "text": "fdp",
+    "reason": "profanity"
+  },
+  {
+    "text": "pqp",
+    "reason": "profanity"
+  },
+  {
+    "text": "vsf",
+    "reason": "profanity"
+  },
+  {
+    "text": "tnc",
+    "reason": "profanity"
+  },
+  {
+    "text": "vai se foder",
+    "reason": "profanity"
+  },
+  {
+    "text": "vai tomar no cu",
+    "reason": "profanity"
+  },
+  {
+    "text": "cu",
+    "reason": "profanity"
+  },
+  {
+    "text": "cuzão",
+    "reason": "profanity"
+  },
+  {
+    "text": "buceta",
+    "reason": "profanity"
+  },
+  {
+    "text": "boceta",
+    "reason": "profanity"
+  },
+  {
+    "text": "xoxota",
+    "reason": "profanity"
+  },
+  {
+    "text": "pica",
+    "reason": "profanity"
+  },
+  {
+    "text": "piroca",
+    "reason": "profanity"
+  },
+  {
+    "text": "punheta",
+    "reason": "profanity"
+  },
+  {
+    "text": "putaria",
+    "reason": "profanity"
+  },
+  {
+    "text": "cagada",
+    "reason": "profanity"
+  },
+  {
+    "text": "arrombado",
+    "reason": "profanity"
+  },
+  {
+    "text": "desgraçado",
+    "reason": "profanity"
+  },
+  {
+    "text": "corno",
+    "reason": "profanity"
+  },
+  {
+    "text": "babaca",
+    "reason": "profanity"
+  },
+  {
+    "text": "otário",
+    "reason": "profanity"
+  },
+  {
+    "text": "escroto",
+    "reason": "profanity"
+  },
+  {
+    "text": "vagabundo",
+    "reason": "profanity"
+  },
+  {
+    "text": "vadia",
+    "reason": "profanity"
+  },
+  {
+    "text": "krl",
+    "reason": "profanity"
+  },
+  {
+    "text": "prr",
+    "reason": "profanity"
+  },
+  {
+    "text": "caralhada",
+    "reason": "profanity"
+  },
+  {
+    "text": "pau no cu",
+    "reason": "profanity"
+  },
+  {
+    "text": "tomar no cu",
+    "reason": "profanity"
+  },
+  {
+    "text": "viado",
+    "reason": "offensive"
+  },
+  {
+    "text": "bicha",
+    "reason": "offensive"
+  },
+  {
+    "text": "boiola",
+    "reason": "offensive"
+  },
+  {
+    "text": "baitola",
+    "reason": "offensive"
+  },
+  {
+    "text": "sapatão",
+    "reason": "offensive"
+  },
+  {
+    "text": "traveco",
+    "reason": "offensive"
+  },
+  {
+    "text": "crioulo",
+    "reason": "offensive"
+  },
+  {
+    "text": "mongol",
+    "reason": "offensive"
+  },
+  {
+    "text": "mongoloide",
+    "reason": "offensive"
+  },
+  {
+    "text": "retardado",
+    "reason": "offensive"
+  },
+  {
+    "text": "aleijado",
+    "reason": "offensive"
+  },
+  {
+    "text": "débil mental",
+    "reason": "offensive"
+  },
+  {
+    "text": "nazista",
+    "reason": "offensive"
+  },
+  {
+    "text": "preto imundo",
+    "reason": "offensive"
+  },
+  {
+    "text": "macaco imundo",
+    "reason": "offensive"
+  },
+  {
+    "text": "favelado",
+    "reason": "offensive"
+  },
+  {
+    "text": "promoção",
+    "reason": "advertising"
+  },
+  {
+    "text": "super promoção",
+    "reason": "advertising"
+  },
+  {
+    "text": "compre já",
+    "reason": "advertising"
+  },
+  {
+    "text": "compre agora",
+    "reason": "advertising"
+  },
+  {
+    "text": "frete grátis",
+    "reason": "advertising"
+  },
+  {
+    "text": "entrega grátis",
+    "reason": "advertising"
+  },
+  {
+    "text": "cupom",
+    "reason": "advertising"
+  },
+  {
+    "text": "cupom de desconto",
+    "reason": "advertising"
+  },
+  {
+    "text": "link na bio",
+    "reason": "advertising"
+  },
+  {
+    "text": "clique aqui",
+    "reason": "advertising"
+  },
+  {
+    "text": "vende-se",
+    "reason": "advertising"
+  },
+  {
+    "text": "vendo",
+    "reason": "advertising"
+  },
+  {
+    "text": "à venda",
+    "reason": "advertising"
+  },
+  {
+    "text": "melhor preço",
+    "reason": "advertising"
+  },
+  {
+    "text": "menor preço",
+    "reason": "advertising"
+  },
+  {
+    "text": "preço baixo",
+    "reason": "advertising"
+  },
+  {
+    "text": "oferta",
+    "reason": "advertising"
+  },
+  {
+    "text": "oferta imperdível",
+    "reason": "advertising"
+  },
+  {
+    "text": "imperdível",
+    "reason": "advertising"
+  },
+  {
+    "text": "desconto",
+    "reason": "advertising"
+  },
+  {
+    "text": "parcelo",
+    "reason": "advertising"
+  },
+  {
+    "text": "sem juros",
+    "reason": "advertising"
+  },
+  {
+    "text": "aceito pix",
+    "reason": "advertising"
+  },
+  {
+    "text": "aceito cartão",
+    "reason": "advertising"
+  },
+  {
+    "text": "orçamento grátis",
+    "reason": "advertising"
+  },
+  {
+    "text": "orçamento sem compromisso",
+    "reason": "advertising"
+  },
+  {
+    "text": "pronta entrega",
+    "reason": "advertising"
+  },
+  {
+    "text": "loja oficial",
+    "reason": "advertising"
+  },
+  {
+    "text": "visite nosso site",
+    "reason": "advertising"
+  },
+  {
+    "text": "acesse o site",
+    "reason": "advertising"
+  },
+  {
+    "text": "liquidação",
+    "reason": "advertising"
+  },
+  {
+    "text": "queima de estoque",
+    "reason": "advertising"
+  },
+  {
+    "text": "atacado",
+    "reason": "advertising"
+  },
+  {
+    "text": "revenda autorizada",
+    "reason": "advertising"
+  },
+  {
+    "text": "anuncie aqui",
+    "reason": "advertising"
+  },
+  {
+    "text": "patrocinado",
+    "reason": "advertising"
+  },
+  {
+    "text": "ganhe dinheiro",
+    "reason": "advertising"
+  },
+  {
+    "text": "renda extra",
+    "reason": "advertising"
+  },
+  {
+    "text": "faça seu orçamento",
+    "reason": "advertising"
+  },
+  {
+    "text": "peça já",
+    "reason": "advertising"
+  },
+  {
+    "text": "garanta o seu",
+    "reason": "advertising"
+  },
+  {
+    "text": "últimas unidades",
+    "reason": "advertising"
+  },
+  {
+    "text": "só hoje",
+    "reason": "advertising"
+  },
+  {
+    "text": "aproveite",
+    "reason": "advertising"
+  },
+  {
+    "text": "telefone",
+    "reason": "phone"
+  },
+  {
+    "text": "tel",
+    "reason": "phone"
+  },
+  {
+    "text": "fone",
+    "reason": "phone"
+  },
+  {
+    "text": "fone para contato",
+    "reason": "phone"
+  },
+  {
+    "text": "telefone para contato",
+    "reason": "phone"
+  },
+  {
+    "text": "ligue",
+    "reason": "phone"
+  },
+  {
+    "text": "ligue já",
+    "reason": "phone"
+  },
+  {
+    "text": "ligue agora",
+    "reason": "phone"
+  },
+  {
+    "text": "me liga",
+    "reason": "phone"
+  },
+  {
+    "text": "me ligue",
+    "reason": "phone"
+  },
+  {
+    "text": "liga pra mim",
+    "reason": "phone"
+  },
+  {
+    "text": "0800",
+    "reason": "phone"
+  },
+  {
+    "text": "disque",
+    "reason": "phone"
+  },
+  {
+    "text": "entre em contato",
+    "reason": "phone"
+  },
+  {
+    "text": "número do celular",
+    "reason": "phone"
+  },
+  {
+    "text": "meu número",
+    "reason": "phone"
+  },
+  {
+    "text": "chama no privado",
+    "reason": "phone"
+  },
+  {
+    "text": "chama no pv",
+    "reason": "phone"
+  },
+  {
+    "text": "mande mensagem",
+    "reason": "phone"
+  },
+  {
+    "text": "manda mensagem",
+    "reason": "phone"
+  }
+]

@@ -1,0 +1,229 @@
+[
+  {
+    "sheet_type": "accessory",
+    "text_key": "inspection.default.accessory",
+    "safety": false
+  },
+  {
+    "sheet_type": "electrical",
+    "text_key": "inspection.default.electrical",
+    "safety": false
+  },
+  {
+    "sheet_type": "fluid",
+    "text_key": "inspection.default.fluid",
+    "safety": false
+  },
+  {
+    "sheet_type": "service",
+    "text_key": "inspection.default.service",
+    "safety": false
+  },
+  {
+    "sheet_type": "suspension",
+    "text_key": "inspection.default.suspension",
+    "safety": false
+  },
+  {
+    "sheet_type": "tire",
+    "text_key": "inspection.default.tire",
+    "safety": true
+  },
+  {
+    "sheet_type": "wear_part",
+    "text_key": "inspection.default.wear_part",
+    "safety": false
+  },
+  {
+    "item_code": "itm_barraca_teto",
+    "text_key": "inspection.item.barraca_teto",
+    "safety": true,
+    "source_url": "https://www.tendaro.com.br/como-cuidar-da-barraca-de-teto-e-aumentar-sua-vida-util/"
+  },
+  {
+    "item_code": "itm_base_guincho",
+    "text_key": "inspection.item.base_guincho",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_bucha_suspensao",
+    "text_key": "inspection.item.bucha_suspensao",
+    "safety": false,
+    "source_url": "https://blog.mmcofap.com.br/2025/07/07/ruidos-na-suspensao-como-identificar-e-resolver-5-problemas-comuns"
+  },
+  {
+    "item_code": "itm_cabo_guincho",
+    "text_key": "inspection.item.cabo_guincho",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_capota_maritima",
+    "text_key": "inspection.item.capota_maritima",
+    "safety": true,
+    "source_url": "https://www.flashcover.com.br/cuidados-para-aumentar-a-vida-util-da-sua-capota-maritima/"
+  },
+  {
+    "item_code": "itm_chave_roda",
+    "text_key": "inspection.item.chave_roda",
+    "safety": false,
+    "source_url": "https://blog.fras-le.com/revisao-para-viagens-longas"
+  },
+  {
+    "item_code": "itm_cinta_arvore",
+    "text_key": "inspection.item.cinta_recuperacao",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_cinta_catraca",
+    "text_key": "inspection.item.cinta_catraca",
+    "safety": true,
+    "source_url": "https://www.gvalle.com.br/cuidados-com-as-cintas/"
+  },
+  {
+    "item_code": "itm_cinta_reboque",
+    "text_key": "inspection.item.cinta_recuperacao",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_engate_reboque",
+    "text_key": "inspection.item.engate_bola",
+    "safety": true,
+    "source_url": "https://reboquesuniao.com.br/blog/pecas-do-engate-rabicho-bola-ponteira"
+  },
+  {
+    "item_code": "itm_engate_reboque",
+    "text_key": "inspection.item.engate_luzes",
+    "safety": false,
+    "source_url": "https://fortcarretaseengates.com.br/dicas/principais-erros-instalar-engates-automotivos"
+  },
+  {
+    "item_code": "itm_estepe",
+    "text_key": "inspection.item.estepe",
+    "safety": true,
+    "source_url": "https://detran.es.gov.br/motorista-verifique-seu-carro-antes-de-viajar"
+  },
+  {
+    "item_code": "itm_extensao_cinta",
+    "text_key": "inspection.item.cinta_recuperacao",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_extintor",
+    "text_key": "inspection.item.extintor",
+    "safety": false,
+    "source_url": "https://detran.es.gov.br/motorista-verifique-seu-carro-antes-de-viajar"
+  },
+  {
+    "item_code": "itm_feixe_molas",
+    "text_key": "inspection.item.grampo_mola",
+    "safety": true,
+    "source_url": "https://cmsmolas.com.br/grampo"
+  },
+  {
+    "item_code": "itm_galao_combustivel",
+    "text_key": "inspection.item.galao_combustivel",
+    "safety": false,
+    "source_url": "https://wavian.com/pages/faq"
+  },
+  {
+    "item_code": "itm_gancho_guincho",
+    "text_key": "inspection.item.gancho_guincho",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_grampo_mola",
+    "text_key": "inspection.item.grampo_mola",
+    "safety": true,
+    "source_url": "https://cmsmolas.com.br/grampo"
+  },
+  {
+    "item_code": "itm_guincho",
+    "text_key": "inspection.item.guincho_cabos_eletricos",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_guincho",
+    "text_key": "inspection.item.guincho_fixacao",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_kit_reparo_pneu",
+    "text_key": "inspection.item.kit_reparo_pneu",
+    "safety": true,
+    "source_url": "https://autoesporte.globo.com/servicos/noticia/2026/10/kit-de-reparo-pneu-veja-passo-a-passo-como-usar.ghtml"
+  },
+  {
+    "item_code": "itm_macaco",
+    "text_key": "inspection.item.macaco",
+    "safety": false,
+    "source_url": "https://blog.fras-le.com/revisao-para-viagens-longas"
+  },
+  {
+    "item_code": "itm_macaco_alavanca",
+    "text_key": "inspection.item.macaco_alavanca",
+    "safety": false,
+    "source_url": "https://hi-lift.com/resources/troubleshooting"
+  },
+  {
+    "item_code": "itm_manilha",
+    "text_key": "inspection.item.manilha",
+    "safety": false,
+    "source_url": "https://revistaadnormas.com.br/2026/04/14/a-seguranca-das-manilhas-na-movimentacao-de-cargas"
+  },
+  {
+    "item_code": "itm_pivo_suspensao",
+    "text_key": "inspection.item.pivo_suspensao",
+    "safety": false,
+    "source_url": "https://blog.mmcofap.com.br/2025/07/07/ruidos-na-suspensao-como-identificar-e-resolver-5-problemas-comuns"
+  },
+  {
+    "item_code": "itm_pneu",
+    "text_key": "inspection.item.pneu_calibragem",
+    "safety": true,
+    "source_url": "https://conti.com.br/about-us/newsroom/newsroom-institutional/dia-nacional-do-motorista-perguntas-respostas-pneus"
+  },
+  {
+    "item_code": "itm_pneu",
+    "text_key": "inspection.item.pneu_estado",
+    "safety": true,
+    "source_url": "https://conti.com.br/about-us/newsroom/newsroom-institutional/dia-nacional-do-motorista-perguntas-respostas-pneus"
+  },
+  {
+    "item_code": "itm_protetor_carter",
+    "text_key": "inspection.item.protetor_carter",
+    "safety": true,
+    "source_url": "https://militecbrasil.com.br/blog/4x4-encarar-proxima-trilha"
+  },
+  {
+    "item_code": "itm_rack_teto",
+    "text_key": "inspection.item.rack_teto",
+    "safety": true,
+    "source_url": "https://vrum.com.br/noticias/bagageiro-quando-o-topete-atrapalha"
+  },
+  {
+    "item_code": "itm_snorkel",
+    "text_key": "inspection.item.snorkel",
+    "safety": true,
+    "source_url": "https://clickpetroleoegas.com.br/snorkel-nao-e-estetica-mas-tambem-nao-torna-o-carro-um-submarino-veja-a-funcao-do-acessorio-em-suvs-e-picapes-sima00"
+  },
+  {
+    "item_code": "itm_solenoide_guincho",
+    "text_key": "inspection.item.guincho_cabos_eletricos",
+    "safety": true,
+    "source_url": "https://pt.garlway.com/faqs/what-should-you-double-check-before-starting-the-winch"
+  },
+  {
+    "item_code": "itm_triangulo",
+    "text_key": "inspection.item.triangulo",
+    "safety": false,
+    "source_url": "https://blog.fras-le.com/revisao-para-viagens-longas"
+  }
+]
