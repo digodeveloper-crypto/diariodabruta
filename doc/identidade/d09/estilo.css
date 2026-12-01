@@ -1,0 +1,162 @@
+/* Direção 09 · Painel. Todo seletor começa com .d09. Títulos e números em Chakra Petch, texto em Public Sans. */
+
+.d09 {
+  --d09-grafite: #15191d;
+  --d09-noite: #0f1215;
+  --d09-verde: #39e07a;
+  --d09-ambar: #ffb020;
+  --d09-vermelho: #ff6a5e;
+  --d09-gelo: #eef2f0;
+}
+.d09 .t-claro {
+  --f: #f3f5f4; --s: #ffffff; --tx: #101418; --ts: #41494f; --ac: #08703a; --tac: #ffffff;
+  --breve: #7f5200; --venc: #b8140c; --dia: #0a6a62; --inc: #555d63; --linha: #d9dedb;
+  --venc-txt: #ffffff; --casa: #15191d; --casa-tx: #eef2f0; --visor: #15191d; --visor-borda: #15191d;
+}
+.d09 .t-escuro {
+  --f: #0f1215; --s: #1a1f24; --tx: #eef2f0; --ts: #a9b3af; --ac: #39e07a; --tac: #0f1215;
+  --breve: #ffb020; --venc: #ff6a5e; --dia: #3fd8c4; --inc: #b3bcc2; --linha: #262d33;
+  --venc-txt: #0f1215; --casa: #2a3138; --casa-tx: #eef2f0; --visor: #15191d; --visor-borda: #2f383f;
+}
+
+/* Visor: a linha de mensagem do painel. Sempre escuro, nos dois modos. */
+.d09 .d09-visor {
+  display: flex; gap: 10px; align-items: flex-start; background: var(--visor, #15191d); color: var(--d09-gelo);
+  border: 1px solid var(--visor-borda, #15191d); border-radius: 8px; padding: 10px 12px;
+  font-family: 'Public Sans', sans-serif; clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+.d09 .d09-espia { width: 26px; height: 26px; flex: none; margin-top: 2px; }
+.d09 .d09-visor.vencido .d09-espia, .d09 .d09-visor.vencido .d09-visor-rot { color: var(--d09-vermelho); }
+.d09 .d09-visor-rot { margin: 0 0 3px; display: flex; align-items: center; gap: 5px; font: 600 12px/1.2 'Chakra Petch', sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.d09 .d09-visor-msg { margin: 0; font: 600 15px/1.3 'Chakra Petch', sans-serif; }
+.d09 .d09-visor.check { flex-direction: column; gap: 4px; border-left: 4px solid var(--d09-verde); }
+.d09 .d09-assina { margin: 0; align-self: flex-end; font: 600 13px/1 'Chakra Petch', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--d09-verde); }
+.d09 .d09-visor.solto .d09-visor-msg { font-size: 17px; }
+.d09 .d09-ic { width: 16px; height: 16px; flex: none; }
+
+/* ---------- IDT-07 ---------- */
+.d09 .d09-intro { margin: 0 0 16px; max-width: 72ch; }
+.d09 .d09-voz-grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.d09 .d09-voz { margin: 0; border: 1px solid var(--pg-linha); border-radius: 8px; overflow: hidden; }
+.d09 .d09-voz-arte { background: #e9ecea; padding: 22px 16px; min-height: 200px; display: flex; flex-direction: column; justify-content: center; }
+.d09 .d09-voz figcaption { padding: 10px 12px; font-size: 13px; color: var(--pg-suave); border-top: 1px solid var(--pg-linha); }
+.d09 .d09-cartao { background: #fff; border: 2px solid var(--d09-grafite); border-radius: 10px; padding: 10px; }
+.d09 .d09-cartao-cab { margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; font: 700 13px 'Chakra Petch', sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #101418; }
+.d09 .d09-led { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 11px; color: #08703a; }
+.d09 .d09-led::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--d09-verde); box-shadow: 0 0 0 2px #08703a; }
+.d09 .d09-assinaturas { background: var(--d09-grafite); align-items: flex-end; gap: 10px; }
+.d09 .d09-assina.grande { font-size: 22px; align-self: flex-end; }
+.d09 .d09-some { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.d09 .d09-some > div { background: #e9ecea; border-radius: 8px; padding: 14px; }
+.d09 .d09-some-rotulo { margin: 0 0 10px; font-size: 13px; font-weight: 700; color: var(--pg-suave); }
+.d09 .d09-seco { font-family: 'Public Sans', sans-serif; background: #fff; border-left: 4px solid #101418; padding: 12px 14px; color: #101418; display: flex; flex-direction: column; gap: 2px; }
+.d09 .d09-seco b { font: 600 16px 'Chakra Petch', sans-serif; }
+.d09 .d09-seco span { font-size: 15px; }
+.d09 .d09-veiculos { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.d09 .d09-veiculos figure { margin: 0; background: var(--d09-grafite); border-radius: 8px; padding: 18px 16px 12px; color: var(--d09-verde); --d09-fundo-picto: #15191d; }
+.d09 .d09-veiculos svg { display: block; width: 100%; max-height: 190px; height: auto; }
+.d09 .d09-veiculos figcaption { font-size: 13px; color: #c6cecb; margin-top: 10px; }
+
+/* ---------- Telas ---------- */
+.d09 .tela { font-family: 'Public Sans', sans-serif; }
+.d09 .d09-app { height: 100%; background: var(--f); color: var(--tx); display: flex; flex-direction: column; gap: 9px; padding: 0 14px 12px; font-variant-numeric: tabular-nums lining-nums; }
+.d09 .d09-status { display: flex; justify-content: space-between; font: 600 11px 'Chakra Petch', sans-serif; padding: 12px 6px 0; }
+.d09 .d09-nome { margin: 0; font: 700 24px/1 'Chakra Petch', sans-serif; text-transform: uppercase; letter-spacing: .03em; }
+.d09 .d09-pronta { margin: 3px 0 0; font-size: 13px; color: var(--ts); }
+.d09 .d09-odo-rot { display: block; font: 600 11px 'Chakra Petch', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--ts); margin-bottom: 4px; }
+.d09 .d09-casas { display: inline-flex; align-items: flex-end; gap: 3px; font-family: 'Chakra Petch', sans-serif; }
+.d09 .d09-casas i {
+  font-style: normal; width: 30px; height: 42px; display: grid; place-items: center; border-radius: 4px;
+  background: var(--casa, #15191d); color: var(--casa-tx, #eef2f0); font-weight: 600; font-size: 29px; line-height: 1;
+}
+.d09 .d09-casas i.gira { background: var(--d09-verde); color: var(--d09-noite); }
+.d09 .d09-casas b { font-weight: 700; font-size: 22px; line-height: 1; padding-bottom: 2px; }
+.d09 .d09-casas em { font-style: normal; font-weight: 600; font-size: 15px; margin-left: 4px; padding-bottom: 3px; }
+.d09 .d09-botao {
+  align-self: flex-start; background: var(--ac); color: var(--tac); padding: 7px 14px; font: 700 13px 'Chakra Petch', sans-serif;
+  letter-spacing: .06em; text-transform: uppercase; clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.d09 .d09-lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linha); }
+.d09 .d09-lista li { display: grid; grid-template-columns: 20px 1fr auto; align-items: center; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--linha); }
+.d09 .d09-lista .d09-ic { width: 20px; height: 20px; }
+.d09 .d09-lista b { font-size: 14px; font-weight: 600; }
+.d09 .d09-lista em { font-style: normal; text-align: right; font: 600 12px/1.15 'Chakra Petch', sans-serif; text-transform: uppercase; letter-spacing: .04em; }
+.d09 .d09-lista em small { display: block; font: 500 11px 'Public Sans', sans-serif; text-transform: none; letter-spacing: 0; }
+.d09 .d09-lista .breve .d09-ic, .d09 .d09-lista .breve em { color: var(--breve); }
+.d09 .d09-lista .dia .d09-ic, .d09 .d09-lista .dia em { color: var(--dia); }
+.d09 .d09-lista .inc .d09-ic, .d09 .d09-lista .inc em { color: var(--inc); }
+.d09 .d09-app > .d09-visor.check { margin-top: auto; }
+.d09 .d09-app .d09-visor-msg { font-size: 14px; }
+
+/* Abertura */
+.d09 .d09-abertura { background: var(--d09-grafite); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.d09 .d09-abertura-icone { width: 74%; height: auto; display: block; }
+.d09 .d09-abertura-logo { width: 72%; height: auto; display: block; }
+
+/* Cartão de registro */
+.d09 .d09-registros { display: flex; flex-wrap: wrap; gap: 16px; }
+.d09 .d09-registro {
+  flex: 1 1 min(100%, 300px); max-width: 420px; background: var(--s); color: var(--tx); font-family: 'Public Sans', sans-serif;
+  border: 2px solid var(--linha); border-top: 4px solid var(--ac); border-radius: 4px; padding: 12px 16px 14px;
+}
+.d09 .t-escuro.d09-registro { background: var(--f); border-color: #2f383f; border-top-color: var(--d09-verde); }
+.d09 .d09-registro-titulo { margin: 0; font: 700 20px/1.2 'Chakra Petch', sans-serif; }
+.d09 .d09-registro-dados { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 8px 0 12px; }
+.d09 .d09-registro-dados dt { font: 600 11px 'Chakra Petch', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--ts); }
+.d09 .d09-registro-dados dd { margin: 0; font: 600 20px 'Chakra Petch', sans-serif; font-variant-numeric: tabular-nums; }
+.d09 .d09-evidencia { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; border-top: 1px solid var(--linha); padding-top: 10px; }
+.d09 .d09-evidencia-rotulo { width: 100%; font: 600 11px 'Chakra Petch', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--ts); }
+.d09 .d09-ind { display: inline-flex; align-items: center; gap: 7px; border: 1.5px solid var(--tx); border-radius: 3px; padding: 4px 10px 4px 8px; font-size: 13px; font-weight: 600; }
+.d09 .d09-ind::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--d09-verde); box-shadow: 0 0 0 2px var(--ac); }
+
+/* Site */
+.d09 .d09-rotulo-site { margin: 14px 0 6px; font-size: 13px; font-weight: 700; color: var(--pg-suave); }
+.d09 .d09-site {
+  font-family: 'Public Sans', sans-serif; background: var(--d09-grafite); color: var(--d09-gelo);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 14px 22px; border-radius: 4px;
+  box-shadow: inset 0 -3px 0 var(--d09-verde);
+}
+.d09 .d09-site-logo { display: block; width: 260px; max-width: 100%; }
+.d09 .d09-site-logo svg { display: block; width: 100%; height: auto; }
+.d09 .d09-site-menu { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-size: 15.5px; font-weight: 600; }
+.d09 .d09-site-menu a { text-decoration: none; color: inherit; padding: 6px 0; }
+.d09 .d09-site-menu .d09-site-baixar {
+  background: var(--d09-verde); color: var(--d09-noite); padding: 8px 14px; font-family: 'Chakra Petch', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.d09 .d09-site.estreito { max-width: 360px; padding: 12px 14px; }
+.d09 .d09-site.estreito .d09-site-logo { width: 220px; }
+.d09 .d09-site.estreito .d09-site-menu { width: 100%; justify-content: space-between; gap: 4px 10px; font-size: 13.5px; }
+.d09 .d09-site.estreito .d09-site-baixar { padding: 6px 9px; font-size: 12.5px; }
+
+/* Relatório */
+.d09 .d09-folha-caixa { display: flex; justify-content: center; background: #d9dedb; border-radius: 8px; padding: 20px 12px; }
+.d09 .d09-folha { container-type: inline-size; width: min(100%, 440px); background: #fff; color: #101418; box-shadow: 0 4px 18px rgba(0,0,0,.14); font-family: 'Public Sans', sans-serif; }
+.d09 .d09-folha-in { aspect-ratio: 1 / 1.414; display: flex; flex-direction: column; padding: 9cqw; }
+.d09 .d09-folha-topo { width: 52cqw; }
+.d09 .d09-folha-topo svg { display: block; width: 100%; height: auto; }
+.d09 .d09-folha-meio { margin-top: 18cqw; flex: 1; }
+.d09 .d09-folha-tipo { margin: 0; font: 700 7.6cqw/1.08 'Chakra Petch', sans-serif; }
+.d09 .d09-folha-carro { margin: 3cqw 0 5cqw; font-size: 4.2cqw; color: #41494f; }
+.d09 .d09-folha-odo .d09-casas { gap: .8cqw; --casa: #ffffff; --casa-tx: #101418; }
+.d09 .d09-folha-odo .d09-casas i { width: 7.6cqw; height: 10.6cqw; font-size: 7cqw; border: 1.5px solid #101418; border-radius: 1cqw; }
+.d09 .d09-folha-odo .d09-casas i.gira { background: #101418; color: #fff; }
+.d09 .d09-folha-odo .d09-casas b { font-size: 5cqw; }
+.d09 .d09-folha-odo .d09-casas em { font-size: 4cqw; }
+.d09 .d09-folha-numeros { margin: 8cqw 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4cqw; }
+.d09 .d09-folha-numeros div { border-top: 2px solid #101418; padding-top: 2cqw; }
+.d09 .d09-folha-numeros dt { font: 600 3.2cqw 'Chakra Petch', sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #41494f; }
+.d09 .d09-folha-numeros dd { margin: 1cqw 0 0; font: 700 11cqw/1 'Chakra Petch', sans-serif; font-variant-numeric: tabular-nums; }
+.d09 .d09-folha-pe { margin: 0; font-size: 3.2cqw; color: #41494f; }
+
+/* Adesivo */
+.d09 .d09-adesivos { display: flex; justify-content: center; background: #cdd3d0; border-radius: 8px; padding: 24px 12px; }
+.d09 .d09-adesivo {
+  width: min(100%, 520px); background: var(--d09-grafite); color: var(--d09-gelo); font-family: 'Public Sans', sans-serif;
+  display: flex; align-items: center; gap: 16px; padding: 18px 20px; border: 3px solid var(--d09-verde);
+  clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+  --d09-fundo-picto: #15191d;
+}
+.d09 .d09-adesivo-picto { width: 104px; height: auto; flex: none; color: var(--d09-verde); }
+.d09 .d09-adesivo-titulo { margin: 0; font: 700 clamp(20px, 5.4vw, 28px)/1.05 'Chakra Petch', sans-serif; text-transform: uppercase; letter-spacing: .03em; }
+.d09 .d09-adesivo-texto { margin: 6px 0 0; font-size: clamp(14px, 3.6vw, 16px); line-height: 1.35; }

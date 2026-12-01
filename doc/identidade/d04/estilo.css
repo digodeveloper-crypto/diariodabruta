@@ -1,0 +1,145 @@
+/* Direção 04 · Bruta de Frente. Todo seletor começa com .d04. Títulos em Baloo 2, texto e números em Nunito. */
+
+.d04 {
+  --d04-mostarda: #f2b11e;
+  --d04-petroleo: #134652;
+  --d04-petroleo-escuro: #0e2c34;
+  --d04-creme: #fbf7ec;
+}
+.d04 .t-claro {
+  --f: #fffdf7; --s: #fbf1d4; --tx: #0e2c34; --ts: #3d5960; --ac: #0f4f5e; --tac: #ffffff;
+  --breve: #94510a; --venc: #b3261e; --dia: #1d6b3d; --inc: #59656d; --linha: #eadfc0;
+  --venc-txt: #ffffff; --topo: #f2b11e; --topo-tx: #0e2c34;
+}
+.d04 .t-escuro {
+  --f: #0c262d; --s: #143740; --tx: #fbf7ec; --ts: #b9cdd1; --ac: #f6bd2f; --tac: #0c262d;
+  --breve: #ffad66; --venc: #ff8f87; --dia: #71dca0; --inc: #c6d5d8; --linha: #24505b;
+  --venc-txt: #0c262d; --topo: #134652; --topo-tx: #fbf7ec;
+}
+
+/* ---------- IDT-07 ---------- */
+.d04 .d04-intro { margin: 0 0 8px; max-width: 72ch; }
+.d04 .d04-expressoes { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.d04 .d04-vistas { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.d04 .d04-expr { margin: 0; border: 1px solid var(--pg-linha); border-radius: 10px; overflow: hidden; background: #fff; }
+.d04 .d04-expr-arte { background: #fbf1d4; padding: 18px; display: flex; justify-content: center; }
+.d04 .d04-expr-arte svg { width: 100%; max-width: 200px; height: auto; display: block; }
+.d04 .d04-expr-arte.grande svg { max-width: 300px; }
+.d04 .d04-expr figcaption { padding: 10px 12px; font-size: 13px; color: var(--pg-suave); border-top: 1px solid var(--pg-linha); }
+
+.d04 .d04-pequena { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); font-family: 'Nunito', sans-serif; }
+.d04 .d04-pequena-lembrete { display: flex; gap: 10px; align-items: flex-start; background: var(--s); color: var(--tx); border-radius: 16px; padding: 12px; }
+.d04 .d04-pequena-lembrete > svg { width: 56px; height: 56px; flex: none; }
+.d04 .d04-pequena-lembrete p { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.3; }
+.d04 .d04-pequena-lembrete .d04-selo { margin-bottom: 4px; }
+.d04 .d04-pequena-lista { background: var(--f); color: var(--tx); border: 1px solid var(--linha); border-radius: 16px; padding: 4px 12px; }
+.d04 .d04-pequena-lista p { margin: 0; display: flex; align-items: center; gap: 10px; padding: 8px 0; }
+.d04 .d04-pequena-lista p + p { border-top: 1px solid var(--linha); }
+.d04 .d04-pequena-lista svg { width: 32px; height: 32px; flex: none; }
+.d04 .d04-pequena-lista span { display: flex; flex-direction: column; }
+.d04 .d04-pequena-lista b { font-size: 15px; }
+.d04 .d04-pequena-lista em { font-style: normal; font-size: 13px; color: var(--ts); font-weight: 600; }
+
+.d04 .d04-veiculos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.d04 .d04-veiculos figure { margin: 0; background: #fbf1d4; border-radius: 10px; padding: 16px; }
+.d04 .d04-veiculos svg { width: 100%; height: auto; display: block; }
+.d04 .d04-veiculos figcaption { font-size: 13px; color: var(--pg-suave); margin-top: 8px; }
+
+/* ---------- Peças comuns das telas ---------- */
+.d04 .d04-selo {
+  display: inline-flex; align-items: center; gap: 5px; margin: 0;
+  background: var(--venc); color: var(--venc-txt); border-radius: 999px; padding: 2px 10px 2px 6px;
+  font: 800 12px/1.4 'Nunito', sans-serif; text-transform: uppercase; letter-spacing: .04em;
+}
+.d04 .d04-ic { width: 16px; height: 16px; flex: none; }
+
+/* ---------- Tela inicial ---------- */
+.d04 .tela { font-family: 'Nunito', sans-serif; }
+.d04 .d04-app { height: 100%; background: var(--f); color: var(--tx); display: flex; flex-direction: column; font-variant-numeric: tabular-nums lining-nums; }
+.d04 .d04-topo { background: var(--topo); color: var(--topo-tx); padding: 0 18px 16px; border-radius: 0 0 26px 26px; }
+.d04 .d04-status { display: flex; justify-content: space-between; font-size: 11px; font-weight: 800; padding: 12px 0 8px; }
+.d04 .d04-nome { margin: 0; font: 800 28px/1 'Baloo 2', sans-serif; }
+.d04 .d04-pronta { margin: 2px 0 6px; font-size: 14px; font-weight: 700; }
+.d04 .d04-odo { margin: 0; font-size: 16px; font-weight: 800; }
+.d04 .d04-odo b { font-size: 36px; font-weight: 900; letter-spacing: -.01em; line-height: 1; }
+
+.d04 .d04-alerta { display: flex; gap: 8px; margin: 12px 12px 4px; background: var(--s); border-radius: 18px; padding: 10px 12px 12px 8px; }
+.d04 .d04-alerta-cara { width: 56px; height: 56px; flex: none; }
+.d04 .d04-alerta-corpo { min-width: 0; }
+.d04 .d04-alerta-voz { margin: 5px 0 8px; font-size: 15px; font-weight: 800; line-height: 1.28; }
+.d04 .d04-botao { display: inline-block; background: var(--ac); color: var(--tac); border-radius: 999px; padding: 6px 14px; font-weight: 800; font-size: 13px; }
+
+.d04 .d04-lista { list-style: none; margin: 0; padding: 0 16px; }
+.d04 .d04-lista li { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--linha); }
+.d04 .d04-lista li:last-child { border-bottom: 0; }
+.d04 .d04-lista .d04-ic { width: 20px; height: 20px; }
+.d04 .d04-lista span { display: flex; flex-direction: column; min-width: 0; }
+.d04 .d04-lista b { font-size: 14px; font-weight: 800; }
+.d04 .d04-lista em { font-style: normal; font-size: 12.5px; font-weight: 700; }
+.d04 .d04-lista .breve .d04-ic, .d04 .d04-lista .breve em { color: var(--breve); }
+.d04 .d04-lista .dia .d04-ic, .d04 .d04-lista .dia em { color: var(--dia); }
+.d04 .d04-lista .inc .d04-ic, .d04 .d04-lista .inc em { color: var(--inc); }
+.d04 .d04-check {
+  margin: auto 12px 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  border: 2px solid var(--tx); border-radius: 18px; padding: 9px 14px; font-size: 13.5px; font-weight: 800; line-height: 1.3;
+}
+.d04 .d04-check i { font-style: normal; font-size: 28px; line-height: 1; font-weight: 800; }
+
+/* ---------- Abertura ---------- */
+.d04 .d04-abertura { background: var(--d04-mostarda); display: flex; align-items: center; justify-content: center; }
+.d04 .d04-abertura-logo { width: 84%; height: auto; display: block; }
+
+/* ---------- Cartão de registro ---------- */
+.d04 .d04-registros { display: flex; flex-wrap: wrap; gap: 16px; }
+.d04 .d04-registro {
+  flex: 1 1 min(100%, 300px); max-width: 400px; background: var(--f); color: var(--tx); border-radius: 20px;
+  padding: 16px; font-family: 'Nunito', sans-serif; border: 2px solid var(--linha);
+}
+.d04 .d04-registro-titulo { margin: 0; font: 800 22px/1.15 'Baloo 2', sans-serif; }
+.d04 .d04-registro-dados { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 8px 0 12px; }
+.d04 .d04-registro-dados dt { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--ts); }
+.d04 .d04-registro-dados dd { margin: 0; font-size: 17px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.d04 .d04-evidencia { display: flex; align-items: center; gap: 10px; background: var(--s); border-radius: 14px; padding: 10px; }
+.d04 .d04-evidencia-selo {
+  width: 46px; height: 46px; flex: none; border-radius: 50%; display: grid; place-items: center;
+  border: 3px dashed var(--tx); color: var(--tx);
+}
+.d04 .d04-evidencia-selo svg { width: 22px; height: 22px; }
+.d04 .d04-evidencia b { display: block; font-size: 15px; font-weight: 800; }
+.d04 .d04-evidencia em { font-style: normal; display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 700; color: var(--ts); }
+.d04 .d04-evidencia em svg { width: 15px; height: 15px; }
+
+/* ---------- Site ---------- */
+.d04 .d04-rotulo-site { margin: 14px 0 6px; font-size: 13px; font-weight: 700; color: var(--pg-suave); }
+.d04 .d04-site {
+  font-family: 'Nunito', sans-serif; background: var(--d04-mostarda); color: var(--d04-petroleo-escuro);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 12px 22px; border-radius: 18px;
+}
+.d04 .d04-site-logo { display: block; width: 240px; max-width: 100%; }
+.d04 .d04-site-logo svg { display: block; width: 100%; height: auto; }
+.d04 .d04-site-menu { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-size: 16px; font-weight: 800; }
+.d04 .d04-site-menu a { text-decoration: none; color: inherit; padding: 6px 0; }
+.d04 .d04-site-menu .d04-site-baixar { background: var(--d04-petroleo-escuro); color: var(--d04-creme); padding: 8px 16px; border-radius: 999px; }
+.d04 .d04-site.estreito { max-width: 360px; padding: 10px 14px; }
+.d04 .d04-site.estreito .d04-site-logo { width: 200px; }
+.d04 .d04-site.estreito .d04-site-menu { width: 100%; justify-content: space-between; gap: 4px 12px; font-size: 14px; }
+.d04 .d04-site.estreito .d04-site-baixar { padding: 6px 12px; }
+
+/* ---------- Relatório ---------- */
+.d04 .d04-folha-caixa { display: flex; justify-content: center; background: #e9e4d6; border-radius: 10px; padding: 20px 12px; }
+.d04 .d04-folha { container-type: inline-size; width: min(100%, 440px); background: #fff; color: #0e2c34; box-shadow: 0 4px 18px rgba(0,0,0,.14); font-family: 'Nunito', sans-serif; }
+.d04 .d04-folha-in { aspect-ratio: 1 / 1.414; display: flex; flex-direction: column; padding: 9cqw 9cqw 7cqw; border-top: 2.4cqw solid var(--d04-mostarda); }
+.d04 .d04-folha-topo { width: 46cqw; }
+.d04 .d04-folha-topo svg { display: block; width: 100%; height: auto; }
+.d04 .d04-folha-meio { margin-top: 20cqw; flex: 1; }
+.d04 .d04-folha-tipo { margin: 0; font: 800 8.4cqw/1.05 'Baloo 2', sans-serif; }
+.d04 .d04-folha-carro { margin: 3cqw 0 0; font-size: 4.3cqw; font-weight: 700; color: #3d5960; }
+.d04 .d04-folha-numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 4cqw; margin-top: 12cqw; }
+.d04 .d04-folha-numeros p { margin: 0; border-radius: 3cqw; background: #fbf1d4; padding: 4cqw; display: flex; flex-direction: column; }
+.d04 .d04-folha-numeros b { font-size: 11cqw; line-height: 1; font-weight: 900; font-variant-numeric: tabular-nums; }
+.d04 .d04-folha-numeros span { font-size: 3.6cqw; font-weight: 700; margin-top: 1.4cqw; }
+.d04 .d04-folha-pe { margin: 0; font-size: 3.2cqw; font-weight: 600; color: #3d5960; border-top: 1px solid #e3dccb; padding-top: 3cqw; }
+
+/* ---------- Adesivo ---------- */
+.d04 .d04-adesivos { display: flex; justify-content: center; background: #cfd9db; border-radius: 10px; padding: 24px 12px; }
+.d04 .d04-adesivo { width: min(100%, 340px); height: auto; display: block; filter: drop-shadow(0 6px 14px rgba(0,0,0,.2)); }

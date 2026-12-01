@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folha de avaliação · Diário da Bruta</title>
+<link rel="stylesheet" href="fontes/archivo/fonte.css">
+<link rel="stylesheet" href="fontes/atkinsonhyperlegible/fonte.css">
+<link rel="stylesheet" href="fontes/caveat/fonte.css">
+<link rel="stylesheet" href="fontes/oswald/fonte.css">
+<link rel="stylesheet" href="fontes/ibmplexsans/fonte.css">
+<link rel="stylesheet" href="fontes/courierprime/fonte.css">
+<link rel="stylesheet" href="fontes/baloo2/fonte.css">
+<link rel="stylesheet" href="fontes/nunito/fonte.css">
+<link rel="stylesheet" href="fontes/spacegrotesk/fonte.css">
+<link rel="stylesheet" href="fontes/inter/fonte.css">
+<link rel="stylesheet" href="fontes/bigshouldersstencildisplay/fonte.css">
+<link rel="stylesheet" href="fontes/barlow/fonte.css">
+<link rel="stylesheet" href="fontes/alfaslabone/fonte.css">
+<link rel="stylesheet" href="fontes/sourcesans3/fonte.css">
+<link rel="stylesheet" href="fontes/patrickhand/fonte.css">
+<link rel="stylesheet" href="fontes/lexend/fonte.css">
+<link rel="stylesheet" href="fontes/chakrapetch/fonte.css">
+<link rel="stylesheet" href="fontes/publicsans/fonte.css">
+<link rel="stylesheet" href="fontes/zillaslab/fonte.css">
+<link rel="stylesheet" href="fontes/ibmplexmono/fonte.css">
+<link rel="stylesheet" href="comum/pagina.css">
+<script src="comum/identidade.js"></script>
+<script src="d01/marca.js"></script>
+<script src="d02/marca.js"></script>
+<script src="d03/marca.js"></script>
+<script src="d04/marca.js"></script>
+<script src="d05/marca.js"></script>
+<script src="d06/marca.js"></script>
+<script src="d07/marca.js"></script>
+<script src="d08/marca.js"></script>
+<script src="d09/marca.js"></script>
+<script src="d10/marca.js"></script>
+<style>
+  .av-folha h2 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .av-folha h2 .icone-app { width: 48px; height: 48px; }
+  .av-linha { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--pg-linha); }
+  @media (min-width: 720px) { .av-linha { grid-template-columns: 240px 1fr; align-items: center; } }
+  .av-linha b { font-size: 15px; }
+  .av-linha small { display: block; color: var(--pg-suave); font-weight: 400; }
+  .av-notas { display: flex; gap: 6px; flex-wrap: wrap; margin: 0; padding: 0; border: 0; min-width: 0; }
+  .av-notas label { position: relative; }
+  .av-notas input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .av-notas span { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid #8a8a86; border-radius: 8px; font-weight: 700; background: #fff; }
+  .av-notas input:checked + span { background: #1b1b1b; color: #fff; border-color: #1b1b1b; }
+  .av-notas input:focus-visible + span { outline: 3px solid #2f5d8a; outline-offset: 2px; }
+  .av-obs { width: 100%; min-height: 64px; margin-top: 6px; font: inherit; padding: 8px; border: 1px solid #8a8a86; border-radius: 8px; }
+  .av-botoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+  .av-botao { font: inherit; padding: 10px 16px; border-radius: 8px; border: 1px solid #1b1b1b; background: #fff; color: #1b1b1b; cursor: pointer; min-height: 44px; }
+  .av-botao.principal { background: #1b1b1b; color: #fff; }
+</style>
+</head>
+<body>
+<main class="pg-conteudo">
+  <header class="pg-cabeca">
+    <h1>Folha de avaliação</h1>
+    <p>Para cada direção, dê de 1 a 5 em cada critério (1 = não, 5 = muito). As notas ficam guardadas só neste navegador. No fim, use "Copiar minhas notas" para mandar o resultado. A escolha é sua; ninguém escolhe por você.</p>
+  </header>
+
+  <section class="pg-secao">
+    <h2>Critérios</h2>
+    <div class="pg-tabela-rolagem"><table class="pg-paleta" style="min-width:0">
+      <thead><tr><th>Critério</th><th>Pergunta</th></tr></thead>
+      <tbody id="criterios"></tbody>
+    </table></div>
+  </section>
+
+  <div id="folhas"></div>
+
+  <section class="pg-secao">
+    <h2>Resumo</h2>
+    <div class="pg-tabela-rolagem"><table class="pg-paleta" id="resumo"></table></div>
+    <div class="av-botoes">
+      <button type="button" class="av-botao principal" id="copiar">Copiar minhas notas</button>
+      <button type="button" class="av-botao" id="imprimir">Imprimir</button>
+      <button type="button" class="av-botao" id="limpar">Apagar minhas notas</button>
+      <span id="aviso" class="pg-legenda" role="status" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <footer class="pg-rodape"><a href="comparacao.html">← Comparação</a><a href="recomendacao.html">Recomendação da Cinema (por último) →</a></footer>
+</main>
+<script>
+(function () {
+  Identidade.montarSoSprite();
+  var CRITERIOS = [
+    ['primeira', 'Primeira impressão', 'Parece feito por quem tem 4x4?'],
+    ['clareza', 'Clareza', 'Dá para entender que é sobre cuidar do carro?'],
+    ['icone', 'Ícone', 'Eu acharia esse ícone no meio dos outros?'],
+    ['personalidade', 'Personalidade', 'A Bruta tem jeito próprio, sem exagero?'],
+    ['seriedade', 'Seriedade', 'O relatório de venda passa confiança?'],
+    ['sol', 'Sol', 'Dá para ler na rua?'],
+    ['video', 'Vídeo', 'Rende nos reels do Sol 4x4?'],
+    ['duracao', 'Duração', 'Vou gostar disso daqui a três anos?']
+  ];
+  var CHAVE = 'diariodabruta-identidade-avaliacao-v1';
+  var notas = {};
+  try { notas = JSON.parse(localStorage.getItem(CHAVE) || '{}') || {}; } catch (e) { notas = {}; }
+  function guardar() { try { localStorage.setItem(CHAVE, JSON.stringify(notas)); } catch (e) {} }
+
+  document.getElementById('criterios').innerHTML = CRITERIOS.map(function (c) { return '<tr><th scope="row">' + c[1] + '</th><td>' + c[2] + '</td></tr>'; }).join('');
+
+  var html = '';
+  Identidade.DIRECOES.forEach(function (x) {
+    var d = Identidade.registro[x.id];
+    html += '<section class="pg-secao av-folha" id="av-' + x.id + '"><h2>' + (d ? Identidade.icone(d, 48) : '') + '<a href="' + x.arquivo + '">' + x.numero + '. ' + x.nome + '</a></h2>';
+    CRITERIOS.forEach(function (c) {
+      var nome = x.id + '-' + c[0];
+      html += '<div class="av-linha"><b id="r-' + nome + '">' + c[1] + '<small>' + c[2] + '</small></b><fieldset class="av-notas" aria-labelledby="r-' + nome + '">';
+      for (var n = 1; n <= 5; n++) html += '<label><input type="radio" name="' + nome + '" value="' + n + '" data-d="' + x.id + '" data-c="' + c[0] + '" aria-label="' + n + '"><span>' + n + '</span></label>';
+      html += '</fieldset></div>';
+    });
+    html += '<p style="margin:12px 0 0"><label class="pg-legenda" for="obs-' + x.id + '">Observações (opcional)</label><textarea class="av-obs" id="obs-' + x.id + '" data-d="' + x.id + '"></textarea></p></section>';
+  });
+  document.getElementById('folhas').innerHTML = html;
+
+  document.querySelectorAll('.av-notas input').forEach(function (i) {
+    var v = notas[i.dataset.d] && notas[i.dataset.d][i.dataset.c];
+    if (String(v) === i.value) i.checked = true;
+    i.addEventListener('change', function () {
+      notas[i.dataset.d] = notas[i.dataset.d] || {};
+      notas[i.dataset.d][i.dataset.c] = Number(i.value);
+      guardar(); resumo();
+    });
+  });
+  document.querySelectorAll('.av-obs').forEach(function (t) {
+    t.value = (notas[t.dataset.d] && notas[t.dataset.d].obs) || '';
+    t.addEventListener('input', function () { notas[t.dataset.d] = notas[t.dataset.d] || {}; notas[t.dataset.d].obs = t.value; guardar(); });
+  });
+
+  function soma(id) {
+    var n = notas[id] || {}, s = 0, q = 0;
+    CRITERIOS.forEach(function (c) { if (n[c[0]]) { s += n[c[0]]; q++; } });
+    return { s: s, q: q };
+  }
+  function resumo() {
+    var h = '<thead><tr><th>Direção</th>' + CRITERIOS.map(function (c) { return '<th>' + c[1] + '</th>'; }).join('') + '<th>Soma</th></tr></thead><tbody>';
+    Identidade.DIRECOES.forEach(function (x) {
+      var n = notas[x.id] || {}, t = soma(x.id);
+      h += '<tr><th scope="row"><a href="#av-' + x.id + '">' + x.numero + '. ' + x.nome + '</a></th>' + CRITERIOS.map(function (c) { return '<td>' + (n[c[0]] || '·') + '</td>'; }).join('') + '<td><b>' + t.s + '</b> <span class="pg-legenda">(' + t.q + ' de 8)</span></td></tr>';
+    });
+    document.getElementById('resumo').innerHTML = h + '</tbody>';
+  }
+  resumo();
+
+  function aviso(t) { document.getElementById('aviso').textContent = t; }
+  document.getElementById('copiar').addEventListener('click', function () {
+    var linhas = ['Avaliação das 10 direções de identidade · Diário da Bruta', 'Critérios: ' + CRITERIOS.map(function (c) { return c[1]; }).join(', '), ''];
+    Identidade.DIRECOES.forEach(function (x) {
+      var n = notas[x.id] || {}, t = soma(x.id);
+      linhas.push(x.numero + '. ' + x.nome + ': ' + CRITERIOS.map(function (c) { return c[1] + ' ' + (n[c[0]] || '-'); }).join(', ') + ' · soma ' + t.s + ' (' + t.q + ' de 8)' + (n.obs ? ' · obs.: ' + n.obs.replace(/\s+/g, ' ') : ''));
+    });
+    var texto = linhas.join('\n');
+    function semApi() {
+      var ta = document.createElement('textarea'); ta.value = texto; document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+      ta.remove(); aviso(ok ? 'Notas copiadas.' : 'Não deu para copiar sozinho: selecione o resumo acima e copie.');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(function () { aviso('Notas copiadas.'); }, semApi);
+    else semApi();
+  });
+  document.getElementById('imprimir').addEventListener('click', function () { window.print(); });
+  document.getElementById('limpar').addEventListener('click', function () {
+    var b = this;
+    if (b.dataset.confirmar !== '1') { b.dataset.confirmar = '1'; b.textContent = 'Toque de novo para apagar'; return; }
+    notas = {}; guardar();
+    document.querySelectorAll('.av-notas input').forEach(function (i) { i.checked = false; });
+    document.querySelectorAll('.av-obs').forEach(function (t) { t.value = ''; });
+    b.dataset.confirmar = ''; b.textContent = 'Apagar minhas notas'; resumo(); aviso('Notas apagadas.');
+  });
+})();
+</script>
+</body>
+</html>

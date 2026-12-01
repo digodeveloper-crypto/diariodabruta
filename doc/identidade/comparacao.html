@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparação · Diário da Bruta</title>
+<link rel="stylesheet" href="fontes/archivo/fonte.css">
+<link rel="stylesheet" href="fontes/atkinsonhyperlegible/fonte.css">
+<link rel="stylesheet" href="fontes/caveat/fonte.css">
+<link rel="stylesheet" href="fontes/oswald/fonte.css">
+<link rel="stylesheet" href="fontes/ibmplexsans/fonte.css">
+<link rel="stylesheet" href="fontes/courierprime/fonte.css">
+<link rel="stylesheet" href="fontes/baloo2/fonte.css">
+<link rel="stylesheet" href="fontes/nunito/fonte.css">
+<link rel="stylesheet" href="fontes/spacegrotesk/fonte.css">
+<link rel="stylesheet" href="fontes/inter/fonte.css">
+<link rel="stylesheet" href="fontes/bigshouldersstencildisplay/fonte.css">
+<link rel="stylesheet" href="fontes/barlow/fonte.css">
+<link rel="stylesheet" href="fontes/alfaslabone/fonte.css">
+<link rel="stylesheet" href="fontes/sourcesans3/fonte.css">
+<link rel="stylesheet" href="fontes/patrickhand/fonte.css">
+<link rel="stylesheet" href="fontes/lexend/fonte.css">
+<link rel="stylesheet" href="fontes/chakrapetch/fonte.css">
+<link rel="stylesheet" href="fontes/publicsans/fonte.css">
+<link rel="stylesheet" href="fontes/zillaslab/fonte.css">
+<link rel="stylesheet" href="fontes/ibmplexmono/fonte.css">
+<link rel="stylesheet" href="comum/pagina.css">
+<script src="comum/identidade.js"></script>
+<script src="d01/marca.js"></script>
+<script src="d02/marca.js"></script>
+<script src="d03/marca.js"></script>
+<script src="d04/marca.js"></script>
+<script src="d05/marca.js"></script>
+<script src="d06/marca.js"></script>
+<script src="d07/marca.js"></script>
+<script src="d08/marca.js"></script>
+<script src="d09/marca.js"></script>
+<script src="d10/marca.js"></script>
+</head>
+<body>
+<main class="pg-conteudo">
+  <header class="pg-cabeca">
+    <h1>Comparação</h1>
+    <p>Os 10 ícones e os 10 logotipos lado a lado, na mesma ordem das direções. Toque em qualquer um para abrir a direção.</p>
+  </header>
+
+  <section class="pg-secao" id="icones">
+    <h2>Os 10 ícones</h2>
+    <h3 class="pg-sub">48 px, fundo claro</h3><div id="ic48c"></div>
+    <h3 class="pg-sub">48 px, fundo escuro</h3><div id="ic48e"></div>
+    <h3 class="pg-sub">180 px, fundo claro</h3><div id="ic180c"></div>
+    <h3 class="pg-sub">180 px, fundo escuro</h3><div id="ic180e"></div>
+  </section>
+
+  <section class="pg-secao" id="logos">
+    <h2>Os 10 logotipos</h2>
+    <h3 class="pg-sub">Horizontal, em cor, no fundo claro de cada direção</h3><div id="logc"></div>
+    <h3 class="pg-sub">Horizontal, em cor, no fundo escuro de cada direção</h3><div id="loge"></div>
+  </section>
+
+  <section class="pg-secao" id="eixos">
+    <h2>Onde cada direção cai nos seis eixos do pedido</h2>
+    <p class="pg-pede">Para conferir que o conjunto cobre o espaço pedido: pelo menos 3 direções de diário (caderno, carimbo, anotação) e pelo menos 3 com a Bruta como personagem.</p>
+    <div class="pg-tabela-rolagem"><table class="pg-paleta" id="tabela-eixos"></table></div>
+  </section>
+
+  <footer class="pg-rodape"><a href="index.html">← Todas as direções</a><a href="avaliacao.html">Folha de avaliação →</a></footer>
+</main>
+<script>
+Identidade.montarSoSprite();
+Identidade.comparacaoIcones(document.getElementById('ic48c'), 'claro', 48);
+Identidade.comparacaoIcones(document.getElementById('ic48e'), 'escuro', 48);
+Identidade.comparacaoIcones(document.getElementById('ic180c'), 'claro', 180);
+Identidade.comparacaoIcones(document.getElementById('ic180e'), 'escuro', 180);
+Identidade.comparacaoLogos(document.getElementById('logc'), 'claro');
+Identidade.comparacaoLogos(document.getElementById('loge'), 'escuro');
+Identidade.tabelaEixos(document.getElementById('tabela-eixos'));
+</script>
+</body>
+</html>
