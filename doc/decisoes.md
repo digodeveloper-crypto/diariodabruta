@@ -181,3 +181,41 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Decisão:** ficam registrados, sem contorno nesta tarefa: (1) a senha de administração do banco local é a padrão da CLI, que não deixa trocá-la; (2) a CLI publica as portas da API, do banco e da caixa de e-mails em todas as interfaces da máquina, sem opção para restringir, de modo que só a porta da sincronização fica restrita a `127.0.0.1`; (3) `supabase db reset` recria o banco inteiro, inclusive papéis e usuários, por isso o comando certo é `pnpm local:reset`, que refaz a senha do papel de sincronização, o estado do serviço e os dados de teste; (4) a política de senha do login (tamanho mínimo e afins) é a padrão da ferramenta, porque a spec não define uma; (5) os e-mails capturados saem com o texto padrão da ferramenta, em inglês, até a tarefa dos e-mails; (6) os testes G leem o catálogo por dentro do contêiner local, e rodá-los na produção (L-07) vai pedir outro caminho de conexão.
 - **Motivo:** os itens 1 e 2 juntos significam que, numa rede não confiável, outra máquina alcançaria o banco local com a senha padrão. O banco local só tem dados de teste e as chaves da API são próprias da máquina (D-016), mas o responsável precisa saber: o firewall do Windows deve continuar bloqueando conexões de entrada para o Docker, e o ambiente não deve ficar no ar em rede pública.
 - **Alternativas:** montar o Supabase à mão para controlar portas e senha (descartado na D-014); um proxy na frente das portas (não fecha as portas que a CLI já abriu).
+
+## D-023. Entrega da identidade em `doc/identidade/`, e a Cinema é um time montado pelo orquestrador (D1)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** o pedido `doc/brief-cinema-1-identidade.md` não indica a pasta da entrega, e o split manda o orquestrador perguntar ao responsável. Também não havia squad de design pronta para o pedido: a única squad instalada com o nome Cinema segue uma receita fixa de site e landing e produz imagens geradas, e o pedido exige só SVG e CSS.
+- **Decisão:** (1) as 10 direções de identidade ficam em `doc/identidade/`, versionadas com os pedidos da Cinema (GIT-09); como o repositório é público (D-006), ficam visíveis para qualquer pessoa. (2) A Cinema, neste projeto, é um time montado pelo orquestrador: um diretor de design e até 2 designers, que seguem o pedido ao pé da letra. Os painéis da Cinema contam no limite de 6.
+- **Alternativas apresentadas:** pasta `design/identidade/` na raiz; pasta fora do repositório; rodar a squad de site instalada; outra squad indicada pelo responsável.
+
+## D-024. Pasta `scripts/` confirmada pelo responsável (confirma a D-011)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **Decisão:** a pasta `scripts/` na raiz fica como a D-011 descreve: só ferramenta da esteira local e de versão. A D-011 deixa de estar "a confirmar".
+
+## D-025. Validador dos esquemas da baseline: JSON Schema (2020-12) com Ajv 8.20.0 (C1; BAS-05)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C1; registrado pelo orquestrador, porque a C1 não mexe em `doc/`.
+- **Decisão:** os esquemas dos arquivos de `packages/content` são arquivos JSON Schema (rascunho 2020-12), um por arquivo da seção 5.1 da spec, em `packages/content/schemas`, validados com a biblioteca Ajv, versão 8.20.0, fixada no catálogo de `pnpm-workspace.yaml` e usada só como dependência de desenvolvimento de `@diariodabruta/content`. Licença MIT. Não entra no app: roda em teste e, depois, no `content:check` (C4). O Ajv roda com `multipleOfPrecision` 6, para um valor como 0,57 passar em "múltiplo de 0,01" sem erro de ponto flutuante. Cada pacote (`core` e `content`) tem `tsconfig.json` próprio, `"type": "module"`, `exports` e o comando `typecheck`.
+- **Motivo:** o esquema fica como dado, legível por qualquer ferramenta e pelos agentes de C2a, C2b e C4 sem rodar código; "recusa campo fora do formato" vem de `additionalProperties` falso; o Ajv é o validador de JSON Schema mais usado em Node e não precisa de rede.
+- **Alternativas:** Zod (esquema preso a código TypeScript, não é arquivo de dados); validador escrito à mão; `ajv-formats` (não foi preciso: o único formato, data `AAAA-MM-DD`, é registrado no próprio código).
+- **Fora do esquema, por não caber em JSON Schema, e que fica para o `content:check` (C4):** código repetido entre linhas, referência entre arquivos, `text_norm` duplicado (BAS-06), mínimos por bloco e `approved_by`.
+
+## D-026. Onze pontos em que a spec não fecha, com o padrão provisório usado na C1 (BAS-05, BAS-06)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C1, conferido pelo QA; registrado pelo orquestrador. **Estado:** provisório, à espera da confirmação do responsável. Nenhum destes pontos muda o resultado dos casos N1 a N64 da spec.
+- **O que aconteceu:** ao escrever os esquemas, a normalização e a busca, o agente encontrou onze pontos em que a spec (seções 5.1 a 5.3) admite mais de uma leitura. Para não inventar regra em silêncio, usou o padrão abaixo em cada um e listou todos.
+  1. `coverage_tests.json`: `expected_item` é o código do item da baseline (`itm_` seguido de 3 a 40 caracteres entre a-z, 0-9 e sublinhado); `reserved` é verdadeiro ou falso.
+  2. Busca, regra 7: quando o termo é uma marca, a marca vem na frente de até 5 sugestões de item (lista de até 6). Alternativa: a marca mais 4.
+  3. Os 400 pontos de "5 letras ou mais": contam só as letras de a a z da palavra digitada. Alternativa: contar caracteres.
+  4. Bônus de 30 pontos por uso recente: de 0 a 180 dias atrás, contando o próprio dia.
+  5. Datas em `today` e `last_used_on`: texto no formato `AAAA-MM-DD`.
+  6. `matched_text`: o nome normalizado que pontuou; no empate, o nome do item e, depois, o sinônimo em ordem alfabética.
+  7. `normalize_plate`, "devolve o erro `invalid`": lança um erro próprio (`PlateError`) com o código `invalid`.
+  8. `normalize`, passo 1.3, lista de caracteres trocados: U+201C a U+201F e U+2033 viram aspas duplas; U+2018 a U+201B e U+2032 viram aspas simples; U+00D7 vira `x`; U+2014 e U+2013 viram hífen. Ficam de fora U+2012, U+2015, U+2212 e as aspas angulares.
+  9. `intervals.json`, `severe_factor.value`: de 0,10 a 1,00, com duas casas.
+  10. `occurrences.json`, `post_inspections[].component_code`: obrigatório.
+  11. Campo opcional pode faltar ou vir nulo.
+- **Outras escolhas de desenho da C1:** linhas do dicionário aceitam `status` e `merged_into` opcionais, e só linhas ativas pontuam na busca; os números da seção 5.3 (1000, 800, 600 e 400 pontos; bônus de 50 e de 30; 180 dias; 5 letras) ficam como regra fixa em `packages/core`, não como premissa em configuração.
+- **Se o responsável decidir diferente em algum ponto:** a mudança entra por uma tarefa nova, com teste, e este registro ganha a decisão final.
