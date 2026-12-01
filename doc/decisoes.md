@@ -102,3 +102,16 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Decisão:** existe a pasta `scripts/` na raiz do repositório, fora da lista da spec, seção 2. Só pode morar nela ferramenta da esteira local e de versão: verificação de segredos (`check-secrets.mjs`, `selftest-secrets.mjs`), conferência de estrutura (`check-layout.mjs`), notas de versão (`release-notes.mjs`) e preparação dos ganchos do git (`setup-hooks.mjs`). Nenhum código de feature, regra de negócio, migração ou conteúdo entra ali; isso continua nas pastas da spec.
 - **Motivo:** a tarefa B1 pede a esteira local, a verificação de segredos e o arquivo de mudanças, e essas ferramentas precisam de um lugar que não seja `packages/` nem `apps/` (não são parte do produto). A pasta fica na raiz porque os ganchos do git e a esteira de versão chamam os scripts por caminho fixo.
 - **Alternativas:** colocar os scripts em `packages/` (misturaria ferramenta com produto e criaria um espaço de trabalho à toa); pôr tudo no `package.json` (inviável para a lógica de segredos e de estrutura).
+
+## D-012. Um ramo por tarefa, cada um na sua cópia de trabalho (orquestrador)
+
+- **Data:** 01/12/2026. **Decidido por:** orquestrador.
+- **Decisão:** a pasta `C:\diariodabruta` fica sempre no `main` e é a do orquestrador. Cada tarefa trabalha numa cópia de trabalho própria do git (`git worktree`), em `C:\diariodabruta-wt\<ID da tarefa>`, criada pelo orquestrador a partir do `main` já no ramo da tarefa. O agente roda `pnpm install --frozen-lockfile` na cópia dele (os ganchos de segredos valem em todas, por `core.hooksPath`). O QA confere a entrega dentro da cópia da tarefa. Integrada a tarefa, o orquestrador remove a cópia e o ramo local. Enquanto a tarefa está aberta, o agente traz o `main` novo por `git rebase origin/main` e roda os testes locais de novo (o histórico do `main` é linear, D-007).
+- **Motivo:** uma onda tem até 6 tarefas ao mesmo tempo, cada uma num ramo (GIT-01). Uma pasta só tem um ramo ativo por vez; sem cópias separadas, um agente trocaria o ramo debaixo do outro.
+- **Alternativas:** um clone inteiro por tarefa (mais disco e remotos a manter); uma tarefa por vez (desperdiça o paralelismo das ondas).
+
+## D-013. `doc/PROGRESSO.md` entra no `main` por pull request do orquestrador (orquestrador)
+
+- **Data:** 01/12/2026. **Decidido por:** orquestrador.
+- **Decisão:** os agentes não incluem `doc/PROGRESSO.md` no commit da tarefa (a B1 foi a exceção, por ser o commit que criou o repositório). O orquestrador atualiza o arquivo na pasta principal e o envia por um pull request próprio, num ramo `chore/progresso-...`, com entrada por rebase, como manda a D-007. Esse pull request só leva `doc/PROGRESSO.md` e decisões do orquestrador em `doc/decisoes.md`; nunca código. A mensagem começa com `chore:` e não leva ID do PRD, porque não é feature.
+- **Motivo:** o `main` recusa envio direto também para o dono (D-007), o hash de uma tarefa integrada só existe depois da entrada, e o arquivo é só do orquestrador. Deixá-lo dentro do commit de cada tarefa faria todas as tarefas de uma onda disputarem o mesmo arquivo.
