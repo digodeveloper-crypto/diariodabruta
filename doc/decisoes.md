@@ -435,3 +435,11 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Limites:** o agente para e avisa se houver mais de uma conta de cobrança ou nenhuma, se aparecer termo novo, cadastro de pagamento ou verificação, ou se o Windows pedir elevação. Sobe um serviço só, na região de São Paulo, por no máximo 4 horas, e apagar o serviço é sempre o último passo, conferido com a listagem vazia. O projeto fica criado e vazio; apagá-lo é decisão do responsável. O ID do projeto, o e-mail da conta e o número da conta de cobrança ficam fora do repositório, que é público (D-006).
 - **Alternativas apresentadas:** o agente cria o projeto e o responsável liga a cobrança; o responsável instala a ferramenta e o agente só cria o projeto; adiar a medição e deixar a hospedagem como medição pendente.
 - **Números D-045 a D-048:** reservados à C2b (D-044). Por isso esta decisão é a D-049.
+
+## D-050. Protótipo escolhido: o 3, "O carro" (D2a, D2b; DSG-12, DSG-13)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** a Cinema entregou os 5 protótipos navegáveis em `doc/prototipos/`, sobre a identidade 01 (D-041), e o QA aprovou a entrega contra o pedido. A escolha é do responsável.
+- **Decisão:** o app segue o protótipo 3, "O carro" (`doc/prototipos/p3-o-carro.html` e a pasta `doc/prototipos/p3/`), como está, sem ajustes e sem misturar ideias dos outros quatro. A Cinema escreve `doc/DESIGN.md` a partir dele (D2b), e o responsável aprova o documento.
+- **Alternativas apresentadas:** os outros quatro protótipos (Painel, Diário, Conversa e Trilha); fechar o 3 com ajustes. A Cinema recomendava, em página separada, o 1, "Painel", com o 3 como segunda opção.
+- **Efeito:** o ponto de parada da escolha do protótipo está liberado. Os outros quatro protótipos continuam em `doc/prototipos/`, sem uso.
