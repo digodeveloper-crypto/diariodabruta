@@ -412,3 +412,26 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Motivo:** a C2b é longa, não mexe em nada que as provas mexem e não depende do material que falta.
 - **Alternativa apresentada:** esperar a onda 2 fechar, com a base de itens parada até o material chegar.
 - **Números D-044 a D-048:** reservados à C2b.
+
+## D-044. Formato dos textos da baseline em `packages/texts` (C2b; BAS-05, DSG-08)
+
+- **Data:** 01/12/2026. **Decidido por:** orquestrador, a pedido do agente da C2b.
+- **O que aconteceu:** a spec manda os textos de `text_key`, `inspection_key`, `label_key` e `question_key` ficarem em `packages/texts`, nas três formas de apelido, mas não define o formato do arquivo nem a chave do rótulo de cada opção. O split diz que a B5 dá a estrutura do pacote, um arquivo por área, e que os textos da baseline são da C2b e da C4. A B5 é da onda 4 e a C2b precisa do formato agora.
+- **Decisão:**
+  1. Os textos da baseline ficam em `packages/texts/baseline.json`, que é a área "baseline". A B5 monta as outras áreas e o carregador mantendo este arquivo e estas chaves.
+  2. O arquivo é um objeto plano, chave para valor. O valor é um texto, quando a frase é a mesma nas três formas, ou um objeto com exatamente as chaves `bruta`, `bruto` e `custom` (os valores de `nickname_kind`), quando a frase muda. Em `custom` a frase não depende de gênero (DSG-08) e usa o marcador `{nickname}` onde entra o apelido.
+  3. A chave do rótulo de opção é derivada: `<label_key>.option.<valor>`. Exemplo: `sheet.tire.usage_type.option.at`. `sheets.json` e o esquema não mudam.
+  4. Os nomes (`name` de item, componente, local, documento, marca, produto, terreno e ocorrência) ficam nos arquivos de `packages/content`, como a seção 5.1 da spec define.
+  5. Um teste do `pnpm check` confere que toda chave citada em `packages/content` existe em `baseline.json`, que não sobra chave sem uso e que nenhum valor está vazio.
+- **Motivo:** é o menor formato que atende ao que os documentos já dizem, sem adiantar a estrutura que cabe à B5.
+- **Alternativas consideradas:** esperar a B5, deixando a baseline sem textos até a onda 4; guardar as três formas em todas as chaves, mesmo quando a frase é igual; guardar a chave de cada opção dentro de `sheets.json`, o que mudaria o esquema da C1.
+- **Números:** a reserva da C2b passa a ser D-045 a D-048.
+
+## D-049. Medição da B3a no Cloud Run: o agente instala a ferramenta, cria o projeto e liga a cobrança (B3a; PLT-10)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** a medição da hospedagem da prova B3a pede um projeto no Google Cloud. A autorização anterior deixava com o responsável a instalação da Google Cloud CLI, o login e a criação do projeto. Perguntado pelo ID do projeto, ele respondeu que um agente precisa criar o projeto.
+- **Decisão:** o agente da B3a instala a Google Cloud CLI de fonte oficial, aceitando a licença do instalador em nome do responsável, cria um projeto só para a prova e liga nele a conta de cobrança que o responsável já tem. O login é do responsável, no navegador.
+- **Limites:** o agente para e avisa se houver mais de uma conta de cobrança ou nenhuma, se aparecer termo novo, cadastro de pagamento ou verificação, ou se o Windows pedir elevação. Sobe um serviço só, na região de São Paulo, por no máximo 4 horas, e apagar o serviço é sempre o último passo, conferido com a listagem vazia. O projeto fica criado e vazio; apagá-lo é decisão do responsável. O ID do projeto, o e-mail da conta e o número da conta de cobrança ficam fora do repositório, que é público (D-006).
+- **Alternativas apresentadas:** o agente cria o projeto e o responsável liga a cobrança; o responsável instala a ferramenta e o agente só cria o projeto; adiar a medição e deixar a hospedagem como medição pendente.
+- **Números D-045 a D-048:** reservados à C2b (D-044). Por isso esta decisão é a D-049.
