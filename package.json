@@ -15,6 +15,11 @@
     "test:core": "vitest run --passWithNoTests --project @diariodabruta/core",
     "test:content": "vitest run --passWithNoTests --project @diariodabruta/content",
     "test:texts": "vitest run --passWithNoTests --project @diariodabruta/texts",
+    "test:g": "pnpm --filter @diariodabruta/e2e run test:g",
+    "local:up": "node supabase/scripts/up.mjs",
+    "local:down": "node supabase/scripts/down.mjs",
+    "local:reset": "node supabase/scripts/reset.mjs",
+    "local:status": "node supabase/scripts/status.mjs",
     "typecheck": "pnpm -r --if-present run typecheck",
     "layout": "node scripts/check-layout.mjs",
     "secrets": "node scripts/check-secrets.mjs --all",
@@ -24,6 +29,7 @@
   },
   "devDependencies": {
     "@secretlint/node": "catalog:",
+    "supabase": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }

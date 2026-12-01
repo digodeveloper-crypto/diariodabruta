@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    // Os arquivos rodam direto no Node, sem compilar: os imports levam a extensão `.ts`
+    // e só entra sintaxe que o Node sabe apagar.
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    // Os comandos do ambiente local (supabase/scripts) são JavaScript.
+    "allowJs": true,
+    "checkJs": false
+  },
+  "include": ["**/*.ts"]
+}

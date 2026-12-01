@@ -1,0 +1,20 @@
+# Regras dos conjuntos de sincronização: o que cada aparelho recebe.
+#
+# A única lista de conjuntos é a da spec, seção 3.1. Nenhuma tarefa inventa conjunto.
+# Estas regras são a segunda barreira (spec, seções 4 e 11): o serviço lê o banco com
+# credencial própria, que ignora a segurança por linha, então quem filtra é este arquivo.
+# O teste G2 confere, por tabela, que uma conta não recebe linha de outra.
+#
+# A tarefa que cria uma tabela sincronizada acrescenta aqui a consulta dela, no conjunto
+# que a spec indica, e na migração acrescenta a tabela à publicação `powersync`.
+# Tabela de "não sincroniza" nunca aparece neste arquivo.
+
+config:
+  edition: 3
+
+streams:
+  # Conjunto "por pessoa": só a própria conta.
+  por_pessoa:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM profile WHERE id = auth.user_id()

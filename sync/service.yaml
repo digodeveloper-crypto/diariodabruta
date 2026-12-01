@@ -1,0 +1,41 @@
+# Configuração do serviço de sincronização (PowerSync) no ambiente local.
+# Os valores `!env` vêm do docker-compose.yml, que os recebe de supabase/.env (fora do git).
+# Nenhum segredo neste arquivo.
+
+# Banco do app: leitura por replicação, com a credencial própria criada na migração de B2.
+# Endereço, usuário e senha vão em campos separados, e não num endereço único com senha.
+replication:
+  connections:
+    - type: postgresql
+      hostname: !env PS_DB_HOST
+      port: 5432
+      database: postgres
+      username: powersync_role
+      password: !env PS_DB_PASSWORD
+      # Tráfego só dentro da rede do Docker desta máquina.
+      sslmode: disable
+
+# Estado do próprio serviço, num banco à parte.
+storage:
+  type: postgresql
+  hostname: storage
+  port: 5432
+  database: powersync_storage
+  username: powersync_storage
+  password: !env PS_STORAGE_PASSWORD
+  sslmode: disable
+
+port: !env PS_PORT
+
+# Regras dos conjuntos de sincronização (spec, seção 3.1).
+sync_config:
+  path: sync-config.yaml
+
+# Quem pode sincronizar: só sessão assinada pelo login deste ambiente.
+client_auth:
+  jwks_uri: !env PS_JWKS_URI
+  audience:
+    - authenticated
+
+telemetry:
+  disable_telemetry_sharing: true

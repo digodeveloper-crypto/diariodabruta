@@ -1,0 +1,68 @@
+# Serviço de sincronização (PowerSync) do ambiente local do Diário da Bruta.
+#
+# Não rode este arquivo direto: `pnpm local:up` sobe o Supabase, aplica as migrações e só
+# então sobe isto, com as variáveis de supabase/.env (fora do git). Nenhum segredo mora aqui.
+#
+# O serviço entra na rede do Supabase local para ler o banco (replicação) e conferir as
+# sessões (chaves públicas do login). O estado dele fica num banco próprio, à parte.
+
+name: ${DDB_PROJECT_ID:?rode pelo comando pnpm local:up}-sync
+
+services:
+  storage:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: powersync_storage
+      POSTGRES_PASSWORD: ${DDB_SYNC_STORAGE_PASSWORD:?rode pelo comando pnpm local:up}
+      POSTGRES_DB: powersync_storage
+    volumes:
+      - storage:/var/lib/postgresql/data
+    networks:
+      - sync
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U powersync_storage -d powersync_storage"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  powersync:
+    image: journeyapps/powersync-service:1.29.1@sha256:4c6c2c4312e7339206dfbc5cc385ae2a6e29e2908fa0b2a2d669f07f3c959635
+    restart: unless-stopped
+    depends_on:
+      storage:
+        condition: service_healthy
+    command: ["start", "-r", "unified"]
+    environment:
+      POWERSYNC_CONFIG_PATH: /config/service.yaml
+      NODE_OPTIONS: --max-old-space-size=1000
+      # Só variáveis com o prefixo PS_ podem ser lidas pelo service.yaml.
+      PS_PORT: "8080"
+      PS_DB_HOST: supabase_db_${DDB_PROJECT_ID}
+      PS_DB_PASSWORD: ${DDB_SYNC_DB_PASSWORD:?rode pelo comando pnpm local:up}
+      PS_STORAGE_PASSWORD: ${DDB_SYNC_STORAGE_PASSWORD}
+      PS_JWKS_URI: http://supabase_kong_${DDB_PROJECT_ID}:8000/auth/v1/.well-known/jwks.json
+    volumes:
+      - ./service.yaml:/config/service.yaml:ro
+      - ./sync-config.yaml:/config/sync-config.yaml:ro
+    ports:
+      # Só na própria máquina.
+      - "127.0.0.1:${DDB_SYNC_PORT:?rode pelo comando pnpm local:up}:8080"
+    networks:
+      - sync
+      - supabase
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/probes/liveness').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+      start_period: 10s
+
+volumes:
+  storage:
+
+networks:
+  sync:
+  supabase:
+    name: supabase_network_${DDB_PROJECT_ID}
+    external: true
