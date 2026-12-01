@@ -443,3 +443,11 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Decisão:** o app segue o protótipo 3, "O carro" (`doc/prototipos/p3-o-carro.html` e a pasta `doc/prototipos/p3/`), como está, sem ajustes e sem misturar ideias dos outros quatro. A Cinema escreve `doc/DESIGN.md` a partir dele (D2b), e o responsável aprova o documento.
 - **Alternativas apresentadas:** os outros quatro protótipos (Painel, Diário, Conversa e Trilha); fechar o 3 com ajustes. A Cinema recomendava, em página separada, o 1, "Painel", com o 3 como segunda opção.
 - **Efeito:** o ponto de parada da escolha do protótipo está liberado. Os outros quatro protótipos continuam em `doc/prototipos/`, sem uso.
+
+## D-051. Medição no Cloud Run adiada da B3a para a B4 (B3a, B4; PLT-10, PLT-02)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** com a autorização da D-049, o agente da B3a instalou a Google Cloud CLI e o responsável fez o login. A conta tem duas contas de cobrança, as duas fechadas. Sem conta de cobrança aberta o Cloud Run não publica serviço, e reabrir ou criar uma pede forma de pagamento e aceite de termos, que são do responsável. Nada foi criado na nuvem: nenhum projeto, nenhuma API ativada, nenhum custo.
+- **Decisão:** a medição no Cloud Run sai da B3a e passa para a B4, que já tem ponto de parada de conta e pagamento no Cloud Run. A B3a fecha com a prova local e com a medição local, e a proposta de hospedagem entra com a parte do Cloud Run marcada como medição pendente.
+- **Alternativas apresentadas:** o responsável reabrir ou criar a conta de cobrança agora e a medição seguir na B3a; fazer o login com outra conta do Google que tenha cobrança aberta.
+- **Efeito:** o resultado da prova técnica (ponto de parada 8) chega ao responsável sem número medido no Cloud Run para a sincronização; esse número vem com a B4. A montagem da medição fica no ramo da prova, pronta e nunca publicada. A Google Cloud CLI e o login do responsável ficam na máquina. A parte da D-049 que autoriza criar o projeto e ligar a cobrança não foi usada; a B4 pede autorização de novo antes de criar qualquer coisa.
