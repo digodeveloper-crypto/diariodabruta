@@ -1410,13 +1410,15 @@ A aparência vem de `doc/DESIGN.md`, escrito pela Cinema depois que o responsáv
 
 **Mapa do app**
 
-- **Início:** o que vence, lacunas, atalho de lançar, km atual.
-- **Histórico:** linha do tempo, busca e visão por componente.
-- **Carro:** ficha atual, upgrades, mapa elétrico, cartão de calibragem, oficinas.
-- **Viagens:** checklist pré-expedição e volta.
-- **Conta:** veículos, motoristas, plano, privacidade, fila de envio, exportar e excluir.
+A barra tem cinco posições, nesta ordem (decisão do responsável em 01/12/2026, D-052, a partir do protótipo 3):
 
-Lançar um registro é alcançável de qualquer aba, em um toque.
+- **Carro:** é a tela inicial: o que vence, lacunas, km atual. Dela abrem a ficha atual, os upgrades, o mapa elétrico, o cartão de calibragem e as oficinas.
+- **Histórico:** linha do tempo, busca e visão por componente.
+- **Lançar:** o atalho de lançar um registro, no meio da barra.
+- **Viagens:** checklist pré-expedição e volta.
+- **Conta:** veículos, motoristas, plano, privacidade, fila de envio, exportar e excluir. Abre como tela inteira.
+
+Lançar um registro é alcançável de qualquer aba, em um toque. Nas tabelas abaixo, a tela "Início" é a tela inicial, que abre na posição Carro.
 
 **Etapa 1**
 
