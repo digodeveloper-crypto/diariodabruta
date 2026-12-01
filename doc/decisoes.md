@@ -602,3 +602,25 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Motivo:** nos três, o responsável ficou com o que a C2b entregou e o QA aprovou.
 - **Alternativas apresentadas:** fator de 0,50 para todos os prazos, ou só para óleo do motor, filtro de óleo e filtro de ar, o que mudaria a regra de cálculo da spec; o maior valor da faixa, ou tirar os 7 prazos com faixa; o checklist inteiro em texto neutro.
 - **Segue aberto:** a marcação de segurança (D-047), com os pivôs da suspensão, e as demais dúvidas de `packages/content/reports/estrutura.md`, para a aprovação dos itens de segurança na C5.
+
+## D-061. Fase 2 da B4 autorizada pelo responsável (B4; PLT-02, PLT-05, PLT-10)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável, em pergunta do orquestrador, com a lista e o custo levantados na fase 1 (D-053, D-058).
+- **O que aconteceu:** o responsável abriu uma conta de cobrança nova no Google Cloud. Ponto de parada 6 liberado.
+- **Decisão:** o agente da B4 cria um projeto novo, ligado à conta de cobrança aberta, na região de São Paulo; publica o serviço web com no máximo 1 instância e mínimo 0; liga por 6 horas o serviço temporário da medição de sincronização herdada da B3a (D-034, D-051) e o apaga no fim. Só entra o que está na lista da fase 1. O custo esperado é perto de 1 dólar.
+- **Limites:** o ID do projeto, o número da conta de cobrança e o e-mail da conta não entram em arquivo versionado, commit nem mensagem. Nenhuma chave de assinatura definitiva é gerada (D-055). Se algo for custar mais do que a lista previa, o agente para e o orquestrador chama o responsável.
+- **Alternativas apresentadas:** medição de 1 hora, mais barata e aquém das 6 horas pedidas; mudar região, limite de instâncias ou quem cria o projeto; não publicar ainda.
+- **Segue pendente com o responsável:** a chave de assinatura definitiva e a instalação em aparelho de verdade.
+
+## D-062. Provas de IA: notas tiradas da internet e um fornecedor só, o Gemini (B3c, B3d; IA-02, IA-15, PRV-06, DIC-01)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável.
+- **O que aconteceu:** o split pedia cinco notas fiscais reais cedidas pelo responsável e a medição em pelo menos dois fornecedores de IA, com contas e chaves criadas por ele.
+- **Decisão:**
+  1. As cinco notas da B3c são fotos reais de notas e cupons achadas na internet pelo agente, em vez de notas cedidas pelo responsável.
+  2. O fornecedor de IA das provas é o Gemini, com modelo barato. A B3c mede o modelo pequeno e o maior desse fornecedor. Um segundo fornecedor só entra se o Gemini não passar nos testes das notas.
+  3. A chave é criada pelo responsável e fica num arquivo fora de qualquer repositório, nesta máquina. Nenhum agente a escreve em arquivo versionado, registro, nota de entrega ou mensagem.
+- **Cuidados postos pelo orquestrador:** as fotos ficam fora do repositório, que é público, e são apagadas ao fim da prova; nome, CPF, endereço e telefone de consumidor são cobertos antes de qualquer envio; o que sobe em `e2e/ai/` não traz nota real nem dado pessoal; antes do primeiro envio, a B3c confere nos termos oficiais que a chave está num plano em que o fornecedor não treina com os dados (PRV-06) e, se não estiver, para.
+- **Motivo:** o responsável quis destravar as provas sem juntar notas próprias nem abrir conta em uma segunda empresa. O servidor fala com a IA por uma interface única, e trocar de fornecedor depois não mexe no app.
+- **Alternativas apresentadas:** Gemini e mais um fornecedor, para comparar custo e acerto antes de escolher, como o split pedia.
+- **Números:** B3c, de D-063 a D-067; B3d, de D-068 a D-072. Vagas do ambiente local (D-017): B3c na 4, B3d na 5.
