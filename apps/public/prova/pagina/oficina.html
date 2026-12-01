@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- CÓDIGO DE PROVA da B3f (DEF-03, PLT-07). Não integrar no ramo principal. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título e descrição genéricos: a prévia de aplicativo de mensagem não mostra nada do veículo (8.4). -->
+  <title>Confirmação de serviço</title>
+  <meta name="description" content="Pedido de confirmação de serviço.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="/oficina.css">
+  <script src="/oficina.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Confirmação de serviço</h1>
+    <p data-testid="estado" id="estado">Carregando...</p>
+
+    <section id="pedido" hidden>
+      <p>O dono do veículo pediu que a oficina confirme este serviço:</p>
+      <ul data-testid="itens" id="itens"></ul>
+
+      <label for="nome">Nome da oficina</label>
+      <input data-testid="nome" id="nome" maxlength="120" autocomplete="organization">
+
+      <label for="telefone">Telefone da oficina</label>
+      <input data-testid="telefone" id="telefone" maxlength="30" inputmode="tel" autocomplete="tel">
+
+      <label for="cnpj">CNPJ (opcional)</label>
+      <input data-testid="cnpj" id="cnpj" maxlength="20" inputmode="numeric">
+
+      <label for="observacao">Observação (opcional, até 280 caracteres)</label>
+      <textarea data-testid="observacao" id="observacao" maxlength="280" rows="3"></textarea>
+
+      <p class="aviso">O nome e o telefone da oficina aparecem para o dono do veículo e no relatório do veículo.</p>
+
+      <button data-testid="confirmar" id="confirmar" type="button">Confirmar o serviço</button>
+      <button data-testid="nao-reconheco" id="nao-reconheco" type="button" class="secundario">Não reconheço este serviço</button>
+    </section>
+  </main>
+</body>
+</html>

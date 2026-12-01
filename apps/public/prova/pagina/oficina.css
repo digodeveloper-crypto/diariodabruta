@@ -1,0 +1,9 @@
+/* CÓDIGO DE PROVA da B3f. Não integrar no ramo principal. Visual descartável. */
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f4ef; color: #1f1d1a; }
+main { max-width: 32rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { font-size: 1.4rem; }
+label { display: block; margin-top: 1rem; font-weight: 600; }
+input, textarea { box-sizing: border-box; width: 100%; padding: 0.7rem; font: inherit; border: 1px solid #8a847a; border-radius: 6px; }
+button { display: block; width: 100%; min-height: 48px; margin-top: 1rem; font: inherit; font-weight: 600; border: 0; border-radius: 6px; background: #2f4a3a; color: #fff; }
+button.secundario { background: transparent; color: #2f4a3a; border: 1px solid #2f4a3a; }
+.aviso { font-size: 0.9rem; color: #57524a; }

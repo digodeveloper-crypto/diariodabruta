@@ -98,7 +98,26 @@
     "enabled": true,
     "policy": "per_worker",
     "inspector_port": "env(DDB_INSPECTOR_PORT)",
-    "deno_version": 2
+    "deno_version": 2,
+    // PROVA B3f: configuração do envio de e-mail, posta por `pnpm local:up` a partir de um
+    // arquivo fora de qualquer repositório (~/.diariodabruta/email.env). Sem ele, a caixa local.
+    "secrets": {
+      "EMAIL_DRIVER": "env(DDB_EMAIL_DRIVER)",
+      "EMAIL_API_KEY": "env(DDB_EMAIL_API_KEY)",
+      "EMAIL_FROM": "env(DDB_EMAIL_FROM)",
+      "EMAIL_FROM_NAME": "env(DDB_EMAIL_FROM_NAME)",
+      "EMAIL_TEST_TO": "env(DDB_EMAIL_TEST_TO)",
+      "EMAIL_LOCAL_URL": "env(DDB_EMAIL_LOCAL_URL)"
+    }
+  },
+
+  // PROVA B3f: as funções conferem a sessão elas mesmas; as da página pública não têm sessão.
+  "functions": {
+    "shop_link_create": { "verify_jwt": false },
+    "shop_link_revoke": { "verify_jwt": false },
+    "shop_link_view": { "verify_jwt": false },
+    "shop_link_answer": { "verify_jwt": false },
+    "prova_email_send": { "verify_jwt": false }
   },
 
   "analytics": {

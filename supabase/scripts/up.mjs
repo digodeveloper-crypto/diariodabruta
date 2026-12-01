@@ -6,6 +6,7 @@
 // Opções: --vaga N       (0 a 9; para mais de uma cópia do repositório no ar na mesma máquina)
 //         --sem-dados    (não cria os dados de teste)
 import {
+  emailEnv,
   ensureEnv,
   fail,
   publicSummary,
@@ -30,7 +31,8 @@ const { env, created } = ensureEnv({ slot });
 if (created) step('Segredos deste ambiente gerados em supabase/ (fora do git).');
 
 step('Subindo o Supabase (na primeira vez baixa as imagens e demora alguns minutos)...');
-supabase(['start'], { env });
+// PROVA B3f: o envio de e-mail das funções vem de fora do repositório (ver emailEnv).
+supabase(['start'], { env: { ...env, ...emailEnv(env) } });
 
 // `--include-all`: tarefas paralelas integram migrações fora da ordem dos números.
 step('Aplicando as migrações...');

@@ -7,6 +7,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash, createHmac, generateKeyPairSync, pbkdf2Sync, randomBytes, randomUUID } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -145,9 +146,29 @@ export function names(env) {
   };
 }
 
+// PROVA B3f: configuração do envio de e-mail das funções. A chave do fornecedor fica em
+// ~/.diariodabruta/email.env, fora de qualquer repositório, com as linhas
+// EMAIL_DRIVER, EMAIL_API_KEY, EMAIL_FROM, EMAIL_FROM_NAME e, se quiser, EMAIL_TEST_TO.
+// Sem o arquivo, as funções entregam na caixa de e-mails local (D-022).
+export const emailEnvPath = join(homedir(), '.diariodabruta', 'email.env');
+
+export function emailEnv(env) {
+  const file = existsSync(emailEnvPath) ? parseEnv(readFileSync(emailEnvPath, 'utf8')) : {};
+  return {
+    DDB_EMAIL_DRIVER: file.EMAIL_DRIVER || 'local',
+    DDB_EMAIL_API_KEY: file.EMAIL_API_KEY || '',
+    DDB_EMAIL_FROM: file.EMAIL_FROM || 'nao-responda@diariodabruta.test',
+    DDB_EMAIL_FROM_NAME: file.EMAIL_FROM_NAME || 'Diário da Bruta',
+    DDB_EMAIL_TEST_TO: file.EMAIL_TEST_TO || '',
+    // Caixa de e-mails local, pela rede do Docker.
+    DDB_EMAIL_LOCAL_URL: `http://supabase_inbucket_${env.DDB_PROJECT_ID}:8025`,
+  };
+}
+
 // Tira da saída das ferramentas tudo o que é ou parece segredo.
 export function redact(text, env = {}) {
   let out = String(text);
+  if (env.DDB_EMAIL_API_KEY) out = out.split(env.DDB_EMAIL_API_KEY).join('<chave do e-mail>');
   for (const key of Object.keys(SECRETS)) {
     if (env[key]) out = out.split(env[key]).join(`<${key}>`);
   }
