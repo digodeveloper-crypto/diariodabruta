@@ -403,3 +403,12 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **O que aconteceu:** o pedido `doc/brief-cinema-2-prototipos.md` não indica a pasta da entrega, e o split manda usar a pasta que o pedido indicar.
 - **Decisão:** os 5 protótipos ficam em `doc/prototipos/`, versionados com os pedidos da Cinema (GIT-09), na mesma lógica da D-023. Como o repositório é público (D-006), ficam visíveis para qualquer pessoa.
 - **Alternativas apresentadas:** pasta `design/prototipos/` na raiz; pasta fora do repositório.
+
+## D-043. C2b aberta antes de a onda 2 fechar (orquestrador; C2b)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** o split manda terminar uma onda antes de passar à seguinte. Na onda 2, a B3c e a B3e estão paradas à espera de material do responsável (cinco notas fiscais reais, contas e chaves do fornecedor de IA e dois aparelhos Android de verdade), sem data. A C2b, da onda 3, depende só da C2a, que já está integrada.
+- **Decisão:** a C2b começa já, sem esperar a B3c e a B3e. O resto da onda 3 segue as travas do split: D2b espera a escolha do protótipo, B3d e B3f esperam as contas e chaves, e B4 espera a B3a.
+- **Motivo:** a C2b é longa, não mexe em nada que as provas mexem e não depende do material que falta.
+- **Alternativa apresentada:** esperar a onda 2 fechar, com a base de itens parada até o material chegar.
+- **Números D-044 a D-048:** reservados à C2b.
