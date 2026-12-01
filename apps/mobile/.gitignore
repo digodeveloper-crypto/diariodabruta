@@ -1,0 +1,7 @@
+# Gerados da prova B3a: nada disto entra no git.
+public/@powersync/
+dist/
+.expo/
+android/
+expo-env.d.ts
+prova/saida/

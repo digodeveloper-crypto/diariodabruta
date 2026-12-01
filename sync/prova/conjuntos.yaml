@@ -1,0 +1,14 @@
+# CÓDIGO DE PROVA da B3a (PLT-10), não integrar.
+#
+# Conjunto único da medição de conexões longas: o contador que o banco de medição avança de
+# tempos em tempos. Cada avanço tem de chegar por toda conexão aberta: é assim que a medição
+# sabe que a conexão está viva de ponta a ponta, e não só aberta.
+
+config:
+  edition: 3
+
+streams:
+  relogio:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM tick

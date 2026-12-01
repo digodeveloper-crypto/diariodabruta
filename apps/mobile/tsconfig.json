@@ -1,0 +1,10 @@
+{
+  // CÓDIGO DE PROVA da B3a (PLT-10), não integrar.
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "types": []
+  },
+  "include": ["index.ts", "App.tsx", "src/**/*.ts", "src/**/*.tsx", "src/**/*.d.ts"]
+}

@@ -1,5 +1,26 @@
 {
   "name": "@diariodabruta/mobile",
   "version": "0.0.0",
-  "private": true
+  "private": true,
+  "main": "index.ts",
+  "dependencies": {
+    "@expo/metro-runtime": "58.0.17",
+    "@op-engineering/op-sqlite": "18.2.5",
+    "@powersync/common": "2.5.0",
+    "@powersync/react-native": "2.4.1",
+    "@powersync/web": "2.7.0",
+    "expo": "catalog:",
+    "expo-build-properties": "58.0.12",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-native": "catalog:",
+    "react-native-web": "0.21.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "catalog:"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  }
 }

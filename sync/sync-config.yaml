@@ -18,3 +18,12 @@ streams:
     auto_subscribe: true
     queries:
       - SELECT * FROM profile WHERE id = auth.user_id()
+
+  # CÓDIGO DE PROVA da B3a (PLT-10), não integrar. Conjunto "por veículo", só com o dono:
+  # as tabelas mínimas da migração 0020301. Convidados entram com a tarefa de `vehicle_member`.
+  por_veiculo:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM vehicle WHERE owner_id = auth.user_id()
+      - SELECT * FROM record WHERE vehicle_id IN (SELECT id FROM vehicle WHERE owner_id = auth.user_id())
+      - SELECT * FROM record_edit WHERE vehicle_id IN (SELECT id FROM vehicle WHERE owner_id = auth.user_id())

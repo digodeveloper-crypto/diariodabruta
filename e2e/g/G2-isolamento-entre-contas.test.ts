@@ -12,6 +12,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import {
   adminJson,
+  adminSql,
   apiUrl,
   publicHeaders,
   sessionHeaders,
@@ -41,7 +42,74 @@ const CASES: readonly Case[] = [
       `id=neq.00000000-0000-0000-0000-000000000000`,
     ],
   },
+  // CÓDIGO DE PROVA da B3a (PLT-10), não integrar: casos das tabelas mínimas da migração
+  // 0020301. Os casos definitivos entram com as tarefas que criam as tabelas de verdade.
+  {
+    table: 'vehicle',
+    belongsTo: (row, account) => row.owner_id === account.id,
+    probes: (_self, other) => [`owner_id=eq.${other.id}`, `id=eq.${PROOF_ROWS[other.persona.key]?.vehicle}`],
+  },
+  {
+    table: 'record',
+    belongsTo: (row, account) => vehicleOwners.get(String(row.vehicle_id)) === account.id,
+    probes: (_self, other) => [
+      `vehicle_id=eq.${PROOF_ROWS[other.persona.key]?.vehicle}`,
+      `id=eq.${PROOF_ROWS[other.persona.key]?.record}`,
+      `author_id=eq.${other.id}`,
+    ],
+  },
+  {
+    table: 'record_edit',
+    belongsTo: (row, account) => vehicleOwners.get(String(row.vehicle_id)) === account.id,
+    probes: (_self, other) => [
+      `vehicle_id=eq.${PROOF_ROWS[other.persona.key]?.vehicle}`,
+      `record_id=eq.${PROOF_ROWS[other.persona.key]?.record}`,
+      `edited_by=eq.${other.id}`,
+    ],
+  },
 ];
+
+// CÓDIGO DE PROVA da B3a (PLT-10), não integrar: um veículo, um registro e uma linha de
+// histórico para cada conta do teste, com ids fixos. As linhas ficam no banco (somem com
+// `pnpm local:reset`): apagar deixaria avisos de remoção no conjunto de cada conta, e este
+// teste confere também os avisos. Pelo mesmo motivo, os cenários S usam outra conta.
+const PROOF_ROWS: Partial<Record<Session['persona']['key'], { vehicle: string; record: string; edit: string }>> = {
+  rafael: {
+    vehicle: 'b3a00000-0000-4000-8000-0000000000a1',
+    record: 'b3a00000-0000-4000-8000-0000000000a2',
+    edit: 'b3a00000-0000-4000-8000-0000000000a3',
+  },
+  carla: {
+    vehicle: 'b3a00000-0000-4000-8000-0000000000c1',
+    record: 'b3a00000-0000-4000-8000-0000000000c2',
+    edit: 'b3a00000-0000-4000-8000-0000000000c3',
+  },
+};
+
+/** Dono de cada veículo, lido do banco. */
+const vehicleOwners = new Map<string, string>();
+
+function prepareProofRows(accounts: readonly Session[]): void {
+  for (const account of accounts) {
+    const rows = PROOF_ROWS[account.persona.key];
+    if (!rows) throw new Error(`Falta a linha de prova de ${account.persona.name}.`);
+    adminSql(`
+      insert into public.vehicle (id, owner_id) values ('${rows.vehicle}', '${account.id}')
+        on conflict (id) do nothing;
+      insert into public.record (id, vehicle_id, author_id, nature, sheet_type, item_text)
+        values ('${rows.record}', '${rows.vehicle}', '${account.id}', 'replace', 'fluid', 'registro de prova')
+        on conflict (id) do nothing;
+      insert into public.record_edit (id, record_id, vehicle_id, edited_by, kind, changes, result_version)
+        values ('${rows.edit}', '${rows.record}', '${rows.vehicle}', '${account.id}', 'edit', '{}'::jsonb, 1)
+        on conflict (id) do nothing;
+    `);
+  }
+  vehicleOwners.clear();
+  const owners = adminJson<{ id: string; owner_id: string }[]>(
+    `select coalesce(json_agg(json_build_object('id', id, 'owner_id', owner_id)), '[]'::json) from public.vehicle;`,
+  );
+  for (const owner of owners) vehicleOwners.set(owner.id, owner.owner_id);
+}
 
 async function apiGet(path: string, headers: Record<string, string>): Promise<{ status: number; rows: Row[] }> {
   const response = await fetch(`${apiUrl}/rest/v1/${path}`, { headers });
@@ -56,7 +124,18 @@ async function syncedRows(account: Session, extra: Parameters<typeof syncOnce>[0
   for (;;) {
     const result = await syncOnce({ ...extra, token: account.token });
     expect(result.status).toBe(200);
-    if (result.rows.some((row) => row.table === 'profile' && row.id === account.id)) return result.rows;
+    // CÓDIGO DE PROVA da B3a: espera também as linhas de prova da conta.
+    const proof = PROOF_ROWS[account.persona.key];
+    const arrived = (table: string, id: string | undefined) =>
+      id === undefined || result.rows.some((row) => row.table === table && row.id === id);
+    if (
+      arrived('profile', account.id) &&
+      arrived('vehicle', proof?.vehicle) &&
+      arrived('record', proof?.record) &&
+      arrived('record_edit', proof?.edit)
+    ) {
+      return result.rows;
+    }
     if (Date.now() > deadline) {
       throw new Error(`A sincronização não entregou a ${account.persona.name} a própria conta em 20 s.`);
     }
@@ -95,6 +174,7 @@ describe('G2: uma conta não recebe nada de outra', () => {
       [rafael, carla],
       [carla, rafael],
     ];
+    prepareProofRows([rafael, carla]);
   });
 
   it('toda tabela com dado de conta ou de veículo tem caso neste teste', () => {
@@ -120,6 +200,16 @@ describe('G2: uma conta não recebe nada de outra', () => {
         // Controle: a leitura funciona. Sem isso, uma API fora do ar passaria no teste.
         const own = await apiGet('profile?select=id', sessionHeaders(self.token));
         expect(own.rows).toEqual([{ id: self.id }]);
+        // CÓDIGO DE PROVA da B3a: e cada conta lê as próprias linhas de prova.
+        const proof = PROOF_ROWS[self.persona.key];
+        for (const [table, id] of [
+          ['vehicle', proof?.vehicle],
+          ['record', proof?.record],
+          ['record_edit', proof?.edit],
+        ]) {
+          const mine = await apiGet(`${table}?select=id&id=eq.${id}`, sessionHeaders(self.token));
+          expect(mine.rows).toEqual([{ id }]);
+        }
       }
     });
 

@@ -1,0 +1,42 @@
+# CÓDIGO DE PROVA da B3a (PLT-10), não integrar.
+#
+# Configuração do serviço de sincronização para a medição de conexões longas (no Cloud Run e
+# na cópia local da mesma montagem). Não é a configuração do app: lê um banco de medição, que
+# sobe ao lado do serviço, com uma tabela só (`tick`). Nenhum dado do app passa por aqui.
+# Os valores `!env` são sorteados a cada montagem e ficam fora do git. Nenhum segredo aqui.
+
+replication:
+  connections:
+    - type: postgresql
+      # O banco de medição roda na mesma instância, ao lado do serviço.
+      hostname: 127.0.0.1
+      port: 5432
+      database: postgres
+      username: postgres
+      password: !env PS_DB_PASSWORD
+      sslmode: disable
+
+storage:
+  type: postgresql
+  hostname: 127.0.0.1
+  port: 5432
+  database: powersync_storage
+  username: postgres
+  password: !env PS_DB_PASSWORD
+  sslmode: disable
+
+port: 8080
+
+# Quem pode sincronizar: só sessão assinada com a chave sorteada para esta medição.
+client_auth:
+  jwks:
+    keys:
+      - kty: oct
+        alg: HS256
+        kid: medicao
+        k: !env PS_JWT_KEY
+  audience:
+    - medicao
+
+telemetry:
+  disable_telemetry_sharing: true

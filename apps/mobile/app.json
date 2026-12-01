@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Prova B3a",
+    "slug": "ddb-prova-b3a",
+    "version": "0.0.0",
+    "platforms": ["android", "web"],
+    "android": {
+      "package": "test.diariodabruta.provab3a"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
