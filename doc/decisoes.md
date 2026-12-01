@@ -539,3 +539,12 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
   4. O QA confere a fase 1 como entrega parcial. A aprovação final e o commit único da tarefa só vêm depois da fase 2. A faixa de decisões da B4 é de D-054 a D-058.
 - **Motivo:** a parte local não depende da nuvem nem custa nada, e adianta o que a B5 vai usar (o build do Android). O que pede conta, pagamento ou aceite continua parado, como manda o `CLAUDE.md`.
 - **Alternativas apresentadas:** esperar a conta de cobrança para começar a tarefa inteira; conferir uma conta de cobrança já aberta e delegar a tarefa inteira.
+
+## D-059. Identificador definitivo do app Android: `br.com.diariodabruta.app` (B4, B5; PLT-02)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável, por pergunta do orquestrador. Os números D-054 a D-058 são a faixa da B4 (D-053).
+- **O que aconteceu:** o agente da B4 avisou, antes de escrever código, que nenhum documento traz o identificador do app Android (o nome de pacote). Ele não aparece para o usuário, mas não muda depois: app instalado com outro identificador não atualiza por cima, e é o mesmo que vai para a loja na 1.0.0.
+- **Decisão:** o identificador definitivo do app Android é `br.com.diariodabruta.app`. Ele entra na configuração de build de `apps/mobile` que sobe para o ramo principal. Apps de prova usam identificador de teste, para nunca instalar por cima do app de verdade. O nome do app no aparelho é "Diário da Bruta", o nome do produto nos documentos.
+- **Fora desta decisão:** o identificador do iPhone, que é da 1.0.0, e a chave de assinatura definitiva do Android, que o responsável decide a partir da proposta da B4 (D-053).
+- **Motivo:** segue o costume de usar o domínio principal ao contrário (o PRD, em PLT-16, traz `diariodabruta.com.br`), com "app" no fim, o que deixa espaço para outro app da mesma marca.
+- **Alternativas apresentadas:** `br.com.diariodabruta`, sem o "app"; decidir depois, com a fase 1 da B4 seguindo só com identificador de teste.
