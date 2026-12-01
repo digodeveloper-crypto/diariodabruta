@@ -1,0 +1,4 @@
+# Prova B3e: tudo aqui é gerado e não entra no git.
+android/
+.medicoes/
+expo-env.d.ts

@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Prova B3e",
+    "slug": "ddb-prova-b3e",
+    "version": "0.0.0",
+    "scheme": "ddbb3e",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "test.diariodabruta.provab3e"
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}
