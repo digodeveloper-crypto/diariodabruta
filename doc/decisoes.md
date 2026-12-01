@@ -451,3 +451,23 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Decisão:** a medição no Cloud Run sai da B3a e passa para a B4, que já tem ponto de parada de conta e pagamento no Cloud Run. A B3a fecha com a prova local e com a medição local, e a proposta de hospedagem entra com a parte do Cloud Run marcada como medição pendente.
 - **Alternativas apresentadas:** o responsável reabrir ou criar a conta de cobrança agora e a medição seguir na B3a; fazer o login com outra conta do Google que tenha cobrança aberta.
 - **Efeito:** o resultado da prova técnica (ponto de parada 8) chega ao responsável sem número medido no Cloud Run para a sincronização; esse número vem com a B4. A montagem da medição fica no ramo da prova, pronta e nunca publicada. A Google Cloud CLI e o login do responsável ficam na máquina. A parte da D-049 que autoriza criar o projeto e ligar a cobrança não foi usada; a B4 pede autorização de novo antes de criar qualquer coisa.
+
+## D-052. Os 12 pontos do `doc/DESIGN.md` (D2b; DSG-12, DSG-13, PLT-13, PLT-15, GAR-05)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** a Cinema escreveu `doc/DESIGN.md` a partir do protótipo 3 (D-050), o QA aprovou, e o documento trouxe 12 pontos que a identidade e o protótipo não resolviam juntos, cada um com opções e uma recomendação. Dois deles tocavam a spec: as abas (seção 7) e a voz do carro na tela inicial (seção 10).
+- **Decisão:** a recomendação da Cinema nos 12 pontos.
+  1. Abas: a barra do protótipo 3, com cinco posições: Carro (que é a tela inicial), Histórico, Lançar, Viagens e Conta. A ficha, os upgrades, o mapa elétrico, a calibragem e as oficinas abrem a partir do Carro. A Conta é tela inteira. O rótulo é "Viagens".
+  2. Cores de estado no modo claro: escurecer só os tons abaixo de 7:1 (`#754500`, `#185b31`, `#4b5058` e `#902f05` para o laranja de ação usado como texto). O grafite sobre laranja-sinal (6,25:1) fica como está, só em texto grande e curto.
+  3. Borda dos campos: cor própria, `#908978` no claro e `#717987` no escuro.
+  4. Contorno do ícone no modo escuro: `#676d74`.
+  5. Sombras: só no pino, no botão Lançar e na folha.
+  6. Letra condensada (75%): só nos pinos e nas etiquetas.
+  7. O carro com letra grande: a partir de 130%, pontos numerados no desenho e a lista "Peças do carro" logo abaixo.
+  8. Barra com letra grande: o rótulo cresce até 130%; o nome inteiro fica para o leitor de tela.
+  9. Sete zonas no desenho e mais de 20 componentes: cada componente pertence a uma zona, o pino mostra o pior estado da zona e a folha da zona lista os componentes dela. Componente sem zona aparece em "O que vence" e no histórico. O mapa de componente para zona é conteúdo de `packages/content`; o orquestrador escolhe a tarefa que o escreve.
+  10. Desenho: a picape genérica para todos na versão 1. A zona "Caçamba" tem o rótulo "Traseira" nos textos.
+  11. Voz na tela inicial: o balão é a voz de um lembrete. Só aparece com item vencido ou vencendo e só fala disso; sem nada vencendo, não há balão.
+  12. Confirmados o botão principal em grafite com fio laranja no modo claro e o que o documento acrescentou ao protótipo: estados dos componentes, comportamento em 200%, respiro e tamanhos mínimos do logotipo.
+- **Alternativas apresentadas:** no ponto 1, seis posições, ou as cinco abas da spec com o Lançar flutuando; no ponto 10, perguntar a carroceria no cadastro e ter um segundo desenho, de jipe; no ponto 11, balão sempre, ou nenhum balão na tela inicial; nos outros nove, ver um a um as opções que o documento lista.
+- **Efeito:** por decisão do responsável, a seção 7 da spec (mapa do app) e, no split, o texto da B5 e a linha de navegação da tabela de riscos passam a citar a barra do protótipo 3. O ponto 11 cabe no que a seção 10 da spec já diz (voz só em lembrete e checklist), e ela não muda. A Cinema troca a seção 14 do documento pelo registro destas decisões; o documento entra no ramo principal depois do aceite final do responsável.
