@@ -624,3 +624,16 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Motivo:** o responsável quis destravar as provas sem juntar notas próprias nem abrir conta em uma segunda empresa. O servidor fala com a IA por uma interface única, e trocar de fornecedor depois não mexe no app.
 - **Alternativas apresentadas:** Gemini e mais um fornecedor, para comparar custo e acerto antes de escolher, como o split pedia.
 - **Números:** B3c, de D-063 a D-067; B3d, de D-068 a D-072. Vagas do ambiente local (D-017): B3c na 4, B3d na 5.
+
+## D-073. Modelo dos agentes de tarefa: Opus 5.5 ou Sonnet 5.5, conforme a atividade
+
+- **Data:** 01/12/2026. **Decidido por:** responsável.
+- **O que aconteceu:** as três tarefas abertas (B4, B3c e B3d) estavam em Fable 5.2 com esforço alto, porque o split pede "modelo e esforço mais altos" nas tarefas de servidor e segurança. O responsável perguntou o motivo e mandou mudar.
+- **Decisão:**
+  1. O agente de uma tarefa roda em Opus 5.5 ou em Sonnet 5.5, conforme a atividade. Economizar é regra sempre que a qualidade não perde.
+  2. Onde o split pede "modelo e esforço mais altos", o orquestrador lê Opus 5.5 com esforço alto. O resto vai para Sonnet 5.5 com esforço alto, salvo dúvida real sobre a dificuldade, dita ao responsável.
+  3. O orquestrador continua em Fable 5.2 e o QA em Opus 5.5, os dois com esforço alto.
+- **Aplicação nesta data:** a B4 fica em Fable 5.2 até o fim, para não trocar de agente no meio da publicação na nuvem. B3c e B3f em Opus 5.5 (dado pessoal de nota, chave, teto de gasto e link público). B3d em Sonnet 5.5 (código de prova descartável, sem dado pessoal, conferido pelo QA).
+- **Motivo:** custo. O QA confere toda entrega antes de qualquer coisa entrar no ramo principal.
+- **Alternativas apresentadas:** as duas provas de IA em Sonnet 5.5; as duas em Opus 5.5; deixar como estava.
+- **Números:** B3f, de D-074 a D-078. Vaga do ambiente local (D-017): B3f na 6.
