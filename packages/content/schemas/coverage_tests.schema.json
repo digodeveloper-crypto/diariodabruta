@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "coverage_tests.schema.json",
+  "title": "coverage_tests.json",
+  "description": "Frases do teste de cobertura (BAS-11 a BAS-13). Não vai para o banco. term é o termo principal da frase, digitado no campo de item; expected_item é o código do item que a busca tem de trazer.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["phrase", "term", "expected_item", "reserved"],
+    "properties": {
+      "phrase": { "type": "string", "pattern": "\\S" },
+      "term": { "type": "string", "pattern": "\\S" },
+      "expected_item": { "$ref": "common.schema.json#/$defs/item_code" },
+      "reserved": {
+        "description": "Frase reservada: nunca é usada no ajuste da baseline.",
+        "type": "boolean"
+      }
+    }
+  }
+}

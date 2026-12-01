@@ -1,0 +1,20 @@
+[
+  {
+    "code": "prd_linha_exemplo",
+    "name": "Linha Exemplo",
+    "brand_code": "brd_marca_exemplo",
+    "sheet_type": "accessory",
+    "specs": {
+      "spec": "especificação de exemplo",
+      "weight_kg": 1,
+      "exemplo_sim_nao": true
+    }
+  },
+  {
+    "code": "prd_linha_exemplo_dois",
+    "name": "Linha Exemplo Dois",
+    "brand_code": "brd_marca_exemplo",
+    "sheet_type": "wear_part",
+    "specs": {}
+  }
+]

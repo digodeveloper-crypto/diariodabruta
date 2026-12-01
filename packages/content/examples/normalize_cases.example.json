@@ -1,0 +1,14 @@
+[
+  {
+    "input": "Óleo do Diferencial",
+    "output": "oleo diferencial"
+  },
+  {
+    "input": "óleos dos diferenciais",
+    "output": "oleo diferencial"
+  },
+  {
+    "input": "Acendedor 12 V",
+    "output": "acendedor 12v"
+  }
+]

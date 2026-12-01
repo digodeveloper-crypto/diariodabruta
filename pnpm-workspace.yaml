@@ -16,3 +16,4 @@ catalog:
   vitest: 5.1.2
   "@secretlint/node": 14.1.0
   supabase: 3.4.0
+  ajv: 8.20.0

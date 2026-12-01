@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "terrains.schema.json",
+  "title": "terrains.json",
+  "description": "Terrenos e o que cada um pede. Destino: dict_terrain e dict_terrain_effect. Cada efeito liga o terreno a um componente ou a um item.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name", "effects"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/terrain_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "effects": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["inspection_key", "safety"],
+          "properties": {
+            "component_code": {
+              "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/component_code" }]
+            },
+            "item_code": {
+              "description": "Com item, o efeito só entra se o item estiver instalado (CHK-04).",
+              "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/item_code" }]
+            },
+            "inspection_key": { "$ref": "common.schema.json#/$defs/texts_key" },
+            "safety": { "type": "boolean" }
+          },
+          "anyOf": [
+            { "required": ["component_code"], "properties": { "component_code": { "type": "string" } } },
+            { "required": ["item_code"], "properties": { "item_code": { "type": "string" } } }
+          ]
+        }
+      }
+    }
+  }
+}

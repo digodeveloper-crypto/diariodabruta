@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "occurrences.schema.json",
+  "title": "occurrences.json",
+  "description": "Ocorrências de viagem e revisões pós-viagem. Destino: dict_occurrence (CHK-08 a CHK-10).",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name", "terrains", "post_inspections", "advance_reminders"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/occurrence_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "terrains": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": { "$ref": "common.schema.json#/$defs/terrain_code" }
+      },
+      "post_inspections": {
+        "description": "Inspeções que a ocorrência cria na volta (CHK-09).",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["inspection_key", "component_code", "safety"],
+          "properties": {
+            "inspection_key": { "$ref": "common.schema.json#/$defs/texts_key" },
+            "component_code": { "$ref": "common.schema.json#/$defs/component_code" },
+            "safety": { "type": "boolean" }
+          }
+        }
+      },
+      "advance_reminders": {
+        "description": "Lembretes que a ocorrência antecipa, sempre com fonte (CHK-10).",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["item_code", "advance_km", "source_title", "source_url"],
+          "properties": {
+            "item_code": { "$ref": "common.schema.json#/$defs/item_code" },
+            "advance_km": { "$ref": "common.schema.json#/$defs/positive_integer" },
+            "source_title": { "$ref": "common.schema.json#/$defs/text" },
+            "source_url": { "$ref": "common.schema.json#/$defs/source_url" }
+          }
+        }
+      }
+    }
+  }
+}

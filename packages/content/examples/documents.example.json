@@ -1,0 +1,11 @@
+[
+  {
+    "code": "doc_exemplo_um",
+    "name": "Documento de exemplo um",
+    "period_months": 12
+  },
+  {
+    "code": "doc_exemplo_dois",
+    "name": "Documento de exemplo dois"
+  }
+]

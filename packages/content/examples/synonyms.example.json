@@ -1,0 +1,22 @@
+[
+  {
+    "text": "exemplo um",
+    "item_code": "itm_exemplo_um",
+    "kind": "popular"
+  },
+  {
+    "text": "exemplão dois",
+    "item_code": "itm_exemplo_dois",
+    "kind": "slang"
+  },
+  {
+    "text": "ex. tres",
+    "item_code": "itm_exemplo_tres",
+    "kind": "abbreviation"
+  },
+  {
+    "text": "ezemplo um",
+    "item_code": "itm_exemplo_um",
+    "kind": "misspelling"
+  }
+]

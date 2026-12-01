@@ -1,0 +1,34 @@
+{
+  "severe_factor": {
+    "value": 0.5,
+    "source_title": "Exemplo de formato: não é fonte real",
+    "source_url": "https://example.com/exemplo-de-fonte",
+    "checked_at": "2026-01-01"
+  },
+  "intervals": [
+    {
+      "item_code": "itm_exemplo_um",
+      "km": 1000,
+      "months": 1,
+      "source_title": "Exemplo de formato: não é fonte real",
+      "source_url": "https://example.com/exemplo-de-fonte",
+      "checked_at": "2026-01-01",
+      "approved_by": null
+    },
+    {
+      "item_code": "itm_exemplo_dois",
+      "months": 1,
+      "source_title": "Exemplo de formato: não é fonte real",
+      "source_url": "https://example.com/exemplo-de-fonte",
+      "checked_at": "2026-01-01"
+    },
+    {
+      "item_code": "itm_exemplo_tres",
+      "km": 1000,
+      "months": null,
+      "source_title": "Exemplo de formato: não é fonte real",
+      "source_url": "https://example.com/exemplo-de-fonte",
+      "checked_at": "2026-01-01"
+    }
+  ]
+}

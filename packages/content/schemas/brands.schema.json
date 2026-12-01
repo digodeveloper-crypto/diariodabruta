@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "brands.schema.json",
+  "title": "brands.json",
+  "description": "Marcas. Destino: dict_brand.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name", "categories"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/brand_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "categories": {
+        "description": "Fichas em que a marca aparece.",
+        "type": "array",
+        "uniqueItems": true,
+        "items": { "$ref": "common.schema.json#/$defs/sheet_type" }
+      }
+    }
+  }
+}

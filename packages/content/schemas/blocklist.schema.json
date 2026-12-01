@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "blocklist.schema.json",
+  "title": "blocklist.json",
+  "description": "Termos que nunca são promovidos (DIC-15). Destino: dict_blocklist.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["text", "reason"],
+    "properties": {
+      "text": { "$ref": "common.schema.json#/$defs/text" },
+      "reason": { "enum": ["profanity", "advertising", "phone", "offensive", "reverted"] }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sheets.schema.json",
+  "title": "sheets.json",
+  "description": "Os 7 tipos de ficha e seus campos. Destino: dict_sheet e dict_sheet_field.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["type", "default_inspection_key", "fields"],
+    "properties": {
+      "type": { "$ref": "common.schema.json#/$defs/sheet_type" },
+      "default_inspection_key": { "$ref": "common.schema.json#/$defs/texts_key" },
+      "fields": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["key", "label_key", "kind", "essential", "sort"],
+          "properties": {
+            "key": { "$ref": "common.schema.json#/$defs/field_key" },
+            "label_key": { "$ref": "common.schema.json#/$defs/texts_key" },
+            "kind": { "enum": ["text", "number", "option", "measure", "date", "boolean"] },
+            "essential": { "type": "boolean" },
+            "essential_when": {
+              "description": "Condição para o campo ser essencial só em um caso.",
+              "anyOf": [
+                { "type": "null" },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["key", "equals"],
+                  "properties": {
+                    "key": { "$ref": "common.schema.json#/$defs/field_key" },
+                    "equals": { "$ref": "common.schema.json#/$defs/field_value" }
+                  }
+                }
+              ]
+            },
+            "options": {
+              "description": "Opções de toque.",
+              "anyOf": [
+                { "type": "null" },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": { "$ref": "common.schema.json#/$defs/text" }
+                }
+              ]
+            },
+            "unit": {
+              "description": "Unidade canônica de normalize, para campo measure.",
+              "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/unit" }]
+            },
+            "sort": { "type": "integer" }
+          }
+        }
+      }
+    }
+  }
+}

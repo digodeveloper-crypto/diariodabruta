@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "components.schema.json",
+  "title": "components.json",
+  "description": "Componentes padrão. Destino: dict_component.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name", "optional", "sort"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/component_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "optional": { "type": "boolean" },
+      "system": {
+        "description": "Sistema do veículo.",
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/text" }]
+      },
+      "sort": { "type": "integer" }
+    }
+  }
+}

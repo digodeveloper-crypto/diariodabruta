@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "documents.schema.json",
+  "title": "documents.json",
+  "description": "Modelos de lembrete de documento (LEM-15). Destino: dict_document_template.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "name"],
+    "properties": {
+      "code": { "$ref": "common.schema.json#/$defs/document_code" },
+      "name": { "$ref": "common.schema.json#/$defs/text" },
+      "period_months": {
+        "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/positive_integer" }]
+      }
+    }
+  }
+}
