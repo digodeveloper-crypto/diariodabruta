@@ -252,3 +252,19 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
   4. Cada prova sobe o próprio ambiente local numa vaga diferente (D-017): B3a na vaga 1, B3b na vaga 2.
 - **Motivo:** um ramo por tarefa, como manda o `CLAUDE.md`; nenhum código descartável no ramo principal; nenhuma renumeração de decisão depois da aprovação do QA.
 - **Alternativas:** dois ramos por prova (foge de "um ramo por tarefa"); guardar o ramo de prova só na máquina (perde-se com a pasta); numerar as decisões na hora da integração (muda o commit que o QA aprovou).
+
+## D-041. Identidade escolhida: direção 01, "Rastro" (D1; DSG-03, DSG-13)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** a Cinema entregou as 10 direções de identidade em `doc/identidade/` e o QA aprovou a entrega contra o pedido. A escolha é do responsável (DSG-13).
+- **Decisão:** a identidade do Diário da Bruta é a direção 01, "Rastro": a página `doc/identidade/d01-rastro.html` e a pasta `doc/identidade/d01/`. Os 5 protótipos da D2a são feitos sobre ela.
+- **Alternativas apresentadas:** as outras nove direções; pedir ajustes à Cinema antes de escolher. A Cinema recomendava, em página separada, a direção 04, com a 01 e a 09 como alternativas.
+- **Efeito:** o ponto de parada da escolha da identidade está liberado. As outras nove direções continuam em `doc/identidade/`, sem uso. Ponto fraco da 01 declarado pela Cinema, a tratar nos protótipos: o ícone escuro perde a borda no fundo escuro.
+- **Números D-031 a D-040:** reservados às provas B3a e B3b (D-030), que ainda não foram integradas. Por isso esta decisão é a D-041.
+
+## D-042. Entrega dos protótipos em `doc/prototipos/` (D2a)
+
+- **Data:** 01/12/2026. **Decidido por:** Rodrigo, responsável pelo produto.
+- **O que aconteceu:** o pedido `doc/brief-cinema-2-prototipos.md` não indica a pasta da entrega, e o split manda usar a pasta que o pedido indicar.
+- **Decisão:** os 5 protótipos ficam em `doc/prototipos/`, versionados com os pedidos da Cinema (GIT-09), na mesma lógica da D-023. Como o repositório é público (D-006), ficam visíveis para qualquer pessoa.
+- **Alternativas apresentadas:** pasta `design/prototipos/` na raiz; pasta fora do repositório.
