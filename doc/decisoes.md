@@ -637,3 +637,13 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Motivo:** custo. O QA confere toda entrega antes de qualquer coisa entrar no ramo principal.
 - **Alternativas apresentadas:** as duas provas de IA em Sonnet 5.5; as duas em Opus 5.5; deixar como estava.
 - **Números:** B3f, de D-074 a D-078. Vaga do ambiente local (D-017): B3f na 6.
+
+## D-079. B3e: prova no celular simulado agora, aparelhos de verdade depois (B3e; LEM-08)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável.
+- **O que aconteceu:** o split pede a prova da notificação local com o app fechado em dois aparelhos Android de verdade, um deles com economia de bateria agressiva. O responsável não tem os aparelhos à mão e lembrou que a máquina já tem um celular simulado instalado.
+- **Decisão:** a B3e roda agora no celular simulado, com o modo de economia do Android forçado. A conferência em dois aparelhos de verdade fica como pendência do responsável, antes do início do teste fechado.
+- **O que o simulado não prova:** a economia de bateria própria de cada fabricante, que encerra o app fechado. A B3e entrega o roteiro para repetir a prova nos aparelhos de verdade.
+- **Motivo:** não deixar a tarefa parada. O risco que sobra, de o lembrete não tocar em alguns aparelhos, é coberto pela conferência adiada.
+- **Alternativas apresentadas:** fechar a prova só com o simulado; esperar os aparelhos de verdade, como o split pede.
+- **Números:** B3e, de D-080 a D-084.
