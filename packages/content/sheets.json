@@ -1,0 +1,453 @@
+[
+  {
+    "type": "fluid",
+    "default_inspection_key": "inspection.default.fluid",
+    "fields": [
+      {
+        "key": "component",
+        "label_key": "sheet.field.component",
+        "kind": "option",
+        "essential": true,
+        "sort": 10
+      },
+      {
+        "key": "brand",
+        "label_key": "sheet.field.brand",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "viscosity",
+        "label_key": "sheet.fluid.viscosity",
+        "kind": "text",
+        "essential": true,
+        "sort": 30
+      },
+      {
+        "key": "spec",
+        "label_key": "sheet.fluid.spec",
+        "kind": "text",
+        "essential": true,
+        "sort": 40
+      },
+      {
+        "key": "product",
+        "label_key": "sheet.field.product",
+        "kind": "text",
+        "essential": false,
+        "sort": 50
+      },
+      {
+        "key": "volume",
+        "label_key": "sheet.fluid.volume",
+        "kind": "measure",
+        "essential": false,
+        "unit": "l",
+        "sort": 60
+      },
+      {
+        "key": "filter_changed",
+        "label_key": "sheet.fluid.filter_changed",
+        "kind": "boolean",
+        "essential": false,
+        "sort": 70
+      }
+    ]
+  },
+  {
+    "type": "wear_part",
+    "default_inspection_key": "inspection.default.wear_part",
+    "fields": [
+      {
+        "key": "component",
+        "label_key": "sheet.field.component",
+        "kind": "option",
+        "essential": true,
+        "sort": 10
+      },
+      {
+        "key": "brand",
+        "label_key": "sheet.field.brand",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "product",
+        "label_key": "sheet.field.product",
+        "kind": "text",
+        "essential": true,
+        "sort": 30
+      },
+      {
+        "key": "position",
+        "label_key": "sheet.wear_part.position",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "front",
+          "rear",
+          "front_left",
+          "front_right",
+          "rear_left",
+          "rear_right"
+        ],
+        "sort": 40
+      },
+      {
+        "key": "capacity_ah",
+        "label_key": "sheet.wear_part.capacity_ah",
+        "kind": "measure",
+        "essential": false,
+        "unit": "ah",
+        "sort": 50
+      }
+    ]
+  },
+  {
+    "type": "tire",
+    "default_inspection_key": "inspection.default.tire",
+    "fields": [
+      {
+        "key": "tire_size",
+        "label_key": "sheet.tire.tire_size",
+        "kind": "text",
+        "essential": true,
+        "sort": 10
+      },
+      {
+        "key": "brand",
+        "label_key": "sheet.field.brand",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "product",
+        "label_key": "sheet.field.product",
+        "kind": "text",
+        "essential": true,
+        "sort": 30
+      },
+      {
+        "key": "usage_type",
+        "label_key": "sheet.tire.usage_type",
+        "kind": "option",
+        "essential": true,
+        "options": [
+          "at",
+          "mt",
+          "ht"
+        ],
+        "sort": 40
+      },
+      {
+        "key": "quantity",
+        "label_key": "sheet.tire.quantity",
+        "kind": "number",
+        "essential": true,
+        "sort": 50
+      },
+      {
+        "key": "manufacture_date",
+        "label_key": "sheet.tire.manufacture_date",
+        "kind": "text",
+        "essential": false,
+        "sort": 60
+      },
+      {
+        "key": "position",
+        "label_key": "sheet.tire.position",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "front",
+          "rear",
+          "front_left",
+          "front_right",
+          "rear_left",
+          "rear_right"
+        ],
+        "sort": 70
+      },
+      {
+        "key": "includes_spare",
+        "label_key": "sheet.tire.includes_spare",
+        "kind": "boolean",
+        "essential": false,
+        "sort": 80
+      }
+    ]
+  },
+  {
+    "type": "suspension",
+    "default_inspection_key": "inspection.default.suspension",
+    "fields": [
+      {
+        "key": "work_done",
+        "label_key": "sheet.suspension.work_done",
+        "kind": "option",
+        "essential": true,
+        "options": [
+          "lift",
+          "springs",
+          "shocks",
+          "bushings",
+          "bars",
+          "other"
+        ],
+        "sort": 10
+      },
+      {
+        "key": "brand",
+        "label_key": "sheet.field.brand",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "lift_height",
+        "label_key": "sheet.suspension.lift_height",
+        "kind": "measure",
+        "essential": false,
+        "essential_when": {
+          "key": "work_done",
+          "equals": "lift"
+        },
+        "unit": "pol",
+        "sort": 30
+      },
+      {
+        "key": "lift_type",
+        "label_key": "sheet.suspension.lift_type",
+        "kind": "text",
+        "essential": false,
+        "sort": 40
+      },
+      {
+        "key": "parts_replaced",
+        "label_key": "sheet.suspension.parts_replaced",
+        "kind": "text",
+        "essential": false,
+        "sort": 50
+      },
+      {
+        "key": "height_before",
+        "label_key": "sheet.suspension.height_before",
+        "kind": "measure",
+        "essential": false,
+        "unit": "cm",
+        "sort": 60
+      },
+      {
+        "key": "height_after",
+        "label_key": "sheet.suspension.height_after",
+        "kind": "measure",
+        "essential": false,
+        "unit": "cm",
+        "sort": 70
+      }
+    ]
+  },
+  {
+    "type": "electrical",
+    "default_inspection_key": "inspection.default.electrical",
+    "fields": [
+      {
+        "key": "location",
+        "label_key": "sheet.field.location",
+        "kind": "option",
+        "essential": true,
+        "sort": 10
+      },
+      {
+        "key": "power_source",
+        "label_key": "sheet.electrical.power_source",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "fuse_amps",
+        "label_key": "sheet.electrical.fuse_amps",
+        "kind": "measure",
+        "essential": true,
+        "unit": "a",
+        "sort": 30
+      },
+      {
+        "key": "fuse_location",
+        "label_key": "sheet.electrical.fuse_location",
+        "kind": "text",
+        "essential": true,
+        "sort": 40
+      },
+      {
+        "key": "wiring",
+        "label_key": "sheet.electrical.wiring",
+        "kind": "option",
+        "essential": true,
+        "options": [
+          "direct",
+          "switched"
+        ],
+        "sort": 50
+      },
+      {
+        "key": "brand",
+        "label_key": "sheet.field.brand",
+        "kind": "text",
+        "essential": false,
+        "sort": 60
+      },
+      {
+        "key": "product",
+        "label_key": "sheet.field.product",
+        "kind": "text",
+        "essential": false,
+        "sort": 70
+      },
+      {
+        "key": "wire_gauge",
+        "label_key": "sheet.electrical.wire_gauge",
+        "kind": "text",
+        "essential": false,
+        "sort": 80
+      }
+    ]
+  },
+  {
+    "type": "accessory",
+    "default_inspection_key": "inspection.default.accessory",
+    "fields": [
+      {
+        "key": "location",
+        "label_key": "sheet.field.location",
+        "kind": "option",
+        "essential": true,
+        "sort": 10
+      },
+      {
+        "key": "brand",
+        "label_key": "sheet.field.brand",
+        "kind": "text",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "product",
+        "label_key": "sheet.field.product",
+        "kind": "text",
+        "essential": true,
+        "sort": 30
+      },
+      {
+        "key": "capacity",
+        "label_key": "sheet.accessory.capacity",
+        "kind": "text",
+        "essential": false,
+        "sort": 40
+      },
+      {
+        "key": "spec",
+        "label_key": "sheet.accessory.spec",
+        "kind": "text",
+        "essential": false,
+        "sort": 50
+      },
+      {
+        "key": "weight_kg",
+        "label_key": "sheet.accessory.weight_kg",
+        "kind": "measure",
+        "essential": false,
+        "unit": "kg",
+        "sort": 60
+      },
+      {
+        "key": "power_source",
+        "label_key": "sheet.accessory.power_source",
+        "kind": "text",
+        "essential": false,
+        "sort": 70
+      },
+      {
+        "key": "fuse_amps",
+        "label_key": "sheet.accessory.fuse_amps",
+        "kind": "measure",
+        "essential": false,
+        "unit": "a",
+        "sort": 80
+      },
+      {
+        "key": "fuse_location",
+        "label_key": "sheet.accessory.fuse_location",
+        "kind": "text",
+        "essential": false,
+        "sort": 90
+      },
+      {
+        "key": "wiring",
+        "label_key": "sheet.accessory.wiring",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "direct",
+          "switched"
+        ],
+        "sort": 100
+      }
+    ]
+  },
+  {
+    "type": "service",
+    "default_inspection_key": "inspection.default.service",
+    "fields": [
+      {
+        "key": "description",
+        "label_key": "sheet.service.description",
+        "kind": "text",
+        "essential": true,
+        "sort": 10
+      },
+      {
+        "key": "component",
+        "label_key": "sheet.field.component",
+        "kind": "option",
+        "essential": true,
+        "sort": 20
+      },
+      {
+        "key": "parts_used",
+        "label_key": "sheet.service.parts_used",
+        "kind": "text",
+        "essential": false,
+        "sort": 30
+      },
+      {
+        "key": "oil_level",
+        "label_key": "sheet.service.oil_level",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "ok",
+          "low",
+          "not_checked"
+        ],
+        "sort": 40
+      },
+      {
+        "key": "tires_state",
+        "label_key": "sheet.service.tires_state",
+        "kind": "option",
+        "essential": false,
+        "options": [
+          "ok",
+          "attention",
+          "not_checked"
+        ],
+        "sort": 50
+      }
+    ]
+  }
+]

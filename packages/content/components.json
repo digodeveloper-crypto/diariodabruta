@@ -1,0 +1,163 @@
+[
+  {
+    "code": "cmp_motor",
+    "name": "Motor",
+    "optional": false,
+    "system": "motor",
+    "sort": 10
+  },
+  {
+    "code": "cmp_arrefecimento",
+    "name": "Arrefecimento",
+    "optional": false,
+    "system": "arrefecimento",
+    "sort": 20
+  },
+  {
+    "code": "cmp_combustivel",
+    "name": "Sistema de combustível",
+    "optional": false,
+    "system": "combustível",
+    "sort": 30
+  },
+  {
+    "code": "cmp_admissao",
+    "name": "Admissão de ar",
+    "optional": false,
+    "system": "admissão",
+    "sort": 40
+  },
+  {
+    "code": "cmp_turbo",
+    "name": "Turbo e intercooler",
+    "optional": true,
+    "system": "admissão",
+    "sort": 50
+  },
+  {
+    "code": "cmp_escape",
+    "name": "Escapamento",
+    "optional": false,
+    "system": "escape",
+    "sort": 60
+  },
+  {
+    "code": "cmp_embreagem",
+    "name": "Embreagem",
+    "optional": true,
+    "system": "transmissão",
+    "sort": 70
+  },
+  {
+    "code": "cmp_cambio",
+    "name": "Câmbio",
+    "optional": false,
+    "system": "transmissão",
+    "sort": 80
+  },
+  {
+    "code": "cmp_caixa_transferencia",
+    "name": "Caixa de transferência",
+    "optional": false,
+    "system": "transmissão",
+    "sort": 90
+  },
+  {
+    "code": "cmp_cardans",
+    "name": "Cardans",
+    "optional": false,
+    "system": "transmissão",
+    "sort": 100
+  },
+  {
+    "code": "cmp_diferencial_dianteiro",
+    "name": "Diferencial dianteiro",
+    "optional": false,
+    "system": "eixos",
+    "sort": 110
+  },
+  {
+    "code": "cmp_diferencial_traseiro",
+    "name": "Diferencial traseiro",
+    "optional": false,
+    "system": "eixos",
+    "sort": 120
+  },
+  {
+    "code": "cmp_semieixos_cubos",
+    "name": "Semieixos e cubos de roda",
+    "optional": false,
+    "system": "eixos",
+    "sort": 130
+  },
+  {
+    "code": "cmp_suspensao_dianteira",
+    "name": "Suspensão dianteira",
+    "optional": false,
+    "system": "suspensão",
+    "sort": 140
+  },
+  {
+    "code": "cmp_suspensao_traseira",
+    "name": "Suspensão traseira",
+    "optional": false,
+    "system": "suspensão",
+    "sort": 150
+  },
+  {
+    "code": "cmp_direcao",
+    "name": "Direção",
+    "optional": false,
+    "system": "direção",
+    "sort": 160
+  },
+  {
+    "code": "cmp_freios",
+    "name": "Freios",
+    "optional": false,
+    "system": "freios",
+    "sort": 170
+  },
+  {
+    "code": "cmp_rodas_pneus",
+    "name": "Rodas e pneus",
+    "optional": false,
+    "system": "rodas",
+    "sort": 180
+  },
+  {
+    "code": "cmp_eletrica",
+    "name": "Sistema elétrico",
+    "optional": false,
+    "system": "elétrica",
+    "sort": 190
+  },
+  {
+    "code": "cmp_carroceria",
+    "name": "Carroceria",
+    "optional": false,
+    "system": "carroceria",
+    "sort": 200
+  },
+  {
+    "code": "cmp_interior",
+    "name": "Interior",
+    "optional": false,
+    "system": "interior",
+    "sort": 210
+  },
+  {
+    "code": "cmp_recuperacao",
+    "name": "Recuperação e segurança",
+    "optional": false,
+    "system": "recuperação",
+    "sort": 220
+  },
+  {
+    "code": "cmp_camping",
+    "name": "Camping embarcado",
+    "optional": true,
+    "system": "camping embarcado",
+    "sort": 230
+  }
+]

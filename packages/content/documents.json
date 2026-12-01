@@ -1,0 +1,22 @@
+[
+  {
+    "code": "doc_licenciamento",
+    "name": "Licenciamento",
+    "period_months": 12
+  },
+  {
+    "code": "doc_ipva",
+    "name": "IPVA",
+    "period_months": 12
+  },
+  {
+    "code": "doc_seguro",
+    "name": "Seguro",
+    "period_months": null
+  },
+  {
+    "code": "doc_cnh",
+    "name": "CNH",
+    "period_months": null
+  }
+]
