@@ -591,3 +591,14 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Fora desta decisão:** o identificador do iPhone, que é da 1.0.0, e a chave de assinatura definitiva do Android, que o responsável decide a partir da proposta da B4 (D-053).
 - **Motivo:** segue o costume de usar o domínio principal ao contrário (o PRD, em PLT-16, traz `diariodabruta.com.br`), com "app" no fim, o que deixa espaço para outro app da mesma marca.
 - **Alternativas apresentadas:** `br.com.diariodabruta`, sem o "app"; decidir depois, com a fase 1 da B4 seguindo só com identificador de teste.
+
+## D-060. Três pontos da baseline decididos pelo responsável: uso severo, faixa de prazo e voz do checklist (C2b, C4, C5; BAS-01, CHK-11)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável, em três perguntas do orquestrador, depois da integração da C2b.
+- **Decisão:**
+  1. O fator de uso severo continua nulo. O app não encurta prazo por uso severo enquanto não houver fonte que sustente o ajuste para todos os intervalos. Fecha o ponto aberto da D-046.
+  2. Quando a fonte dá uma faixa, o intervalo gravado é o menor valor, e a faixa inteira fica no relatório. Fecha o ponto aberto da D-045.
+  3. As instruções de inspeção sem ligação com segurança ficam na voz do carro; as de segurança e as perguntas de coerência ficam neutras. Fecha o ponto aberto da D-048.
+- **Motivo:** nos três, o responsável ficou com o que a C2b entregou e o QA aprovou.
+- **Alternativas apresentadas:** fator de 0,50 para todos os prazos, ou só para óleo do motor, filtro de óleo e filtro de ar, o que mudaria a regra de cálculo da spec; o maior valor da faixa, ou tirar os 7 prazos com faixa; o checklist inteiro em texto neutro.
+- **Segue aberto:** a marcação de segurança (D-047), com os pivôs da suspensão, e as demais dúvidas de `packages/content/reports/estrutura.md`, para a aprovação dos itens de segurança na C5.
