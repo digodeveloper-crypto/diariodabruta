@@ -638,6 +638,191 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Alternativas apresentadas:** as duas provas de IA em Sonnet 5.5; as duas em Opus 5.5; deixar como estava.
 - **Números:** B3f, de D-074 a D-078. Vaga do ambiente local (D-017): B3f na 6.
 
+## D-074. Página pública da oficina por link: o que foi provado (B3f; DEF-03, PLT-07)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da B3f.
+- **O que foi montado, só no ramo da tarefa:**
+  - Uma migração de prova (`0020306_prova_link_oficina.sql`) com quatro tabelas:
+    - `shop_confirmation`, com os nomes da spec. Ficam de fora as chaves estrangeiras para `vehicle`, `visit` e `record`, que ainda não existem.
+    - `config_public` e `config_private`, só com `shop_link_days` e `rl_link_attempts_per_hour`.
+    - `rate_counter`, numa forma simplificada: uma chave única no lugar de `scope` e `subject`.
+  - Nas quatro, a segurança por linha é ligada na mesma migração, sem nenhuma política, e só a credencial de serviço tem permissão.
+  - Pela seção 3.1 da spec, `config_public` é do conjunto Global (sincronizado, só leitura). As outras três são de "não sincroniza". Na prova, `config_public` fica fora da sincronização porque só as funções a leem. A tabela definitiva, com a política de leitura e a entrada na sincronização, é da B7, que segue a seção 16 da spec.
+  - Quatro funções com o contrato da seção 8.3: `shop_link_create`, `shop_link_revoke`, `shop_link_view` e `shop_link_answer`. As duas últimas são públicas.
+  - A página da oficina, em `apps/public/prova`, servida por um servidor local que grava registro de acesso, no lugar do Cloud Run.
+  - O roteiro `provar.mjs`, que dirige um Chrome sem janela, com perfil novo, sem cookie e sem sessão.
+- **Como o link funciona:**
+  - O código tem 256 bits, em base64url. O banco guarda só o SHA-256 dele (`token_hash`).
+  - O endereço é `/oficina#<código>`. A página lê o fragmento, tira o código da barra e do histórico do navegador e o manda às funções no corpo de um POST.
+  - A validade vem de `config_public.shop_link_days`. Chave ausente faz a função devolver `unavailable`.
+  - O dono revoga o link. Um link novo para o mesmo alvo encerra o pendente.
+  - Sobre o uso único:
+    - A leitura não gasta o uso.
+    - A resposta trava a linha (`for update`) e só vale com o link `pending`.
+  - A marcação `self` segue a OFI-11: sessão de quem criou, ou resumo de rede e navegador igual ao de quem criou.
+  - Depois da transação, o dono recebe e-mail pela interface única (D-077). Se o envio falhar, a resposta continua gravada.
+- **Proteções da página:**
+  - título e descrição genéricos;
+  - `noindex` na página e no cabeçalho;
+  - `Referrer-Policy: no-referrer`;
+  - política de conteúdo que só deixa carregar da própria página e falar com as funções;
+  - nada de terceiros, sem cookie, `no-store`.
+- **O que passou: 49 de 49 itens, em 3 rodadas seguidas.** Os testes `pnpm test:g` (16 de 16) também passaram com as tabelas de prova no ar.
+  - **Link e banco:** a página abre pelo link no navegador sem sessão e grava a confirmação. O banco tem o resumo, e o código não está em nenhuma coluna.
+  - **Pedidos do navegador:** nenhum leva o código no endereço nem leva `Referer`. O código só vai no corpo das duas chamadas às funções.
+  - **Respostas:**
+    - segunda resposta: `conflict_state`;
+    - "não reconheço" grava `not_recognized`;
+    - confirmar sem telefone: `invalid`, e o link fica pendente;
+    - `self` pelos dois caminhos.
+  - **Revogação e validade:**
+    - revogar sem sessão: `unauthenticated`;
+    - revogar por outra conta: `not_allowed`;
+    - revogar link já respondido: `conflict_state`;
+    - link revogado ou código inventado: `not_found`;
+    - link vencido: `expired`.
+  - **Limites e acesso ao banco:**
+    - a 11ª tentativa na hora, do mesmo endereço, devolve `rate_limited`;
+    - a API do banco não entrega `shop_confirmation`: nem sem sessão (401), nem ao dono (403).
+  - **E-mails:** o dono recebe um por resposta, sem link e sem o código.
+- **Prova de que o código não aparece nos registros de acesso:**
+  - O roteiro junta o registro do servidor da página e os registros de todos os contêineres do ambiente desde o início da rodada: gateway das funções, funções, banco, login, API do banco, arquivos, caixa de e-mails e sincronização.
+  - Nenhum dos 9 códigos da rodada aparece neles, nem o resumo de nenhum.
+  - Controle: um marcador posto de propósito na consulta do endereço aparece no registro da página e no do gateway. Ou seja, a busca acharia o código se ele estivesse no endereço.
+- **Conclusão para a tabela de decisões da seção 2:** nesta parte a prova passou. A página pública abre por link sem conta e grava a confirmação, e o código fica fora dos registros de acesso. Fica para o Cloud Run de verdade (B4, B8) repetir a mesma busca no registro de acesso do serviço.
+
+## D-075. Pontos pequenos decididos na prova da página da oficina (B3f; DEF-03, OFI-11)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da B3f. Valem para a prova; a F3-02 confirma ou troca.
+- **Decisão:**
+  1. Link revogado responde `not_found`, e não `expired`. Quem tem o código não fica sabendo que houve link. A spec lista só `not_found` e `expired` para `shop_link_view`.
+  2. Ler um link já respondido devolve só "já respondido", sem o conteúdo da resposta. A página não mostra o formulário de novo.
+  3. O limite de `rl_link_attempts_per_hour` conta toda chamada às funções públicas, certa ou errada, por endereço de rede, numa janela de uma hora. A chave em `rate_counter` guarda só o SHA-256 do endereço. Um uso normal gasta 2 ou 3 chamadas.
+  4. `creator_hash` e `opener_hash` são o SHA-256 de "endereço de rede | navegador", sem sal.
+  5. As funções conferem a sessão elas mesmas, com as chaves públicas do login, como na B3a. Por isso ficam com `verify_jwt` desligado: as públicas não têm sessão.
+  6. As respostas das funções liberam CORS para qualquer origem, sem cookie nem credencial do navegador. A origem da página em produção só se conhece no Cloud Run.
+- **Pontos para o orquestrador:**
+  - O item 4 deixa o resumo comparável entre linhas. Um sal secreto em `config_private` impediria isso e não muda a regra da OFI-11. Proponho que a F3-02 decida.
+  - O item 3 depende de o endereço de quem chama chegar certo pelo gateway (`x-forwarded-for`). Isso precisa ser conferido na produção.
+- **Alternativas:** contar só as tentativas com código errado (deixa ler sem limite quem tem um código válido); devolver o conteúdo da resposta na releitura (expõe o nome da oficina a quem só tem o link).
+
+## D-076. Fornecedor de e-mail transacional: Resend (B3f; PLT-07)
+
+- **Data:** 01/12/2026. **Proposto por:** agente da B3f. **Situação:** o responsável criou a conta no Resend em 01/12/2026; o teste está na D-078. A conta e o aceite do contrato são dele.
+- **Comparação,** só com páginas oficiais lidas em 01/12/2026:
+
+| Fornecedor | Grátis | 1º pago | Sem domínio próprio | Região | Contrato de dados (DPA) | Cartão no cadastro |
+| --- | --- | --- | --- | --- | --- | --- |
+| Resend | 3.000/mês, 100/dia, sem prazo | US$ 20 (50 mil) | Só do remetente de teste para o e-mail da própria conta | EUA, UE, São Paulo, Tóquio (por domínio) | Vale com o aceite; cláusulas-padrão; não cita a LGPD | Não |
+| Brevo | 300/dia, com a marca no rodapé | a partir de US$ 9 | Qualquer destino, mas troca o remetente por um endereço dela | UE | Parte dos termos; cláusulas-padrão; não cita a LGPD | Não, mas a conta passa por aprovação |
+| Amazon SES | Créditos de US$ 200 | US$ 0,10 por mil | Só para endereços verificados (modo de teste, até 200/dia) | São Paulo e UE | Parte dos termos; cita a LGPD | Sim (as páginas se contradizem) |
+| Postmark | 100/mês | US$ 15 (10 mil) | Não aceita cadastro nem remetente Gmail | EUA | Parte dos termos; não cita a LGPD | Não confirmado |
+| Mailgun | 100/dia | US$ 15 (10 mil) | Até 5 destinatários autorizados | EUA ou UE | Não confirmado | Não, mas exige celular por SMS |
+| MailerSend | 500/mês | US$ 7 (5 mil) | 2 destinatários | UE | Parte dos termos | Sim |
+| SendGrid | Teste de 60 dias | US$ 19,95 | Remetente único, só para teste | Não confirmado | Não confirmado | Não |
+| Mailtrap | 4.000/mês, 150/dia | US$ 15 (10 mil) | Só para o e-mail da conta | EUA | Parte dos termos | Não |
+
+- **Reputação de entrega:** nenhum dos oito publica taxa de entrega comparável nas páginas lidas. Nos planos de entrada, os IPs são compartilhados.
+- **Proposta: Resend.**
+  - Entrega o e-mail de teste amanhã, sem domínio e sem cartão: do remetente `onboarding@resend.dev` para o e-mail da própria conta.
+  - Quando o domínio chegar (L-06), o domínio pode ser criado na região de São Paulo, e a chamada não muda: só o remetente.
+  - Tem chave que só envia (`sending_access`), que depois pode ser restrita ao domínio.
+  - A API é um POST HTTP simples, que a função faz com `fetch`, sem biblioteca.
+- **Pontos para o responsável decidir:**
+  1. O contrato de dados do Resend usa cláusulas-padrão, mas não cita a LGPD.
+     - O processamento principal e os subprocessadores ficam nos EUA. Entre os subprocessadores estão a AWS, o Supabase e dois fornecedores de IA.
+     - O Resend trata como controlador próprio os dados de conta e de uso.
+     - O único da lista que cita a LGPD é o Amazon SES, mas ele pede cartão, revisão manual para sair do modo de teste e uma integração mais pesada.
+  2. O grátis tem teto de 100 e-mails por dia; acima disso, US$ 20 por mês.
+  3. Sem domínio, nenhum dos fornecedores entrega a qualquer pessoa sem restrição, salvo o Brevo, que troca o remetente e avisa que pode cair no spam. Os e-mails para usuários de verdade dependem do domínio (L-06).
+- **Fontes:**
+  - Resend:
+    - https://resend.com/pricing
+    - https://resend.com/docs/dashboard/domains/regions
+    - https://resend.com/legal/dpa
+    - https://resend.com/legal/subprocessors
+    - https://resend.com/docs/knowledge-base/403-error-resend-dev-domain
+    - https://resend.com/docs/api-reference/api-keys/create-api-key
+    - https://resend.com/docs/api-reference/emails/send-email
+  - Brevo:
+    - https://www.brevo.com/pricing/
+    - https://www.brevo.com/legal/termsofuse/
+    - https://help.brevo.com/hc/en-us/articles/14925263522578
+  - Amazon SES:
+    - https://aws.amazon.com/ses/pricing/
+    - https://docs.aws.amazon.com/ses/latest/dg/request-production-access.html
+    - https://aws.amazon.com/compliance/brazil-data-privacy/
+  - Postmark:
+    - https://postmarkapp.com/pricing
+    - https://postmarkapp.com/blog/why-cant-i-use-gmail-address
+  - Mailgun:
+    - https://www.mailgun.com/pricing/
+    - https://documentation.mailgun.com/docs/mailgun/user-manual/domains/domains-sandbox
+  - MailerSend:
+    - https://www.mailersend.com/pricing
+    - https://www.mailersend.com/help/sandbox-mode-and-the-professional-trial
+  - SendGrid:
+    - https://support.sendgrid.com/hc/en-us/articles/35270136965403
+    - https://www.twilio.com/docs/sendgrid/ui/sending-email/sender-verification
+  - Mailtrap:
+    - https://mailtrap.io/pricing/
+    - https://docs.mailtrap.io/general/sending-domain
+- **Alternativas apresentadas:** Amazon SES, se o contrato precisar citar a LGPD; Brevo, se o teste precisar chegar a outro endereço antes do domínio.
+
+## D-077. Interface única de envio de e-mail e onde fica a chave (B3f; PLT-07, DEF-05)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da B3f.
+- **Decisão:**
+  - **A interface:** as funções só chamam `sendEmail({ to, subject, text, tag })`. Quem entrega é escolhido pela configuração do servidor (`EMAIL_DRIVER`):
+    - `local`: a caixa de e-mails do ambiente local (D-022), pela API de envio dela;
+    - `resend`: o fornecedor proposto na D-076.
+  - **Em caso de erro:** só o código HTTP e o nome do fornecedor vão para o registro, nunca o corpo nem a chave.
+  - **Conteúdo do e-mail:** só texto, sem link nem botão que execute ação (seção 10, TRF-03).
+  - **A função de teste (`prova_email_send`):**
+    - exige sessão;
+    - envia para o e-mail da conta, ou para `EMAIL_TEST_TO`, posto pelo responsável no servidor;
+    - nunca envia para um endereço vindo da chamada.
+  - **Onde a chave fica no ambiente local:**
+    - O arquivo é `C:\Users\T-GAMER\.diariodabruta\email.env`, fora de qualquer repositório.
+    - `pnpm local:up` lê o arquivo e passa os valores às funções como segredos do servidor.
+    - Sem o arquivo, vale a caixa local.
+    - A saída das ferramentas esconde a chave.
+  - **Em produção (B8):** a chave vai direto do painel do Resend para os segredos das funções no Supabase, pelo responsável.
+- **Provado:**
+  - Pela caixa local, o e-mail ao dono e o e-mail de teste chegam.
+  - Pelo Resend, o e-mail de teste saiu em 01/12/2026 (D-078).
+- **Limite conhecido:** no ambiente local, quem tem acesso ao Docker desta máquina vê os segredos das funções pela inspeção do contêiner. Vale o mesmo cuidado da D-022.
+- **Passo a passo para o responsável (amanhã):**
+  1. Entrar em https://resend.com e criar a conta com o e-mail onde quer receber o teste. Não pede cartão. Aceitar os termos é decisão sua.
+  2. Confirmar o cadastro pelo e-mail que chegar.
+  3. No painel, abrir "API Keys" e criar uma chave com o nome `diariodabruta-local`.
+  4. Em "Permission", escolher "Sending access", a que só envia. Nunca "Full access".
+  5. Copiar a chave, que começa com `re_`, sem colar em conversa, captura de tela nem arquivo do projeto.
+  6. Criar a pasta `C:\Users\T-GAMER\.diariodabruta`, se não existir, e nela o arquivo `email.env`, com cinco linhas:
+     - `EMAIL_DRIVER=resend`
+     - `EMAIL_API_KEY=` seguido da chave
+     - `EMAIL_FROM=onboarding@resend.dev`
+     - `EMAIL_FROM_NAME=Diário da Bruta`
+     - `EMAIL_TEST_TO=` seguido do e-mail da conta do Resend
+  7. Avisar o orquestrador. O agente reinicia o ambiente e manda o e-mail de teste, sem nunca abrir o arquivo.
+
+## D-078. E-mail de teste pelo Resend: o que foi provado (B3f; PLT-07)
+
+- **Data:** 01/12/2026. **Registrado por:** agente da B3f. A conta no Resend, a chave e o arquivo `email.env` são do responsável (D-077).
+- **O que foi feito:**
+  1. Com o arquivo do responsável no lugar, o agente subiu o ambiente local na vaga 6. O ambiente leu o arquivo e passou os valores às funções como segredos do servidor.
+  2. O agente rodou `apps/public/prova/email-real.mjs`, que entra com uma conta de teste e chama `prova_email_send`.
+  3. A função mandou o e-mail pela mesma interface única das outras funções (`sendEmail`), com `EMAIL_DRIVER=resend`. O código não mudou: só a configuração.
+- **Resultado:**
+  - O Resend aceitou o envio e devolveu o identificador `01a23429-d9d5-7bb9-b481-5394962ca92d`.
+  - A chave não apareceu na saída, nos registros nem no repositório.
+  - Uma consulta ao estado da entrega foi recusada pelo Resend com `restricted_api_key`. A recusa confirma que a chave só envia, como pede a D-077. Por isso, quem confere a chegada é o responsável: na caixa de entrada do e-mail da conta ou no painel do Resend, em "Emails".
+- **Conclusão para a tabela de decisões da seção 2:** o e-mail transacional está provado pela interface única, na caixa local e no Resend.
+- **O que fica para depois, com login do responsável:**
+  - O domínio `diariodabruta.com.br` já existe (D-087). Falta verificá-lo no Resend, com os registros de DNS criados na Hostinger, de preferência na região de São Paulo (D-076).
+  - Depois disso, só `EMAIL_FROM` muda, e o e-mail pode ir a qualquer destinatário.
+  - Em produção, a chave vai do painel do Resend direto para os segredos das funções no Supabase (B8).
+
 ## D-079. B3e: prova no celular simulado agora, aparelhos de verdade depois (B3e; LEM-08)
 
 - **Data:** 01/12/2026. **Decidido por:** responsável.
