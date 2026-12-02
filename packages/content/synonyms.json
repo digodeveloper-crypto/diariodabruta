@@ -985,6 +985,11 @@
     "kind": "misspelling"
   },
   {
+    "text": "óleo do câmbio automático",
+    "item_code": "itm_oleo_cambio",
+    "kind": "popular"
+  },
+  {
     "text": "óleo da reduzida",
     "item_code": "itm_oleo_caixa_transferencia",
     "kind": "popular"
@@ -1495,6 +1500,11 @@
     "kind": "misspelling"
   },
   {
+    "text": "bucha do câmbio",
+    "item_code": "itm_trambulador",
+    "kind": "popular"
+  },
+  {
     "text": "resfriador de óleo do câmbio",
     "item_code": "itm_radiador_oleo_cambio",
     "kind": "popular"
@@ -1976,6 +1986,11 @@
   },
   {
     "text": "diferencial bloqueado",
+    "item_code": "itm_bloqueio_diferencial",
+    "kind": "popular"
+  },
+  {
+    "text": "trava de diferencial",
     "item_code": "itm_bloqueio_diferencial",
     "kind": "popular"
   },
@@ -2743,6 +2758,11 @@
     "text": "mola helicoidau",
     "item_code": "itm_mola_helicoidal",
     "kind": "misspelling"
+  },
+  {
+    "text": "molas",
+    "item_code": "itm_mola_helicoidal",
+    "kind": "popular"
   },
   {
     "text": "molejo",
@@ -6195,6 +6215,11 @@
     "kind": "popular"
   },
   {
+    "text": "acendedor na caçamba",
+    "item_code": "itm_tomada_12v",
+    "kind": "popular"
+  },
+  {
     "text": "carregador USB",
     "item_code": "itm_tomada_usb",
     "kind": "popular"
@@ -7115,6 +7140,36 @@
     "kind": "misspelling"
   },
   {
+    "text": "luz interna",
+    "item_code": "itm_iluminacao_interna",
+    "kind": "popular"
+  },
+  {
+    "text": "iluminação interna led",
+    "item_code": "itm_iluminacao_interna",
+    "kind": "popular"
+  },
+  {
+    "text": "luz de teto",
+    "item_code": "itm_iluminacao_interna",
+    "kind": "popular"
+  },
+  {
+    "text": "luz de cortesia",
+    "item_code": "itm_iluminacao_interna",
+    "kind": "popular"
+  },
+  {
+    "text": "plafon",
+    "item_code": "itm_iluminacao_interna",
+    "kind": "popular"
+  },
+  {
+    "text": "iluminassão interna",
+    "item_code": "itm_iluminacao_interna",
+    "kind": "misspelling"
+  },
+  {
     "text": "luz estroboscópica",
     "item_code": "itm_sinalizador_luminoso",
     "kind": "popular"
@@ -7406,11 +7461,6 @@
   },
   {
     "text": "radiador de água",
-    "item_code": "itm_radiador",
-    "kind": "popular"
-  },
-  {
-    "text": "limpeza do radiador",
     "item_code": "itm_radiador",
     "kind": "popular"
   },
@@ -7773,6 +7823,11 @@
     "text": "limpesa do arrefecimento",
     "item_code": "itm_limpeza_arrefecimento",
     "kind": "misspelling"
+  },
+  {
+    "text": "limpeza do radiador",
+    "item_code": "itm_limpeza_arrefecimento",
+    "kind": "popular"
   },
   {
     "text": "relé do eletroventilador",
@@ -9990,6 +10045,11 @@
     "kind": "misspelling"
   },
   {
+    "text": "downpipe",
+    "item_code": "itm_escapamento_esportivo",
+    "kind": "popular"
+  },
+  {
     "text": "abraçadeira de escape",
     "item_code": "itm_abracadeira_escapamento",
     "kind": "popular"
@@ -10248,6 +10308,11 @@
     "text": "santo antonho",
     "item_code": "itm_santo_antonio",
     "kind": "misspelling"
+  },
+  {
+    "text": "gaiola de proteção",
+    "item_code": "itm_santo_antonio",
+    "kind": "popular"
   },
   {
     "text": "lona marítima",
@@ -12550,6 +12615,11 @@
     "kind": "misspelling"
   },
   {
+    "text": "cinta de recuperação",
+    "item_code": "itm_cinta_reboque",
+    "kind": "popular"
+  },
+  {
     "text": "manilha de reboque",
     "item_code": "itm_manilha",
     "kind": "popular"
@@ -12783,6 +12853,11 @@
     "text": "conpressor de ar",
     "item_code": "itm_compressor_ar",
     "kind": "misspelling"
+  },
+  {
+    "text": "compressor de ar portátil",
+    "item_code": "itm_compressor_ar",
+    "kind": "popular"
   },
   {
     "text": "polia de resgate",

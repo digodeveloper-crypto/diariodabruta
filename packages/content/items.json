@@ -2170,6 +2170,16 @@
     "system": "elétrica"
   },
   {
+    "code": "itm_iluminacao_interna",
+    "name": "Iluminação interna",
+    "sheet_type": "electrical",
+    "default_component": "cmp_eletrica",
+    "simple_service": false,
+    "has_expiry": false,
+    "safety": false,
+    "system": "elétrica"
+  },
+  {
     "code": "itm_sinalizador_luminoso",
     "name": "Sinalizador luminoso",
     "sheet_type": "electrical",
