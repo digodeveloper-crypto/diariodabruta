@@ -7,11 +7,15 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test:g": "vitest run --config vitest.config.ts",
     "test:s": "vitest run --config vitest.s.config.ts",
-    "seed": "node seed/semear.ts"
+    "seed": "node seed/semear.ts",
+    "test:alvos": "node catalogo/alvos-web.mjs",
+    "test:alvos:android": "node catalogo/alvos-android.mjs",
+    "test:trava": "node catalogo/trava-producao.mjs"
   },
   "devDependencies": {
     "@powersync/node": "catalog:",
     "@types/node": "24.19.2",
+    "playwright-core": "catalog:",
     "typescript": "catalog:",
     "undici": "catalog:",
     "vitest": "catalog:"

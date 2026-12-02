@@ -1,0 +1,19 @@
+{
+  "voz.assinatura": "— {nickname}",
+  "voz.balao.exemplo": "Meu filtro de ar venceu e o óleo do motor vence em 600 km. O resto tá anotado.",
+  "voz.cadastro.exemplo": {
+    "bruta": "Tô quase pronta pra trilha.",
+    "bruto": "Tô quase pronto pra trilha.",
+    "custom": "Quase tudo certo pra trilha."
+  },
+  "voz.checklist.resumo": {
+    "bruta": "Faltam {n} itens pra eu ficar pronta.",
+    "bruto": "Faltam {n} itens pra eu ficar pronto.",
+    "custom": "Faltam {n} itens pra tudo ficar certo."
+  },
+  "voz.lembrete.exemplo": "Meu filtro de ar venceu. Troca ele antes da próxima poeira?",
+  "voz.na_trilha.faixa": "Na trilha",
+  "voz.na_trilha.frase": "Antes de me levar para a lama, confere isso aqui.",
+  "voz.notificacao.texto": "Meu filtro de ar venceu. Dá uma olhada nele?",
+  "voz.notificacao.titulo": "{nickname}"
+}

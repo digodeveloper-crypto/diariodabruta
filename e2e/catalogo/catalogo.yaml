@@ -1,0 +1,25 @@
+# Roteiro Maestro do catálogo (B5): abre cada seção por link e confere o título e um componente de cada uma.
+# O APK precisa ter sido feito com EXPO_PUBLIC_CATALOGO=1. A conferência dos alvos de toque é do alvos-android.mjs.
+#   maestro --device <serial do emulador ddb-b5> test e2e/catalogo/catalogo.yaml
+# O serial muda a cada partida: ache o do ddb-b5 com `adb devices` e `adb -s <serial> emu avd name`. Nunca use o de outro projeto.
+appId: br.com.diariodabruta.app
+---
+- stopApp
+- openLink: diariodabruta://catalogo
+- assertVisible: "Catálogo de componentes"
+- assertVisible: "Todas as seções"
+- scrollUntilVisible:
+    element: "Botões"
+- tapOn: "Botões"
+- scrollUntilVisible:
+    element: "Registrar a troca"
+- tapOn: "Voltar ao índice"
+- openLink: diariodabruta://catalogo?secao=escolhas&apelido=bruto
+- assertVisible: "O Bruto"
+- openLink: diariodabruta://catalogo?secao=apelidos
+- scrollUntilVisible:
+    element: "Faltam 5 itens pra eu ficar pronta."
+- scrollUntilVisible:
+    element: "Faltam 5 itens pra eu ficar pronto."
+- scrollUntilVisible:
+    element: "Faltam 5 itens pra tudo ficar certo."

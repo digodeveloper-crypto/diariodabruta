@@ -1,0 +1,23 @@
+# Roteiro Maestro da casca de navegação (B5): a barra tem as cinco posições, abre no Carro e cada uma leva à sua tela.
+# Roda no emulador ddb-b5, com o APK feito por `pnpm build:android --abi x86_64`:
+#   maestro --device <serial do emulador ddb-b5> test e2e/catalogo/casca.yaml
+# O serial muda a cada partida: ache o do ddb-b5 com `adb devices` e `adb -s <serial> emu avd name`. Nunca use o de outro projeto.
+appId: br.com.diariodabruta.app
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Carro"
+- assertVisible: "Histórico"
+- assertVisible: "Lançar"
+- assertVisible: "Viagens"
+- assertVisible: "Conta"
+- tapOn: "Histórico"
+- assertVisible:
+    text: "Histórico"
+    enabled: true
+- tapOn: "Viagens"
+- assertVisible: "Esta tela chega numa próxima etapa."
+- tapOn: "Conta"
+- assertVisible: "Esta tela chega numa próxima etapa."
+- tapOn: "Carro"
+- assertVisible: "Esta tela chega numa próxima etapa."
