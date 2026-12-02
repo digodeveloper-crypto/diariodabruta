@@ -17,6 +17,7 @@
     "test:texts": "vitest run --passWithNoTests --project @diariodabruta/texts",
     "test:g": "pnpm --filter @diariodabruta/e2e run test:g",
     "test:s": "pnpm --filter @diariodabruta/e2e run test:s",
+    "test:alvos": "pnpm --filter @diariodabruta/e2e run test:alvos",
     "local:up": "node supabase/scripts/up.mjs",
     "local:down": "node supabase/scripts/down.mjs",
     "local:reset": "node supabase/scripts/reset.mjs",

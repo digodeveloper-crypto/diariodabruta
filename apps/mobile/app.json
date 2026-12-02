@@ -2,14 +2,34 @@
   "expo": {
     "name": "Diário da Bruta",
     "slug": "diariodabruta",
-    "version": "0.0.0",
-    "platforms": ["android", "web"],
+    "version": "0.0.1",
+    "platforms": [
+      "android",
+      "web"
+    ],
     "android": {
-      "package": "br.com.diariodabruta.app"
+      "package": "br.com.diariodabruta.app",
+      "versionCode": 1,
+      "allowBackup": false,
+      "permissions": [
+        "android.permission.INTERNET"
+      ],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ]
     },
     "web": {
       "bundler": "metro",
       "output": "single"
-    }
+    },
+    "scheme": "diariodabruta",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "./plugins/cmake-versao.js"
+    ]
   }
 }

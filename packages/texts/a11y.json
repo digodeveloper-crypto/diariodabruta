@@ -1,0 +1,20 @@
+{
+  "a11y.atualizar_odometro": "Atualizar o odômetro",
+  "a11y.carro": "A picape do veículo",
+  "a11y.carro_peca": "A picape com {peca} em destaque",
+  "a11y.disparar": "Tirar a foto",
+  "a11y.fechar": "Fechar",
+  "a11y.ficha_do_carro": "Ficha do carro",
+  "a11y.peca.admissao": "a admissão de ar",
+  "a11y.peca.cacamba": "a traseira",
+  "a11y.peca.diferenciais": "os dois diferenciais",
+  "a11y.peca.diferencial": "o diferencial",
+  "a11y.peca.guincho": "o guincho",
+  "a11y.peca.motor": "o motor",
+  "a11y.peca.pneus": "os pneus",
+  "a11y.peca.suspensao": "a suspensão",
+  "a11y.peca.tomada": "a tomada 12V",
+  "a11y.peca.transferencia": "a caixa de transferência",
+  "a11y.progresso": "{marcados} de {total} marcados",
+  "a11y.voltar": "Voltar"
+}

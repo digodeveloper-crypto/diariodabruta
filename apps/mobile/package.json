@@ -2,16 +2,37 @@
   "name": "@diariodabruta/mobile",
   "version": "0.0.0",
   "private": true,
+  "main": "expo-router/entry",
+  "expo": {
+    "autolinking": {
+      "exclude": ["react-native-gesture-handler", "react-native-reanimated", "react-native-worklets"]
+    }
+  },
   "scripts": {
     "build:android": "node scripts/build-android.mjs",
-    "build:web": "node scripts/build-web.mjs"
+    "build:web": "node scripts/build-web.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
+    "@diariodabruta/texts": "workspace:*",
     "@expo/metro-runtime": "catalog:",
     "expo": "catalog:",
+    "expo-constants": "catalog:",
+    "expo-font": "catalog:",
+    "expo-linking": "catalog:",
+    "expo-router": "catalog:",
+    "expo-status-bar": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "react-native": "catalog:",
+    "react-native-safe-area-context": "catalog:",
+    "react-native-screens": "catalog:",
+    "react-native-svg": "catalog:",
     "react-native-web": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
   }
 }
