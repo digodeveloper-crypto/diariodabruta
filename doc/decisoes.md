@@ -737,3 +737,21 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Consequência:** o PRD, a spec e o split precisam refletir o corte. Nenhum documento muda antes de o responsável ver o levantamento e decidir os pontos em aberto.
 - **Motivo:** simplificar o produto.
 - **Alternativas apresentadas:** terminar a B3c e decidir com o acerto medido nas notas reais; adiar a leitura de nota para depois da 1.0.0.
+
+## D-086. Alcance do corte: sai toda a IA no lançamento; a foto fica como anexo
+
+- **Data:** 01/12/2026. **Decidido por:** responsável, em quatro respostas ao orquestrador, depois do levantamento de impacto da D-085.
+- **1. Alcance:** sai toda a IA no lançamento. Foto lida por IA (nota, rótulo, etiqueta de pneu, hodômetro), voz e texto livre deixam de existir; todo lançamento é por formulário, item a item. A IA fica só no funil do dicionário (termo que não está na lista) e na pergunta sobre o carro.
+- **2. Comprovante:** a foto da nota ou do serviço continua podendo ser anexada ao registro, sem leitura. O nível "com evidência" continua valendo pelo anexo.
+- **3. Código da nota:** a leitura do código de barras ou QR da nota no aparelho sai também. Com ela saem a guarda da chave da nota e o aviso de nota repetida em outro veículo. Pode voltar numa versão futura.
+- **4. Plano pago:** a linha "lançamento por foto, voz e texto livre" sai da tabela. O pago fica com o que já sobra: veículos sem limite, mais espaço para fotos e documentos, checklist completo, relatório de venda e PDF, e motoristas convidados. A oferta por fim da cota de IA no lançamento some.
+- **Alternativas apresentadas:** cortar só a nota; cortar toda foto lida por IA e manter voz e texto livre; manter a leitura do código da nota, por câmera ou digitada; decidir o plano pago depois.
+- **Consequência:** o PRD, a spec e o split são revistos por um agente, com conferência do QA. O que os documentos deixarem em aberto por causa do corte (por exemplo, a cota do que resta de IA) volta ao responsável como pendência; ninguém inventa regra.
+- **Números:** revisão dos documentos, de D-088 a D-090.
+
+## D-087. Domínio do produto: diariodabruta.com.br
+
+- **Data:** 01/12/2026. **Informado por:** responsável.
+- **O que aconteceu:** o responsável comprou o domínio `diariodabruta.com.br` na Hostinger.
+- **O que isso permite:** remetente de e-mail no domínio próprio, depois de verificado no fornecedor de e-mail (registros de DNS criados pelo responsável na Hostinger), e endereço próprio para as páginas públicas e os links.
+- **O que não muda agora:** a prova B3f fecha primeiro com o remetente de teste do fornecedor, que não pede domínio. Ligar o domínio é passo posterior, com login do responsável.
