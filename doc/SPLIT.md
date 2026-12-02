@@ -51,14 +51,14 @@ Uma tarefa só conta como concluída quando está "integrada". Tarefas sem ramo 
 
 ## Visão geral das ondas
 
-São 41 ondas e 80 tarefas.
+São 41 ondas e 80 tarefas. Cinco delas foram cortadas em 01/12/2026 com a IA no lançamento (D-085, D-086): B3c, F2-03, F2-04a, F2-04b e F2-05. Ficam com o título e a marca, sem corpo, e as ondas 20, 21 e 22 ficaram sem tarefas.
 
 | Onda | Objetivo | Tarefas | Precisa estar pronto antes | Ponto de parada ao fim |
 | --- | --- | --- | --- | --- |
 | 0 | Criar o repositório. | B1 | Nada. | Não há. |
 | 1 | Pedir as 10 direções de identidade, subir o servidor local e começar a baseline. | D1, B2, C1, C3 | B1. | Escolha da identidade pelo responsável, ao fim de D1. Revisão da lista de frases de C3 pelo responsável. |
-| 2 | Pedir os 5 protótipos, levantar a primeira parte da baseline e provar os pontos de maior risco. | D2a, C2a, B3a, B3b, B3c, B3e | Identidade escolhida para D2a. B2 para as provas. C1 para C2a. Cinco notas fiscais reais para B3c. | Escolha do protótipo pelo responsável, ao fim de D2a. |
-| 3 | Escrever doc/DESIGN.md, completar a baseline, terminar as provas e publicar o serviço no Cloud Run. | D2b, C2b, B3d, B3f, B4 | Protótipo escolhido para D2b. C2a para C2b e B3d. B3a e B3b para B4. | Resultado da prova técnica e escolha dos fornecedores, quando B3a a B3f terminarem. |
+| 2 | Pedir os 5 protótipos, levantar a primeira parte da baseline e provar os pontos de maior risco. | D2a, C2a, B3a, B3b, B3c (cortada), B3e | Identidade escolhida para D2a. B2 para as provas. C1 para C2a. | Escolha do protótipo pelo responsável, ao fim de D2a. |
+| 3 | Escrever doc/DESIGN.md, completar a baseline, terminar as provas e publicar o serviço no Cloud Run. | D2b, C2b, B3d, B3f, B4 | Protótipo escolhido para D2b. C2a para C2b e B3d. B3a e B3b para B4. | Resultado da prova técnica e escolha dos fornecedores, quando B3a a B3f terminarem (a B3c foi cortada). |
 | 4 | Construir o tema e os componentes, a sync_apply completa e a base de produção. Fechar o teste de cobertura da baseline. | C4, B5, B7, B8 | doc/DESIGN.md no repositório para B5, B7 e B8. Prova técnica liberada pelo responsável para B7 e B8. C2b e C3 para C4. | Não há. |
 | 5 | Entregar a entrada com consentimento e aprovar os itens de segurança da baseline. | C5, B6 | B5 e B8 para B6. C4 para C5. | Aprovação dos itens de segurança da baseline pelo responsável (C5). |
 | 6 | Carregar a baseline nas tabelas do dicionário e entregar a busca local. | F1-02 | C5 aprovada e B7. | Não há. |
@@ -74,11 +74,11 @@ São 41 ondas e 80 tarefas.
 | 16 | Rodar a etapa inteira, marcar a versão e parar. | M-0.1.0 | Todas as tarefas F1 integradas. | Fim da etapa 1 (0.1.0). Só o responsável libera a etapa 2. |
 | 17 | Abrir as duas trilhas da etapa: a interface de IA com cota e a viagem com checklist. | F2-01, F2-08 | 0.1.0 validada pelo responsável (M-0.1.0). | Não há. |
 | 18 | Entregar o funil do dicionário, a pergunta sobre o carro e a volta da viagem. | F2-02, F2-06, F2-09 | F2-01 para F2-02 e F2-06. F2-08 para F2-09. | Não há. |
-| 19 | Entregar o lançamento por texto livre com revisão, e a promoção, a faxina e o painel do dicionário. | F2-03, F2-07 | F2-02. | Não há. |
-| 20 | Fazer o servidor ler nota, rótulo e hodômetro. | F2-04a | F2-03. Notas fiscais, rótulos e fotos de hodômetro reais cedidos pelo responsável. | Não há. |
-| 21 | Entregar câmera, leitura no aparelho, QR code e a revisão da nota. | F2-04b | F2-04a. | Não há. |
-| 22 | Entregar o lançamento por voz com transcrição. | F2-05 | F2-04b. Áudios reais cedidos pelo responsável. | Não há. |
-| 23 | Fazer foto, voz e termo novo esperarem na fila quando não há sinal. | F2-10 | F2-04b e F2-05. | Não há. |
+| 19 | Entregar a promoção, a faxina e o painel do dicionário. | F2-03 (cortada), F2-07 | F2-02. | Não há. |
+| 20 | Sem tarefas: F2-04a cortada (D-086). | Nenhuma | Nada. | Não há. |
+| 21 | Sem tarefas: F2-04b cortada (D-086). | Nenhuma | Nada. | Não há. |
+| 22 | Sem tarefas: F2-05 cortada (D-086). | Nenhuma | Nada. | Não há. |
+| 23 | Fazer o termo novo esperar na fila quando não há sinal. | F2-10 | F2-02. | Não há. |
 | 24 | Rodar a etapa inteira, marcar a versão e parar. | M-0.2.0 | Todas as tarefas F2 integradas. | Fim da etapa 2 (0.2.0). Só o responsável libera a etapa 3. |
 | 25 | Entregar a base comum de todo link público. | F3-01 | 0.2.0 validada (M-0.2.0). Plano de lançamento e testadores do período fechado definidos pelo responsável. | Não há. |
 | 26 | Entregar a confirmação da oficina no servidor e os motoristas convidados. | F3-02a, F3-03 | F3-01. | Não há. |
@@ -102,7 +102,7 @@ São 41 ondas e 80 tarefas.
 1. Criação do repositório no GitHub e proteção do ramo principal (B1): login.
 2. Escolha da identidade entre as 10 direções (fim de D1). Trava D2a.
 3. Revisão da lista de frases de teste (C3). Trava C4.
-4. Entrega das cinco notas fiscais reais e criação das contas e chaves dos fornecedores de IA e de e-mail (B3c, B3d, B3f): login, pagamento e aceite de contrato.
+4. Criação das contas e chaves dos fornecedores de IA e de e-mail (B3d, B3f): login, pagamento e aceite de contrato. As cinco notas fiscais reais deixaram de ser necessárias com a B3c cortada (D-085).
 5. Escolha do protótipo entre as 5 opções (fim de D2a). Trava D2b.
 6. Conta e serviço no Cloud Run (B4): login, pagamento e aceite de contrato.
 7. Aprovação de `doc/DESIGN.md` (D2b). Trava B5, B7 e B8, e com eles todo código definitivo do app.
@@ -110,7 +110,7 @@ São 41 ondas e 80 tarefas.
 9. Projeto de produção e fornecedor de e-mail em produção (B8), e login com Google (B6): login, pagamento e aceite de contrato.
 10. Aprovação dos itens de segurança da baseline (C5). Trava F1-02 e, com ela, a etapa 1.
 11. Fim da etapa 1, versão 0.1.0 (M-0.1.0). Trava a etapa 2.
-12. Entrega de notas fiscais, rótulos, fotos de hodômetro e áudios reais (antes de F2-04a e de F2-05).
+12. Cortado em 01/12/2026 (D-086): sem lançamento por IA, não há notas, rótulos, fotos de hodômetro nem áudios reais a entregar.
 13. Fim da etapa 2, versão 0.2.0 (M-0.2.0). Trava a etapa 3.
 14. Plano de lançamento e testadores do período fechado definidos (antes de F3-01).
 15. Aprovação do material da oficina (F3-08).
@@ -221,9 +221,9 @@ Ponto de parada ao fim: Escolha da identidade pelo responsável, ao fim de D1. R
 
 Objetivo: Pedir os 5 protótipos, levantar a primeira parte da baseline e provar os pontos de maior risco.
 
-Tarefas: D2a, C2a, B3a, B3b, B3c, B3e.
+Tarefas: D2a, C2a, B3a, B3b, B3c (cortada), B3e.
 
-Precisa estar pronto antes: Identidade escolhida para D2a. B2 para as provas. C1 para C2a. Cinco notas fiscais reais para B3c.
+Precisa estar pronto antes: Identidade escolhida para D2a. B2 para as provas. C1 para C2a.
 
 Ponto de parada ao fim: Escolha do protótipo pelo responsável, ao fim de D2a.
 
@@ -271,16 +271,7 @@ Ponto de parada ao fim: Escolha do protótipo pelo responsável, ao fim de D2a.
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (sincronização e segurança).
 - **Pronto quando:** Uma tela de prova lê e grava no banco local no emulador Android e no navegador. `doc/decisoes.md` registra o que foi medido e a proposta sobre banco cifrado e várias abas na web.
 
-#### B3c: Prova: foto de nota vira proposta, com custo medido
-
-- **O que entregar:** Provar que uma foto de nota vira registros propostos, com o texto lido no aparelho e a IA chamada só pelo servidor. Medir o custo por envio em pelo menos dois fornecedores, com as cinco notas reais cedidas pelo responsável, e rodar o subconjunto dos casos de teste da IA da seção 6. Propor fornecedor, modelo pequeno, modelo maior, modelo de transcrição, teto diário de gasto, `launch_confidence_min` e a configuração de não treino. O texto vindo da nota é dado, nunca instrução.
-- **Ramo:** `feature/IA-02-prova-nota`
-- **Pastas:** `doc/decisoes.md` e `e2e/ai/` (conjuntos de teste) no que sobe. Código de prova em `apps/mobile` e `supabase/`, só no ramo da tarefa.
-- **Ler:** Spec: 2 (prova técnica, linha B3c), 6, 11 (o que a LGPD pede), 15 (premissas marcadas "Prova técnica"), 16.2. PRD: IA-02, IA-14, IA-15, IA-18, PRV-06.
-- **Depende de:** B2. Travas: cinco notas fiscais reais cedidas pelo responsável; contas e chaves dos fornecedores de IA criadas pelo responsável (login, pagamento e aceite de contrato). Nenhuma chave em arquivo, conversa ou commit.
-- **Não roda junto com:** nenhuma
-- **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
-- **Pronto quando:** As cinco notas passam pela prova nos dois fornecedores. `doc/decisoes.md` traz, por fornecedor: custo por envio medido, acerto no subconjunto de testes, região dos serviços e como se garante o não treino (PRV-06). Traz também a proposta dos valores de `ai_model_small`, `ai_model_large`, `ai_model_transcribe`, `ai_daily_cost_cap_micros` e `launch_confidence_min`, e a resposta sobre a leitura de cupom térmico no aparelho.
+#### B3c: Prova: foto de nota vira proposta, com custo medido. Cortada (D-085, D-086)
 
 #### B3e: Prova: notificação local com o app fechado
 
@@ -401,7 +392,7 @@ Ponto de parada ao fim: Não há.
 - **O que entregar:** Escrever a função `sync_apply` completa da seção 8.2 da spec, com os dez passos de processamento e as regras de conflito R1 a R17 da seção 4, organizada com um módulo por tabela, para que cada feature acrescente a sua tabela sem editar o núcleo. Criar por migração `sync_op`, `rate_counter`, `config_public` e `config_private`, com todas as chaves da seção 16 e os valores decididos na prova técnica. Entregar as tabelas só locais da seção 3.7, o cliente de sincronização com a fila de envio, a função `plan_check` em `packages/core` respondendo "liberado" com `plan_enforced = false`, o papel de administrador por `admin_profile_ids` e as regras dos conjuntos de sincronização em `sync/`. O relógio do aparelho não decide conflito.
 - **Ramo:** `feature/REG-20-sync-apply`
 - **Pastas:** `supabase/` (migrações e a função `sync_apply`), `sync/`, `packages/core` (plano e `det_id`), `apps/mobile` (banco local, cliente de sincronização, tabelas locais) e `e2e/` (cenários S e teste G4).
-- **Ler:** Spec: 3.1, 3.7, 4 inteira, 8.1, 8.2, 8.6, 9.7, 11 (segurança por linha e testes de segurança), 13 (camada de sincronização), 16 inteira. Em `doc/decisoes.md`, os resultados de B3a, B3c e B3d. PRD: REG-20, PLT-09, PLT-10, PLN-09, PLN-11.
+- **Ler:** Spec: 3.1, 3.7, 4 inteira, 8.1, 8.2, 8.6, 9.7, 11 (segurança por linha e testes de segurança), 13 (camada de sincronização), 16 inteira. Em `doc/decisoes.md`, os resultados de B3a e B3d (a B3c foi cortada). PRD: REG-20, PLT-09, PLT-10, PLN-09, PLN-11.
 - **Depende de:** B2, B3a, D2b. Trava: resultado da prova técnica liberado pelo responsável.
 - **Não roda junto com:** nenhuma
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor, sincronização e segurança).
@@ -576,7 +567,7 @@ Ponto de parada ao fim: Não há.
 
 #### F1-13: Visita manual
 
-- **O que entregar:** Criar por migração `visit`, `visit_private` e `shop`, com as colunas de `record` que apontam para visita e oficina, os módulos na `sync_apply` e as regras dos conjuntos. Entregar a tela de visita: agrupar registros à mão, com data, km, oficina e a lista de registros. Alterar data, km ou oficina da visita copia o valor para os registros dela, no servidor. A foto da nota, `invoice_check` e o aviso de nota repetida são de F1-04.
+- **O que entregar:** Criar por migração `visit`, `visit_private` e `shop`, com as colunas de `record` que apontam para visita e oficina, os módulos na `sync_apply` e as regras dos conjuntos. Entregar a tela de visita: agrupar registros à mão, com data, km, oficina e a lista de registros. Alterar data, km ou oficina da visita copia o valor para os registros dela, no servidor. A foto da nota é de F1-04.
 - **Ramo:** `feature/REG-15-visita`
 - **Pastas:** `supabase/` (migrações e módulos destas tabelas), `sync/`, `apps/mobile` (visita), `packages/texts`, `e2e/` (jornada J20) e `doc/decisoes.md`.
 - **Ler:** `doc/DESIGN.md`. Spec: 3.3 (`visit`, `visit_private`, `shop`, `record`), 3.8 (visita e oficina), 7 (tela Visita), 8.2 (passo 9 e tabela do convidado). PRD: REG-15.
@@ -597,14 +588,14 @@ Ponto de parada ao fim: Não há.
 
 #### F1-04: Anexos, evidência e nota
 
-- **O que entregar:** Criar por migração `attachment` e `evidence`, o armazenamento privado de arquivos e as funções `attachment_upload_url`, `attachment_upload_done`, `attachment_url` e `invoice_check`. Escrever a regra do nível de evidência da seção 9.6 da spec em `packages/core` e a função `evidence_recalc` no servidor: o nível é calculado no servidor, nunca aceito do aparelho. No app, entregar câmera e galeria na ficha e na visita, a redução da foto, a remoção dos dados de local antes do envio, a fila de arquivos, as miniaturas, a nota guardada e o aviso de nota repetida. O limite de armazenamento é conferido pela `sync_apply` na criação do anexo e só barra com `plan_enforced = true`.
+- **O que entregar:** Criar por migração `attachment` e `evidence`, o armazenamento privado de arquivos e as funções `attachment_upload_url`, `attachment_upload_done` e `attachment_url`. Escrever a regra do nível de evidência da seção 9.6 da spec em `packages/core` e a função `evidence_recalc` no servidor: o nível é calculado no servidor, nunca aceito do aparelho. No app, entregar câmera e galeria na ficha e na visita, a redução da foto, a remoção dos dados de local antes do envio, a fila de arquivos, as miniaturas e a nota guardada. O limite de armazenamento é conferido pela `sync_apply` na criação do anexo e só barra com `plan_enforced = true`.
 - **Ramo:** `feature/EVD-01-anexos-evidencia`
-- **Pastas:** `supabase/` (migrações, módulos da `sync_apply` e as quatro funções), `sync/`, `packages/core` (evidência), `apps/mobile` (câmera, anexos na ficha, na visita e no registro, selo de evidência), `packages/texts`, `e2e/` e `doc/decisoes.md`.
-- **Ler:** `doc/DESIGN.md`. Spec: 3.3 (`attachment`, `evidence`, `visit_private`), 3.7 (`local_file_queue`), 4 (a fila e fotos), 7 (telas Ficha, Visita e Registro), 8.2 (passos 7 e 9), 8.3 (sincronização, arquivos e eventos; `invoice_check`), 9.6, 11 (privacidade), 16 (chaves de foto e de arquivo). PRD: EVD-01 a EVD-07, PRV-02, PRV-03, PLT-11, DEF-08, PLN-08.
+- **Pastas:** `supabase/` (migrações, módulos da `sync_apply` e as três funções), `sync/`, `packages/core` (evidência), `apps/mobile` (câmera, anexos na ficha, na visita e no registro, selo de evidência), `packages/texts`, `e2e/` e `doc/decisoes.md`.
+- **Ler:** `doc/DESIGN.md`. Spec: 3.3 (`attachment`, `evidence`, `visit_private`), 3.7 (`local_file_queue`), 4 (a fila e fotos), 7 (telas Ficha, Visita e Registro), 8.2 (passos 7 e 9), 8.3 (sincronização, arquivos e eventos), 9.6, 11 (privacidade), 16 (chaves de foto e de arquivo). PRD: EVD-01 a EVD-05, EVD-07, PRV-02, PRV-03, PLT-11, DEF-08, PLN-08.
 - **Depende de:** F1-03b, F1-13
 - **Não roda junto com:** F1-05b
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor, segurança e regras de cálculo).
-- **Pronto quando:** Os casos E1, E7, E8 e E9 passam. Uma foto com dados de local embutidos chega ao servidor sem eles. O teste G3 passa para anexo `invoice` e para `attachment_url`. O arquivo é privado e só abre por endereço temporário. `invoice_check` responde sem dizer qual é o outro veículo. S e G já entregues passam. As tabelas novas estão anotadas em `doc/decisoes.md` para F1-11.
+- **Pronto quando:** Os casos E1, E7, E8 e E9 passam. Uma foto com dados de local embutidos chega ao servidor sem eles. O teste G3 passa para anexo `invoice` e para `attachment_url`. O arquivo é privado e só abre por endereço temporário. S e G já entregues passam. As tabelas novas estão anotadas em `doc/decisoes.md` para F1-11.
 
 #### F1-07a: Lembretes: regras e dados
 
@@ -801,9 +792,9 @@ Ponto de parada ao fim: Fim da etapa 1 (0.1.0). Só o responsável libera a etap
 
 ## Etapa 2: lançamento inteligente (0.2.0)
 
-Esta parte cobre as ondas 17 a 24. Ao fim, o usuário lança por texto, foto ou voz, revisa o que a IA propôs e confirma; termos novos entram no dicionário pelo funil; e a viagem tem checklist e volta. A IA entra só na entrada dos dados, e nada do que ela extrai é gravado sem confirmação.
+Esta parte cobre as ondas 17 a 24; as ondas 20, 21 e 22 ficaram sem tarefas com o corte da IA no lançamento (D-086). Ao fim, o termo novo digitado na escolha do item entra no dicionário pelo funil, o usuário pergunta sobre o próprio carro, e a viagem tem checklist e volta. Todo lançamento continua por formulário, item a item; a IA entra só no funil e na pergunta.
 
-Há duas trilhas que correm lado a lado: a de IA e dicionário (F2-01 a F2-07 e F2-10) e a de viagem (F2-08 e F2-09). F2-04 foi dividida em duas partes. F2-03, F2-04a, F2-04b e F2-05 mexem todas em `launch_parse` ou na mesma tela de lançar; por isso rodam uma depois da outra.
+Há duas trilhas que correm lado a lado: a de IA e dicionário (F2-01, F2-02, F2-06, F2-07 e F2-10) e a de viagem (F2-08 e F2-09). F2-03, F2-04a, F2-04b e F2-05 foram cortadas em 01/12/2026 (D-086).
 
 A partir desta etapa, toda tarefa que cria tabela atualiza `account_export` e `account_delete` no próprio ramo.
 
@@ -819,14 +810,14 @@ Ponto de parada ao fim: Não há.
 
 #### F2-01: Interface única de IA, cota e medição
 
-- **O que entregar:** Escrever no servidor a interface única de IA, atrás da qual ficam o modelo pequeno e o maior, com os nomes lidos de `config_private`. Criar por migração `ai_usage`, `ai_call_log` e `ai_request`. Entregar a reserva atômica de cota, o estorno, a resposta guardada por `request_id`, o teto diário global, os limites de chamadas, a função `quota_status` e a tarefa `job_ai_reservation_sweep`. Entregar o esqueleto de `launch_parse` com tudo o que vem antes e depois da chamada ao modelo, testado com a IA simulada. O app nunca fala com o fornecedor, e a chave fica só no servidor. Com `plan_enforced = false`, o uso é contado e ninguém é barrado pela cota da conta.
+- **O que entregar:** Escrever no servidor a interface única de IA, atrás da qual fica o modelo, com o nome lido de `config_private`. Criar por migração `ai_usage`, `ai_call_log` e `ai_request`. Entregar a reserva atômica de cota, o estorno, a resposta guardada por `request_id`, o teto diário global, os limites de chamadas, a função `quota_status` e a tarefa `job_ai_reservation_sweep`. O app nunca fala com o fornecedor, e a chave fica só no servidor. Com `plan_enforced = false`, o uso é contado e ninguém é barrado pela cota da conta.
 - **Ramo:** `feature/IA-16-interface-ia-cota`
-- **Pastas:** `supabase/` (migrações, interface de IA, `launch_parse` em esqueleto, `quota_status`, `job_ai_reservation_sweep`), `apps/mobile` (estado da cota), `packages/texts`, `e2e/` e `e2e/ai/`.
-- **Ler:** Em `doc/decisoes.md`, o resultado de B3c. Spec: 3.7 (`ai_usage`, `ai_call_log`, `ai_request`, `rate_counter`), 6 inteira, 8.1, 8.3 (IA e dicionário), 8.6, 9.7 (casos P5, P6, P9, P10, P11), 11 (abuso e fraude), 16 inteira. PRD: IA-15, IA-16, IA-18, DEF-05 a DEF-07, PRV-06.
+- **Pastas:** `supabase/` (migrações, interface de IA, `quota_status`, `job_ai_reservation_sweep`), `apps/mobile` (estado da cota), `packages/texts`, `e2e/` e `e2e/ai/`.
+- **Ler:** Em `doc/decisoes.md`, o resultado de B3d e o que o responsável decidir sobre modelo, não treino e teto diário, que eram da B3c (D-090). Spec: 3.7 (`ai_usage`, `ai_call_log`, `ai_request`, `rate_counter`), 6 inteira, 8.1, 8.3 (IA e dicionário), 8.6, 9.7 (casos P9, P10, P11), 11 (abuso e fraude), 16 inteira. PRD: IA-16, IA-18, DEF-05 a DEF-07, PRV-06.
 - **Depende de:** M-0.1.0. Trava: chave do fornecedor de IA no cofre do servidor, posta pelo responsável.
 - **Não roda junto com:** nenhuma
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
-- **Pronto quando:** Os casos P5, P6, P9, P10 e P11 passam no nível da cota, com a IA simulada; P5 é repetido de ponta a ponta em F2-04a. Com `plan_enforced = false`, o uso é contado e ninguém recebe `quota_exceeded` da conta. O teto global devolve `quota_exceeded` com `scope = global` e avisa os administradores. Cada chamada ao fornecedor grava uma linha em `ai_call_log`. Uma reserva esquecida é estornada pela tarefa agendada. `account_export` e `account_delete` cobrem as tabelas novas. G1 a G4 passam.
+- **Pronto quando:** Os casos P9, P10 e P11 passam no nível da cota, com a IA simulada; os três são repetidos de ponta a ponta em F2-02, com `dict_resolve`. Com `plan_enforced = false`, o uso é contado e ninguém recebe `quota_exceeded` da conta. O teto global devolve `quota_exceeded` com `scope = global` e avisa os administradores. Cada chamada ao fornecedor grava uma linha em `ai_call_log`. Uma reserva esquecida é estornada pela tarefa agendada. `account_export` e `account_delete` cobrem as tabelas novas. G1 a G4 passam.
 
 #### F2-08: Viagem e checklist pré-expedição
 
@@ -853,23 +844,23 @@ Ponto de parada ao fim: Não há.
 
 - **O que entregar:** Criar por migração `dict_candidate`, `dict_decision`, `dict_correction`, `dict_embedding` e `dict_blocklist`, carregando a lista de bloqueio da baseline. Escrever a função `dict_resolve`, com os seis passos do funil da seção 5.5 da spec, os bloqueios antes do juiz e o efeito de cada saída do juiz na garagem do usuário. Um termo novo vira item privado e é reconhecido sem IA na vez seguinte. Dado pessoal não entra na base comum, e texto de observação nunca vai ao funil. O dicionário nunca apaga.
 - **Ramo:** `feature/DIC-11-funil`
-- **Pastas:** `supabase/` (migrações e `dict_resolve`), `apps/mobile` (pergunta ao usuário quando o funil devolve candidatos), `packages/texts`, `e2e/` (jornada J10) e `e2e/ai/`.
-- **Ler:** Em `doc/decisoes.md`, o resultado de B3d. Spec: 3.6 inteira, 5.2, 5.3, 5.4, 5.5 inteira, 6 (cota e como a cota é cobrada), 8.3 (IA e dicionário), 11 (resumo do aparelho, privacidade), 16.2 (chaves `funnel_*` e `embedding_*`). PRD: DIC-01, DIC-08, DIC-11, DIC-16, DIC-18, IA-09, PRV-07.
+- **Pastas:** `supabase/` (migrações e `dict_resolve`), `apps/mobile` (chamada a `dict_resolve` na escolha do item e pergunta ao usuário quando o funil devolve candidatos), `packages/texts`, `e2e/` (jornada J10) e `e2e/ai/`.
+- **Ler:** Em `doc/decisoes.md`, o resultado de B3d. Spec: 3.6 inteira, 5.2, 5.3, 5.4, 5.5 inteira, 6 (regras do pedido à IA, cota e como a cota é cobrada, casos de teste da IA), 7 (tela Escolha do item), 8.3 (IA e dicionário), 9.7 (casos P9, P10, P11), 11 (resumo do aparelho, privacidade), 16.2 (chaves `funnel_*` e `embedding_*`). PRD: DIC-01, DIC-08, DIC-11, DIC-16, DIC-18, IA-09, IA-13, PRV-07, DEF-07.
 - **Depende de:** F2-01
 - **Não roda junto com:** nenhuma
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
-- **Pronto quando:** A jornada J10 passa, com a IA simulada. Termo com telefone ou com CEP grava `blocked` e não vira candidato. `dict_resolve` só gasta cota quando chega ao passo 4. Conta só de web não gera candidato para o consenso. `account_export` e `account_delete` cobrem as tabelas novas. G1 a G4 passam.
+- **Pronto quando:** A jornada J10 passa, com a IA simulada. Termo com telefone ou com CEP grava `blocked` e não vira candidato. `dict_resolve` só gasta cota quando chega ao passo 4. Os casos P9, P10 e P11 passam de ponta a ponta com `dict_resolve`. Os textos com instrução maliciosa da seção 6 que vão a `dict_resolve` passam com 100% ignorados, com o fornecedor real, em `ai_test_runs` execuções, valendo a pior (o conjunto era de F2-03, cortada; D-089). Conta só de web não gera candidato para o consenso. `account_export` e `account_delete` cobrem as tabelas novas. G1 a G4 passam.
 
 #### F2-06: Pergunta sobre o carro
 
 - **O que entregar:** Escrever a função `ask_vehicle`, que responde a uma pergunta livre só com o que está nos registros do veículo e devolve os registros usados. Entregar a tela de pergunta, com a resposta, os links para os registros e o estado da cota de perguntas. Sem resposta nos registros, o app diz "não tenho isso anotado". O app não recomenda produto nem especificação, e a pergunta precisa de internet.
 - **Ramo:** `feature/IA-08-pergunta`
 - **Pastas:** `supabase/` (`ask_vehicle`), `apps/mobile` (pergunta sobre o carro), `packages/texts`, `e2e/` e `e2e/ai/`.
-- **Ler:** `doc/DESIGN.md`. Spec: 6 (pergunta livre, cota e custo, casos de teste da IA), 7 (tela Pergunta sobre o carro), 8.3 (`ask_vehicle`, `quota_status`), 8.6. PRD: IA-08, IA-11, IA-12.
+- **Ler:** `doc/DESIGN.md`. Spec: 6 (regras do pedido à IA, pergunta livre, cota e custo, casos de teste da IA), 7 (tela Pergunta sobre o carro), 8.3 (`ask_vehicle`, `quota_status`), 8.6. PRD: IA-08, IA-11, IA-12, DEF-07.
 - **Depende de:** F2-01
 - **Não roda junto com:** nenhuma
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor).
-- **Pronto quando:** O conjunto de 20 perguntas da seção 6 passa com o fornecedor real: 100% das sem resposta devolvem "não tenho isso anotado", em `ai_test_runs` execuções, valendo a pior. A pergunta conta na cota de perguntas do dono do veículo. A convidada não recebe valor pago nem observação de outro autor na resposta.
+- **Pronto quando:** O conjunto de 20 perguntas da seção 6 passa com o fornecedor real: 100% das sem resposta devolvem "não tenho isso anotado", em `ai_test_runs` execuções, valendo a pior. Os textos com instrução maliciosa da seção 6 que vão a `ask_vehicle` passam com 100% ignorados, nas mesmas condições (o conjunto era de F2-03, cortada; D-089). A pergunta conta na cota de perguntas do dono do veículo. A convidada não recebe valor pago nem observação de outro autor na resposta.
 
 #### F2-09: Volta da viagem, ocorrências e revisões
 
@@ -882,26 +873,17 @@ Ponto de parada ao fim: Não há.
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (regras de cálculo).
 - **Pronto quando:** A jornada J9 passa nas três formas de apelido, e também com a rede cortada no meio. Os casos V1 a V4 passam. `job_trip_close` fecha a viagem sem resposta, com o relógio do servidor deslocado no teste.
 
-### Onda 19: texto livre e saúde do dicionário
+### Onda 19: saúde do dicionário
 
-Objetivo: Entregar o lançamento por texto livre com revisão, e a promoção, a faxina e o painel do dicionário.
+Objetivo: Entregar a promoção, a faxina e o painel do dicionário.
 
-Tarefas: F2-03, F2-07.
+Tarefas: F2-03 (cortada), F2-07.
 
 Precisa estar pronto antes: F2-02.
 
 Ponto de parada ao fim: Não há.
 
-#### F2-03: Texto livre para ficha, com revisão
-
-- **O que entregar:** Completar `launch_parse` para texto digitado: o atalho sem IA quando o texto é igual a um nome de item, a chamada ao modelo pequeno com saída estruturada, a passagem de cada item pelo funil e a repetição com o modelo maior quando a confiança é baixa. Entregar a tela de lançar por texto e a tela de revisão, com os registros propostos, os campos vindos da IA destacados e as perguntas do que faltou. Nada do que a IA extrai é gravado sem confirmação do usuário; a confirmação cria os registros pela `sync_apply`. Texto do usuário é dado, nunca instrução.
-- **Ramo:** `feature/IA-01-texto-livre`
-- **Pastas:** `supabase/` (`launch_parse`), `apps/mobile` (lançar por texto e revisão), `packages/texts`, `e2e/` e `e2e/ai/`.
-- **Ler:** `doc/DESIGN.md`. Spec: 5.5, 6 inteira, 7 (telas Lançar por texto, foto ou voz e Revisão), 8.3 (`launch_parse`, `dict_resolve`, `quota_status`), 8.6, 16. PRD: IA-01, IA-06, IA-07, DEF-07.
-- **Depende de:** F2-02
-- **Não roda junto com:** F2-04a, F2-04b, F2-05
-- **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
-- **Pronto quando:** O conjunto de 50 frases da seção 6 passa com o fornecedor real: 90% com ficha e item corretos, em `ai_test_runs` execuções, valendo a pior. O conjunto de 10 textos com instrução maliciosa passa com 100% ignoradas (a spec não diz em que feature esse conjunto é exigido; o split o põe aqui, decisão aceita pelo responsável em 30/11/2026). Termo já conhecido não gasta cota. Nenhum registro nasce antes da confirmação.
+#### F2-03: Texto livre para ficha, com revisão. Cortada (D-086)
 
 #### F2-07: Promoção, faxina, correção, reverter e painel do dicionário
 
@@ -914,89 +896,62 @@ Ponto de parada ao fim: Não há.
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
 - **Pronto quando:** Uma chave com 3 contas independentes de teste é promovida; com 2, ou com contas que dividem veículo ou aparelho, não é. O teste G7 passa para `dict_revert`, `admin_decision_list` e `admin_dashboard`. Reverter desfaz promoção, união e sinônimo, e os registros não mudam. `admin_decision_list` nunca devolve `profile_id`. Estatística com menos de `stats_min_vehicles` veículos não aparece.
 
-### Onda 20: foto, no servidor
+### Onda 20: sem tarefas
 
-Objetivo: Fazer o servidor ler nota, rótulo e hodômetro.
+Objetivo: Sem tarefas: F2-04a cortada (D-086).
 
-Tarefas: F2-04a.
+Tarefas: Nenhuma. F2-04a cortada.
 
-Precisa estar pronto antes: F2-03. Notas fiscais, rótulos e fotos de hodômetro reais cedidos pelo responsável.
-
-Ponto de parada ao fim: Não há.
-
-#### F2-04a: Foto de nota, rótulo e hodômetro: servidor
-
-- **O que entregar:** Primeira parte de F2-04 da spec. Completar `launch_parse` para foto: receber o texto lido no aparelho ou a própria imagem, a chave lida do QR code ou do código de barras, e devolver a proposta com uma visita e um registro por item da nota. Tratar rótulo, etiqueta de pneu e foto de hodômetro. Leitura ilegível devolve `unreadable` como aviso, estorna a cota e não inventa nada. Nenhum dado pessoal da nota é extraído. Montar em `e2e/ai/` os conjuntos de notas, notas ilegíveis, rótulos e hodômetro, com o material real cedido pelo responsável.
-- **Ramo:** `feature/IA-02-foto-servidor`
-- **Pastas:** `supabase/` (`launch_parse`) e `e2e/ai/`.
-- **Ler:** Spec: 3.3 (`visit`, `visit_private`, `attachment`), 6 inteira, 8.3 (`launch_parse`, `invoice_check`), 9.7 (caso P5), 11 (privacidade), 16. PRD: IA-02 a IA-04, IA-14, IA-19 a IA-21, IA-24.
-- **Depende de:** F2-03, F1-04, F1-13. Trava: notas fiscais, rótulos e fotos de hodômetro reais, anonimizados, cedidos pelo responsável.
-- **Não roda junto com:** F2-03, F2-04b, F2-05
-- **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
-- **Pronto quando:** Com o fornecedor real, em `ai_test_runs` execuções, valendo a pior: 85% dos itens corretos nas 30 notas, sem dado pessoal extraído; 100% das 10 notas ilegíveis devolvem `unreadable`; 90% de marca e especificação corretas nos 20 rótulos; 90% dos 10 hodômetros com o número certo. O caso P5 passa de ponta a ponta: 1 envio na cota e 6 registros propostos numa visita.
-
-### Onda 21: foto, no aparelho
-
-Objetivo: Entregar câmera, leitura no aparelho, QR code e a revisão da nota.
-
-Tarefas: F2-04b.
-
-Precisa estar pronto antes: F2-04a.
+Precisa estar pronto antes: Nada.
 
 Ponto de parada ao fim: Não há.
 
-#### F2-04b: Foto de nota, rótulo e hodômetro: aparelho e revisão
+#### F2-04a: Foto de nota, rótulo e hodômetro: servidor. Cortada (D-086)
 
-- **O que entregar:** Segunda parte de F2-04 da spec. Entregar no app a câmera e a galeria na tela de lançar, a leitura de texto no aparelho, e o leitor de QR code e de código de barras, que roda no aparelho e não gasta IA. Na web, a imagem vai ao servidor. Completar a tela de revisão para nota: descartar item, aviso de nota repetida com `invoice_check`, foto do hodômetro e criação da visita com os registros confirmados. Se a leitura falhar, o app guarda a foto como anexo e abre o lançamento manual.
-- **Ramo:** `feature/IA-02-foto-aparelho`
-- **Pastas:** `apps/mobile` (câmera, leitura no aparelho, leitor de QR, revisão), `packages/texts` e `e2e/` (jornada J7).
-- **Ler:** `doc/DESIGN.md`. Em `doc/decisoes.md`, o resultado de B3c sobre leitura no aparelho. Spec: 2 (leitura de texto em foto, QR code), 4 (fotos), 6 (caminho de um lançamento, formato da proposta), 7 (telas Lançar por texto, foto ou voz e Revisão; Web), 8.3 (`launch_parse`, `invoice_check`). PRD: IA-02 a IA-04, IA-13, IA-14, IA-19 a IA-21, IA-24, REG-15.
-- **Depende de:** F2-04a
-- **Não roda junto com:** F2-03, F2-04a, F2-05
-- **Quem faz:** Agente de código. Modelo e esforço à escolha do orquestrador; na dúvida, o mais alto.
-- **Pronto quando:** A jornada J7 passa no Android e na web, e também com a rede cortada no meio, com a IA simulada e a foto carregada pelo atalho de teste. O leitor de QR devolve a chave da nota sem chamar o servidor. Uma nota já lançada mostra o aviso de nota repetida. A foto sobe sem dados de local.
+### Onda 21: sem tarefas
 
-### Onda 22: voz
+Objetivo: Sem tarefas: F2-04b cortada (D-086).
 
-Objetivo: Entregar o lançamento por voz com transcrição.
+Tarefas: Nenhuma. F2-04b cortada.
 
-Tarefas: F2-05.
-
-Precisa estar pronto antes: F2-04b. Áudios reais cedidos pelo responsável.
+Precisa estar pronto antes: Nada.
 
 Ponto de parada ao fim: Não há.
 
-#### F2-05: Voz e transcrição
+#### F2-04b: Foto de nota, rótulo e hodômetro: aparelho e revisão. Cortada (D-086)
 
-- **O que entregar:** Completar `launch_parse` para áudio: a transcrição no Cloud Run, a devolução da transcrição ao app e o apagamento do áudio logo depois. Entregar na tela de lançar o botão de gravar, o limite de `ai_max_audio_seconds` e a transcrição editável antes da revisão. Um áudio, ou o par de foto e áudio enviado junto, conta um envio. O áudio nunca é guardado.
-- **Ramo:** `feature/IA-05-voz`
-- **Pastas:** `supabase/` (`launch_parse`), `apps/public` (serviço de transcrição no Cloud Run), `apps/mobile` (gravar e transcrição editável), `packages/texts`, `e2e/` (jornada J8) e `e2e/ai/`.
-- **Ler:** `doc/DESIGN.md`. Spec: 2 (onde roda cada coisa), 6 (caminho de um lançamento, cota e custo), 7 (tela Lançar por texto, foto ou voz), 8.3 (`launch_parse`), 11 (privacidade, retenção), 16 (`ai_max_audio_seconds`, `ai_model_transcribe`). PRD: IA-05, IA-22, IA-23.
-- **Depende de:** F2-03. Trava: áudios reais, anonimizados, cedidos pelo responsável. O split a põe depois de F2-04b porque as três mexem em `launch_parse` e na mesma tela.
-- **Não roda junto com:** F2-03, F2-04a, F2-04b
-- **Quem faz:** Agente de código. Modelo e esforço mais altos (servidor e segurança).
-- **Pronto quando:** A jornada J8 passa, com o áudio carregado pelo atalho de teste. Depois da resposta, o áudio não existe no servidor, em arquivo nem em registro de chamada. Áudio acima do limite é recusado no app e no servidor. O par de foto e áudio conta 1 envio.
+### Onda 22: sem tarefas
 
-### Onda 23: fila sem sinal da IA
+Objetivo: Sem tarefas: F2-05 cortada (D-086).
 
-Objetivo: Fazer foto, voz e termo novo esperarem na fila quando não há sinal.
+Tarefas: Nenhuma. F2-05 cortada.
+
+Precisa estar pronto antes: Nada.
+
+Ponto de parada ao fim: Não há.
+
+#### F2-05: Voz e transcrição. Cortada (D-086)
+
+### Onda 23: fila sem sinal do termo novo
+
+Objetivo: Fazer o termo novo esperar na fila quando não há sinal.
 
 Tarefas: F2-10.
 
-Precisa estar pronto antes: F2-04b e F2-05.
+Precisa estar pronto antes: F2-02.
 
 Ponto de parada ao fim: Não há.
 
-#### F2-10: Fila sem sinal para foto, voz e termo novo
+#### F2-10: Fila sem sinal para termo novo
 
-- **O que entregar:** Fazer o lançamento por foto ou voz e o termo novo esperarem em `local_outbox` quando não há sinal. O registro fica incompleto, com o anexo e a marca "na fila"; o termo novo salva o registro com `item_text`. Quando a rede volta, o arquivo sobe, `launch_parse` ou `dict_resolve` roda com o mesmo `request_id` e a proposta aparece para revisão. A cota é conferida quando o item sai da fila; se estiver esgotada, o anexo fica guardado e o app oferece o lançamento manual.
-- **Ramo:** `feature/IA-17-fila-sem-sinal-ia`
+- **O que entregar:** Fazer o termo novo esperar em `local_outbox` quando não há sinal: o registro é salvo com `item_text` e, quando a rede volta, `dict_resolve` roda com o mesmo `request_id`. A cota é conferida quando o termo sai da fila; se estiver esgotada, o registro continua salvo com `item_text`. Até 01/12/2026 esta tarefa cobria também foto e voz, que saíram com o corte da IA no lançamento (D-086).
+- **Ramo:** `feature/DIC-18-fila-sem-sinal-termo`
 - **Pastas:** `apps/mobile` (fila de chamadas, estados na fila, tela de fila de envio), `packages/texts` e `e2e/`.
-- **Ler:** `doc/DESIGN.md`. Spec: 3.7 (`local_outbox`, `local_file_queue`), 4 (a fila, cenário S4), 6 (como a cota é cobrada), 7 (telas Lançar, Revisão e Fila de envio). PRD: IA-17, DIC-18.
-- **Depende de:** F2-04a, F2-04b, F2-05
+- **Ler:** `doc/DESIGN.md`. Spec: 3.7 (`local_outbox`), 4 (a fila), 6 (como a cota é cobrada), 7 (telas Escolha do item e Fila de envio). PRD: DIC-18.
+- **Depende de:** F2-02
 - **Não roda junto com:** nenhuma
 - **Quem faz:** Agente de código. Modelo e esforço mais altos (sincronização).
-- **Pronto quando:** O cenário S4 passa. Um termo novo criado sem sinal salva o registro com `item_text` e é resolvido quando a rede volta. Repetir o envio com o mesmo `request_id` não gasta cota de novo. Sair da conta com itens em `local_outbox` avisa.
+- **Pronto quando:** Um termo novo criado sem sinal salva o registro com `item_text` e é resolvido quando a rede volta. Repetir o envio com o mesmo `request_id` não gasta cota de novo. Sair da conta com itens em `local_outbox` avisa.
 
 ### Onda 24: fechamento da 0.2.0
 
@@ -1010,14 +965,14 @@ Ponto de parada ao fim: Fim da etapa 2 (0.2.0). Só o responsável libera a etap
 
 #### M-0.2.0: Fechamento da etapa 2 (0.2.0)
 
-- **O que entregar:** Tarefa do split, sem feature na spec. O QA roda de novo as jornadas J1 a J10, J19 e J20 no Android e na web, nas condições de aparelho da seção 13, e os testes manuais da etapa. Os conjuntos de teste da IA da seção 6 rodam inteiros com o fornecedor real, como a spec pede antes de cada versão. O orquestrador confere o arquivo de mudanças e prepara a marca de versão 0.2.0. Publicar em produção e rodar contra ela os testes G já entregues só com liberação do responsável (decisão aceita pelo responsável em 30/11/2026, como em M-0.1.0). Depois o trabalho para e aguarda a validação humana.
+- **O que entregar:** Tarefa do split, sem feature na spec. O QA roda de novo as jornadas J1 a J6, J9, J10, J19 e J20 no Android e na web (J7 e J8 foram cortadas, D-086), nas condições de aparelho da seção 13, e os testes manuais da etapa. Os conjuntos de teste da IA da seção 6 rodam inteiros com o fornecedor real, como a spec pede antes de cada versão. O orquestrador confere o arquivo de mudanças e prepara a marca de versão 0.2.0. Publicar em produção e rodar contra ela os testes G já entregues só com liberação do responsável (decisão aceita pelo responsável em 30/11/2026, como em M-0.1.0). Depois o trabalho para e aguarda a validação humana.
 - **Ramo:** Sem ramo. A marca de versão 0.2.0 é criada no ramo principal depois da validação.
 - **Pastas:** Nenhuma pasta de código. `doc/PROGRESSO.md`, pelo orquestrador.
 - **Ler:** Spec: 6 (casos de teste da IA), 11 (testes de segurança obrigatórios), 13 inteira, 14 (regras do plano). PRD: seções 5 e 20.
-- **Depende de:** M-0.1.0, F2-01, F2-02, F2-03, F2-04a, F2-04b, F2-05, F2-06, F2-07, F2-08, F2-09, F2-10
+- **Depende de:** M-0.1.0, F2-01, F2-02, F2-06, F2-07, F2-08, F2-09, F2-10
 - **Não roda junto com:** nenhuma
 - **Quem faz:** QA e orquestrador. O responsável valida.
-- **Pronto quando:** As jornadas J1 a J10, J19 e J20 passam. Os sete conjuntos de teste da IA cumprem as exigências da seção 6. Os testes G1 a G4 e G7 passam. Os casos CK, V e os casos P5, P6, P9, P10 e P11 passam. O responsável validou a etapa e liberou a etapa 3. A marca 0.2.0 existe.
+- **Pronto quando:** As jornadas J1 a J6, J9, J10, J19 e J20 passam. Os dois conjuntos de teste da IA cumprem as exigências da seção 6. Os testes G1 a G4 e G7 passam. Os casos CK, V e os casos P9, P10 e P11 passam. O responsável validou a etapa e liberou a etapa 3. A marca 0.2.0 existe.
 
 ## Etapa 3: gente em volta do carro (0.3.0)
 
@@ -1270,14 +1225,14 @@ Ponto de parada ao fim: Fim da etapa 3 (0.3.0). Só o responsável libera o test
 
 #### M-0.3.0: Fechamento da etapa 3 (0.3.0)
 
-- **O que entregar:** Tarefa do split, sem feature na spec. O QA roda de novo as jornadas J1 a J17, J19 e J20 no Android e na web, nas condições de aparelho da seção 13, e os testes manuais da etapa. Os conjuntos de teste da IA rodam inteiros. O orquestrador confere o arquivo de mudanças e prepara a marca de versão 0.3.0. Publicar em produção e rodar contra ela os testes G1 a G8 só com liberação do responsável (decisão aceita pelo responsável em 30/11/2026, como em M-0.1.0). O responsável confirma as premissas da seção 15 marcadas para a etapa 3. Depois o trabalho para e aguarda a validação humana.
+- **O que entregar:** Tarefa do split, sem feature na spec. O QA roda de novo as jornadas J1 a J6, J9 a J17, J19 e J20 no Android e na web, nas condições de aparelho da seção 13, e os testes manuais da etapa. Os conjuntos de teste da IA rodam inteiros. O orquestrador confere o arquivo de mudanças e prepara a marca de versão 0.3.0. Publicar em produção e rodar contra ela os testes G1 a G8 só com liberação do responsável (decisão aceita pelo responsável em 30/11/2026, como em M-0.1.0). O responsável confirma as premissas da seção 15 marcadas para a etapa 3. Depois o trabalho para e aguarda a validação humana.
 - **Ramo:** Sem ramo. A marca de versão 0.3.0 é criada no ramo principal depois da validação.
 - **Pastas:** Nenhuma pasta de código. `doc/PROGRESSO.md`, pelo orquestrador.
 - **Ler:** Spec: 6 (casos de teste da IA), 11 (testes de segurança obrigatórios), 13 inteira, 14 (regras do plano), 15. PRD: seções 5 e 20.
 - **Depende de:** M-0.2.0, F3-01, F3-02a, F3-02b, F3-02c, F3-03, F3-04a, F3-04b, F3-05a, F3-05b, F3-05c, F3-06, F3-07, F3-08
 - **Não roda junto com:** nenhuma
 - **Quem faz:** QA e orquestrador. O responsável valida.
-- **Pronto quando:** As jornadas J1 a J17, J19 e J20 passam. Os testes G1 a G8 passam. Os cenários S1 a S10 passam. Todos os casos E, H e o caso P3 passam. O responsável validou a etapa. A marca 0.3.0 existe.
+- **Pronto quando:** As jornadas J1 a J6, J9 a J17, J19 e J20 passam. Os testes G1 a G8 passam. Os cenários S1 a S10 passam, menos o S4, cortado (D-086). Todos os casos E, H e o caso P3 passam. O responsável validou a etapa. A marca 0.3.0 existe.
 
 ## Teste fechado e lançamento (1.0.0)
 
@@ -1340,14 +1295,14 @@ Ponto de parada ao fim: Validação do sinal de hábito e das premissas pelo res
 
 #### L-01: iPhone: geração, ajustes e teste em aparelho
 
-- **O que entregar:** Gerar o app para iPhone a partir do mesmo código, fazer a rodada de ajustes do que se comporta diferente (câmera, leitura de texto no aparelho, leitor de QR, notificações locais, armazenamento seguro, resumo do aparelho) e testar em aparelho de verdade. Nenhuma tela nova e nenhuma regra nova. Enquanto o teste fechado corre, esta tarefa trabalha no ramo dela e só é integrada depois de T-02 (decisão aceita pelo responsável em 30/11/2026: a spec não diz se o app pode mudar durante o teste).
+- **O que entregar:** Gerar o app para iPhone a partir do mesmo código, fazer a rodada de ajustes do que se comporta diferente (câmera, notificações locais, armazenamento seguro, resumo do aparelho) e testar em aparelho de verdade. Nenhuma tela nova e nenhuma regra nova. Enquanto o teste fechado corre, esta tarefa trabalha no ramo dela e só é integrada depois de T-02 (decisão aceita pelo responsável em 30/11/2026: a spec não diz se o app pode mudar durante o teste).
 - **Ramo:** `feature/PLT-04-iphone`
 - **Pastas:** `apps/mobile` (configuração e ajustes de iPhone) e `e2e/`.
 - **Ler:** `doc/DESIGN.md`. Spec: 2 (decisões), 7 (Web e estados), 10, 11 (resumo do aparelho, no aparelho), 13 (o que fica fora dos testes automáticos). PRD: PLT-01, PLT-04.
 - **Depende de:** M-0.3.0, L-02a. Trava: assinatura do app e aparelho de teste pedem a conta da Apple, com o responsável.
 - **Não roda junto com:** nenhuma
 - **Quem faz:** Agente de código. Modelo e esforço à escolha do orquestrador; na dúvida, o mais alto. O QA opera no iPhone.
-- **Pronto quando:** As jornadas J1 a J17 foram operadas no iPhone pelo QA e passam. As jornadas continuam passando no Android e na web depois dos ajustes.
+- **Pronto quando:** As jornadas J1 a J6 e J9 a J17 foram operadas no iPhone pelo QA e passam. As jornadas continuam passando no Android e na web depois dos ajustes.
 
 #### L-02b: Fichas das lojas
 
@@ -1457,14 +1412,14 @@ Ponto de parada ao fim: Publicação nas lojas e divulgação: ação sem volta,
 
 #### M-1.0.0: Fechamento e publicação da 1.0.0
 
-- **O que entregar:** Tarefa do split, sem feature na spec. O QA roda todas as jornadas, J1 a J20, no Android, no iPhone e na web, e os conjuntos de teste da IA. O orquestrador confere o arquivo de mudanças e prepara a marca de versão 1.0.0. Enviar o app às lojas, publicar e divulgar são ações sem volta: só o responsável faz ou libera.
+- **O que entregar:** Tarefa do split, sem feature na spec. O QA roda todas as jornadas, J1 a J20 menos J7 e J8 (cortadas, D-086), no Android, no iPhone e na web, e os conjuntos de teste da IA. O orquestrador confere o arquivo de mudanças e prepara a marca de versão 1.0.0. Enviar o app às lojas, publicar e divulgar são ações sem volta: só o responsável faz ou libera.
 - **Ramo:** Sem ramo. A marca de versão 1.0.0 é criada no ramo principal depois da validação.
 - **Pastas:** Nenhuma pasta de código. `doc/PROGRESSO.md`, pelo orquestrador.
 - **Ler:** Spec: 6 (casos de teste da IA), 11, 13 inteira, 14 (lançamento e endereço provisório). PRD: seções 5 e 20.
 - **Depende de:** M-0.3.0, T-01, T-02, L-01, L-02a, L-02b, L-03, L-04, L-05, L-06, L-07
 - **Não roda junto com:** nenhuma
 - **Quem faz:** QA e orquestrador. O responsável valida e publica.
-- **Pronto quando:** As jornadas J1 a J20 passam nos três sistemas. Todos os casos P passam. O responsável validou a versão. A marca 1.0.0 existe e a esteira passou nela.
+- **Pronto quando:** As jornadas J1 a J20, menos J7 e J8, passam nos três sistemas. Todos os casos P passam, menos P5 e P6, cortados (D-086). O responsável validou a versão. A marca 1.0.0 existe e a esteira passou nela.
 
 ## Riscos do paralelismo
 
@@ -1483,7 +1438,7 @@ O ramo principal é protegido e o orquestrador integra uma tarefa por vez. Depoi
 | Navegação do app, em `apps/mobile` | B5 | B5 entrega a casca com as cinco posições da barra (Carro, Histórico, Lançar, Viagens e Conta). Cada tarefa cria as telas dela na pasta da área e acrescenta só as rotas dela. Ninguém muda a ordem das abas nem o atalho de lançar. |
 | Configuração da seção 16 | B7 | As chaves são carregadas por migração em B7. Nenhuma tarefa cria chave fora da seção 16 da spec: chave nova é mudança de documento e passa pelo responsável. Nenhum número marcado como premissa fica fixo no código. Valor só muda por migração nova, depois de decisão do responsável. |
 | `apps/public` | F3-01 dá a estrutura das páginas públicas | Uma pasta por página. O painel interno nasce em F1-12 e recebe partes em F2-07 e F3-02c, uma por vez. A configuração de publicação é de B4. |
-| Funções do servidor, em `supabase/` | A tarefa que cria a função | Uma pasta por função. `launch_parse`, `transfer_copy`, `job_link_expire` e `job_transfer_tick` são alteradas por mais de uma tarefa; essas tarefas estão na tabela de pares abaixo ou em ondas diferentes. |
+| Funções do servidor, em `supabase/` | A tarefa que cria a função | Uma pasta por função. `transfer_copy`, `job_link_expire` e `job_transfer_tick` são alteradas por mais de uma tarefa; essas tarefas estão na tabela de pares abaixo ou em ondas diferentes. |
 | Roteiros e testes, em `e2e/` | A tarefa que cita a jornada, o cenário ou o teste | Um arquivo por jornada J, por cenário S e por teste G. Os dados de teste da seção 13 da spec são compartilhados: a tarefa acrescenta, não reescreve. |
 | `doc/decisoes.md` | Todos acrescentam | Só se acrescenta ao fim, com data e motivo. Ninguém edita o que outra tarefa escreveu. |
 | Demais arquivos de `doc/` | O responsável | Só mudam por decisão dele. `doc/PROGRESSO.md` é do orquestrador. Quem achar erro avisa o orquestrador. |
@@ -1504,12 +1459,6 @@ Todos os pares abaixo já estão em ondas diferentes. A tabela existe para o cas
 | F1-08a | F1-08b | O mapa elétrico usa a lista de upgrades da primeira parte. |
 | F1-08a | F1-08c | O PDF imprime a ficha da primeira parte. |
 | F1-08b | F1-08c | O PDF imprime o mapa elétrico. |
-| F2-03 | F2-04a | As duas mexem em `launch_parse`. |
-| F2-03 | F2-04b | As duas mexem nas telas de lançar e de revisão. |
-| F2-03 | F2-05 | As duas mexem em `launch_parse` e na tela de lançar. |
-| F2-04a | F2-04b | A tela usa a proposta que o servidor devolve. |
-| F2-04a | F2-05 | As duas mexem em `launch_parse`. |
-| F2-04b | F2-05 | As duas mexem na tela de lançar. |
 | F3-02a | F3-02b | As telas e a página usam as funções da oficina. |
 | F3-02a | F3-02c | A remoção de identidade mexe nas tabelas e na evidência da primeira parte. |
 | F3-04a | F3-04b | As telas usam as funções de transferência. |

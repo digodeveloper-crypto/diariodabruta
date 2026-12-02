@@ -76,21 +76,19 @@ Cada token tem um valor no claro e outro no escuro. A B5 cria o tema com estes n
 | `linha` | Divisores e bordas de cartão; corpo do carro pequeno; bloco vazio do progresso. Nunca é a única borda de um campo. | `#dedcd7` | `#33373d` | |
 | `bordaCampo` | Borda de campo de digitar, em repouso. | `#908978` | `#717987` | Era `linha` (P3). |
 | `acao` | Laranja de ação para desenho: peça acesa, fio elétrico, halo e ponto do carro, ícone de destaque, assinatura. Não é cor de texto no claro. | `#b83c06` | `#ff6b1f` | |
-| `acaoTexto` | Laranja de ação quando é texto, ou fundo de texto (etiqueta do carro, "Lido da nota"). | `#902f05` | `#ff6b1f` | Era `#b83c06` no claro (P2). |
+| `acaoTexto` | Laranja de ação quando é texto, ou fundo de texto (etiqueta do carro). | `#902f05` | `#ff6b1f` | Era `#b83c06` no claro (P2). |
 | `textoSobreAcao` | Texto sobre `acaoTexto`. | `#ffffff` | `#141619` | |
 | `principal` | Fundo do botão principal e do botão Lançar. | `#16181b` | `#ff6b1f` | |
 | `textoSobrePrincipal` | Texto e ícone do botão principal. | `#ffffff` | `#141619` | |
 | `fioPrincipal` | Fio de 5 dp na base do botão principal (6 dp no Lançar). Só no claro. | `#ff6b1f` | nenhum | |
 | `principalPressionado` | Fundo do botão principal pressionado. | `#2b2e33` | `#ff8a4c` | Novo (seção 7.2). |
 | `pressionado` | Fundo de botão secundário, leve, cartão tocável e linha-botão pressionados. | `#e4e3df` | `#2b2f35` | Novo. |
-| `rastro` | Rastro divisor, chão do carro, aba ativa, borda de cima da folha, progresso cheio, onda da voz. | `#ff6b1f` | `#ff6b1f` | |
+| `rastro` | Rastro divisor, chão do carro, aba ativa, borda de cima da folha, progresso cheio. | `#ff6b1f` | `#ff6b1f` | |
 | `venceEmBreve` | Estado "vence em breve": texto, ícone e borda. | `#754500` | `#ffbe3d` | Era `#8a5200` no claro (P2). |
 | `vencido` | Estado "vencido": fundo do selo e do pino, ícone, borda do lembrete; texto de erro. | `#b0102e` | `#ff6f86` | |
 | `textoSobreVencido` | Texto e ícone sobre `vencido`. | `#ffffff` | `#141619` | |
 | `emDia` | Estado "em dia" e confirmação: texto e ícone. | `#185b31` | `#5fd68a` | Era `#1c6b39` no claro (P2). |
 | `incompleto` | "Incompleto", "sem registro" e lacuna: texto, ícone e borda tracejada. | `#4b5058` | `#c3c8ce` | Era `#596069` no claro (P2). |
-| `ia` | Fundo de campo preenchido pela leitura de foto, nota ou voz. | `#fff1e6` | `#3a2414` | |
-| `iaBorda` | Borda do campo lido e texto "Lido da nota". | `#902f05` | `#ff8a4c` | Era `#b83c06` no claro (P2). |
 | `falta` | Fundo do campo essencial que falta. | `#fff6db` | `#3a2f12` | |
 | `faltaBorda` | Borda tracejada e título do campo que falta. | `#754500` | `#ffbe3d` | Era `#8a5200` no claro (P2). |
 | `sombra` | Sombra do pino, da folha e do botão Lançar. | `rgba(22,24,27,.14)` | `rgba(0,0,0,.5)` | |
@@ -109,12 +107,10 @@ Contraste pela fórmula do WCAG 2.1. Meta da PLT-13: 7:1 no modo claro. No escur
 | --- | --- | --- | --- | --- |
 | `texto` `#16181b` | `fundo`/`cartao` `#ffffff` | Texto principal | 17,79 | sim |
 | `texto` | `superficie` `#f0efec` | Faixas e caixas | 15,47 | sim |
-| `texto` | `ia` `#fff1e6` | Valor lido da nota | 16,07 | sim |
 | `texto` | `falta` `#fff6db` | Pergunta do campo que falta | 16,48 | sim |
 | `texto` | `pressionado` `#e4e3df` | Botão secundário pressionado | 13,85 | sim |
 | `textoSuave` `#4a4f55` | `fundo`/`cartao` | Rótulos, notas, detalhes | 8,27 | sim |
 | `textoSuave` | `superficie` | Nota na faixa | 7,19 | sim |
-| `textoSuave` | `ia` | Rótulo do campo lido | 7,47 | sim |
 | `textoSuave` | `falta` | Ajuda do campo que falta | 7,66 | sim |
 | `venceEmBreve` `#754500` | `fundo`/`cartao` | Selo e pino "vence em breve" | 8,05 | sim |
 | `venceEmBreve` | `superficie` | | 7,00 | sim |
@@ -125,7 +121,6 @@ Contraste pela fórmula do WCAG 2.1. Meta da PLT-13: 7:1 no modo claro. No escur
 | `textoSobreVencido` `#ffffff` | `vencido` `#b0102e` | Selo e pino "vencido" | 7,10 | sim |
 | `vencido` | `fundo`/`cartao` | Texto de erro | 7,10 | sim |
 | `faltaBorda` `#754500` | `falta` | Título "Marca · faltando" | 7,46 | sim |
-| `iaBorda` `#902f05` | `ia` | "Lido da nota" | 7,31 | sim |
 | `acaoTexto` `#902f05` | `fundo`/`cartao` | Texto em laranja de ação | 8,09 | sim |
 | `acaoTexto` | `superficie` | | 7,04 | sim |
 | `textoSobreAcao` `#ffffff` | `acaoTexto` | Etiqueta "Tomada", "Fusível" sobre o carro | 8,09 | sim |
@@ -137,7 +132,7 @@ Contraste pela fórmula do WCAG 2.1. Meta da PLT-13: 7:1 no modo claro. No escur
 | `grafite` | `branco` | Botão claro da abertura, cartão da notificação | 16,15 | sim |
 | `textoDocumento` `#2b2e33` | `papel` | Relatório impresso | 13,62 | sim |
 
-Valores da identidade 01 que o documento trocou no claro, por decisão do Rodrigo (P2): `#8a5200` dá 6,39; `#1c6b39` dá 6,54; `#596069` dá 6,36; `#b83c06` como texto dá 5,70 (5,15 sobre `ia`); branco sobre `#b83c06` dá 5,70.
+Valores da identidade 01 que o documento trocou no claro, por decisão do Rodrigo (P2): `#8a5200` dá 6,39; `#1c6b39` dá 6,54; `#596069` dá 6,36; `#b83c06` como texto dá 5,70; branco sobre `#b83c06` dá 5,70.
 
 O par grafite sobre laranja (6,25) fica abaixo de 7:1. Ele aparece só em texto grande e curto (faixa "Na trilha" em 13 sp de peso 800 e caixa alta; botões de 15 a 19 sp de peso 800). Fica como está, por decisão do Rodrigo (P2).
 
@@ -147,12 +142,10 @@ O par grafite sobre laranja (6,25) fica abaixo de 7:1. Ele aparece só em texto 
 | --- | --- | --- | --- | --- |
 | `texto` `#f4f4f2` | `fundo` `#141619` | Texto principal | 16,46 | |
 | `texto` | `superficie`/`cartao` `#202328` | | 14,31 | |
-| `texto` | `ia` `#3a2414` | | 13,22 | |
 | `texto` | `falta` `#3a2f12` | | 11,95 | |
 | `texto` | `pressionado` `#2b2f35` | | 12,22 | |
 | `textoSuave` `#b9bec4` | `fundo` | | 9,69 | |
 | `textoSuave` | `superficie`/`cartao` | | 8,42 | |
-| `textoSuave` | `ia` | | 7,78 | |
 | `textoSuave` | `falta` | | 7,04 | |
 | `textoSuave` | `pressionado` | | 7,19 | |
 | `venceEmBreve` `#ffbe3d` | `fundo` | | 10,95 | |
@@ -164,7 +157,6 @@ O par grafite sobre laranja (6,25) fica abaixo de 7:1. Ele aparece só em texto 
 | `textoSobreVencido` `#141619` | `vencido` `#ff6f86` | Selo e pino "vencido" | 6,79 | abaixo de 7 |
 | `vencido` | `fundo` | Texto de erro | 6,79 | abaixo de 7 |
 | `faltaBorda` `#ffbe3d` | `falta` | | 7,95 | |
-| `iaBorda` `#ff8a4c` | `ia` | | 6,23 | abaixo de 7 |
 | `acaoTexto` `#ff6b1f` | `fundo` | | 6,37 | abaixo de 7 |
 | `acaoTexto` | `cartao` | | 5,53 | abaixo de 7 |
 | `textoSobreAcao` `#141619` | `acaoTexto` `#ff6b1f` | Etiqueta do carro | 6,37 | abaixo de 7 |
@@ -174,7 +166,7 @@ O par grafite sobre laranja (6,25) fica abaixo de 7:1. Ele aparece só em texto 
 | `branco` | `superficie` | Fusível em destaque no escuro | 14,31 | |
 | `grafite` | `branco` | Aviso curto no escuro, faixa "Segurança" no escuro | 16,15 | |
 
-Todos os pares do escuro passam de 4,5:1. Nenhum texto de corpo usa `acaoTexto`, `vencido` ou `iaBorda`: eles ficam em selo, rótulo e botão, sempre em peso 700 ou mais.
+Todos os pares do escuro passam de 4,5:1. Nenhum texto de corpo usa `acaoTexto` ou `vencido`: eles ficam em selo, rótulo e botão, sempre em peso 700 ou mais.
 
 ### 2.4 Contraste do que não é texto
 
@@ -182,7 +174,7 @@ Meta: 3:1 para o que a pessoa precisa ver para usar (borda de campo, caixa de ma
 
 | Peça | Cores | Claro | Escuro | Regra |
 | --- | --- | --- | --- | --- |
-| Borda de campo (`bordaCampo`) | sobre `fundo` / `superficie` / `falta` / `ia` | 3,48 / 3,03 / 3,22 / 3,14 | 4,13 / 3,59 / 3,00 / 3,32 | Passa. |
+| Borda de campo (`bordaCampo`) | sobre `fundo` / `superficie` / `falta` | 3,48 / 3,03 / 3,22 | 4,13 / 3,59 / 3,00 | Passa. |
 | `linha` (divisor, borda de cartão) | sobre `fundo` / `cartao` | 1,37 | 1,51 / 1,32 | Só decora. Cartão e item tocáveis se reconhecem pelo texto e pela seta; nunca dependem da linha. |
 | Botão secundário, chip, caixa de marcar, rádio (`texto`) | sobre `fundo` | 17,79 | 16,46 | Passa. |
 | Ícone de estado (`vencido`, `venceEmBreve`, `emDia`, `incompleto`) | sobre `fundo` | 7,10 / 8,05 / 8,14 / 8,12 | 6,79 / 10,95 / 9,90 / 10,77 | Passa, e sempre vem com palavra. |
@@ -203,7 +195,7 @@ Meta: 3:1 para o que a pessoa precisa ver para usar (borda de campo, caixa de ma
 3. **Laranja.** `laranja` é sinal: rastro, fio, aba ativa, pneu do símbolo. `acao` e `acaoTexto` são o laranja que aponta (peça acesa, etiqueta, ícone de destaque). Nenhum dos dois é cor de estado.
 4. **Vermelho só para "vencido" e erro.** Nada decorativo é vermelho.
 5. **Estado nunca é só cor.** Selo e pino levam ícone e palavra. Lacuna e incompleto levam também borda tracejada.
-6. **Campo lido pela IA** fica destacado (`ia` com `iaBorda`) até a pessoa confirmar. Depois de salvo, volta ao normal.
+6. **Campo lido pela IA:** cortado em 01/12/2026, com a IA no lançamento (D-086). Os tokens `ia` e `iaBorda` saíram junto.
 7. **Fundo escuro fixo** (abertura, câmera, notificação desenhada): usa `grafite` e `branco`, nos dois modos.
 8. **Páginas de terceiros** usam só `papel`, `grafite`, `textoSuave` do claro, `superficie` do claro e o `laranja` no logotipo, no fio do botão e na borda do topo.
 
@@ -286,13 +278,13 @@ Regras:
 | 4 | Faixa "Segurança", marca "estimado", etiqueta do carro |
 | 5 | Selo de estado |
 | 6 | Caixa de marcar, número do bloco do checklist, botão da web do topo |
-| 8 | Campo de digitar, campo lido, aviso curto, foto |
+| 8 | Campo de digitar, aviso curto, foto |
 | 10 | Botão, pino, botão de fechar folha, botão "Ficha", botão de voltar |
 | 12 | Cartão, item de lista, opção, sugestão, terreno, fusível em destaque, botão da abertura |
 | 16 | Cartão da notificação, trilho da chave |
 | 18 | Cantos de cima da folha; botão Lançar |
 | pílula | Chip, selo de evidência |
-| círculo | Rádio, microfone, disparo da câmera, pneu do topo e do balão |
+| círculo | Rádio, disparo da câmera, pneu do topo e do balão |
 | 22,37% | Máscara do ícone do app (o sistema aplica) |
 
 ### 4.3 Bordas
@@ -303,9 +295,9 @@ Regras:
 | 1,5 | Marca "estimado" |
 | 2 | Cartão, item, pino, campo, chip, selo de evidência, divisor do topo, da barra e do rodapé |
 | 2,5 | Botão secundário, caixa de marcar, rádio, tracejado de lacuna e de campo que falta |
-| 3 | Sugestão principal, pergunta da revisão, opção marcada, pino "vence em breve", caixa do campo que falta, topo do bloco do checklist |
+| 3 | Sugestão principal, pergunta do que faltou, opção marcada, pino "vence em breve", caixa do campo que falta, topo do bloco do checklist |
 | 5 | Borda de cima da folha e da notificação (`rastro`) |
-| 6 | Borda esquerda de lembrete, de "sem sinal", de aviso da leitura e do aviso curto |
+| 6 | Borda esquerda de lembrete, de "sem sinal" e do aviso curto |
 | 8 | Borda esquerda do fusível em destaque |
 
 Tracejado: traço 9, vão 7 no carro vazio; nos componentes, o tracejado padrão da plataforma em 2,5 dp.
@@ -352,7 +344,7 @@ Telas internas abrem por cima da aba; voltar leva à aba de onde veio. Folhas so
 1. **Grade de 24 dp**, traço de 2,2 com pontas e cantos redondos; setas, fechar e marcar em 2,6 a 2,8. Preenchido só em `aviso` e nos ícones de estado da identidade.
 2. **Desenho próprio.** Nenhum ícone vem do sistema do celular nem de biblioteca de terceiros. Os desenhos estão no anexo A.
 3. **Cor.** O ícone herda a cor do texto ao lado. Ícone de destaque em linha-botão e no título da pergunta usa `acao`.
-4. **Tamanhos.** 16 em selo e etiqueta; 18 em título de seção e nota; 20 a 22 em chip, campo e botão pequeno; 24 padrão; 26 em botão, aba e item de lista; 28 no voltar; 30 a 34 em atalho e no Lançar; 40 no fusível e no "eu" da conta; 44 no microfone.
+4. **Tamanhos.** 16 em selo e etiqueta; 18 em título de seção e nota; 20 a 22 em chip, campo e botão pequeno; 24 padrão; 26 em botão, aba e item de lista; 28 no voltar; 30 a 34 no Lançar; 40 no fusível e no "eu" da conta.
 5. **Ícone sozinho** (voltar, fechar) sempre com rótulo para leitor de tela. Ícone ao lado de palavra é decorativo e fica escondido do leitor de tela.
 
 Ícones do app, por grupo:
@@ -380,7 +372,7 @@ O desenho central do protótipo 3. É sempre a mesma picape genérica de cabine 
 | Forma | Onde | Como |
 | --- | --- | --- |
 | **Cheio** | Tela inicial, ficha do carro, cadastro, nova viagem, transferência, site | Corpo, barra do santo-antônio, snorkel, guincho e cardã em `texto`; vidros em `fundo`; rodas (o `pneu`) e lanterna em `laranja`; tomada em `fundo`. |
-| **Pequeno com peça acesa** | Folha de peça, ficha, componente, mapa elétrico, lembrete, sugestão, histórico, revisão da volta, leitura da nota | Corpo em `linha` com contorno 2,5 em `textoSuave`; detalhes e rodas em `textoSuave`; a peça acesa em `acao`, com halo (círculo de raio 19, `acao` a 16% e contorno 3,5) e ponto (raio 7, `acao`, contorno 2,5 em `fundo`). Na tomada, aparecem o fio tracejado (traço 7, vão 4, 4 dp, `acao`), a bateria e o fusível. Na suspensão, os arcos sobre as rodas (7 dp, `acao`). |
+| **Pequeno com peça acesa** | Folha de peça, ficha, componente, mapa elétrico, lembrete, sugestão, histórico, revisão da volta | Corpo em `linha` com contorno 2,5 em `textoSuave`; detalhes e rodas em `textoSuave`; a peça acesa em `acao`, com halo (círculo de raio 19, `acao` a 16% e contorno 3,5) e ponto (raio 7, `acao`, contorno 2,5 em `fundo`). Na tomada, aparecem o fio tracejado (traço 7, vão 4, 4 dp, `acao`), a bateria e o fusível. Na suspensão, os arcos sobre as rodas (7 dp, `acao`). |
 | **Vazio** | Garagem vazia | Só contorno tracejado (3 dp, traço 9, vão 7) em `textoSuave`; rodas em `linha`; vidros vazados. |
 
 Peças que acendem: `motor`, `diferencial`, `diferenciais` (os dois), `transferencia`, `admissao`, `cacamba`, `tomada`, `pneus`, `suspensao`, `guincho`.
@@ -456,7 +448,6 @@ Para cada componente: medidas e estados. Os estados que se aplicam a todos estã
 | **Leve** | Igual | Fundo `superficie`, texto `texto`, sem borda | `pressionado` | Regra 7.1 |
 | **Texto** | Altura 48, sem fundo, texto 17 sp sublinhado (afastamento 3) | `texto` | Fundo `pressionado` | `textoSuave` sem sublinhado, com o motivo |
 | **Pequeno** | Altura 48, largura do conteúdo, recheio 8 × 14, texto 16 sp, ícone 20 | Qualquer dos tipos acima | Idem | Idem |
-| **Atalho** (foto e voz, no lançar) | Dois lado a lado, altura 84, ícone 30 em cima do texto 16 sp | Foto: principal. Voz: secundário. | Idem | Idem |
 
 - Texto do botão é um verbo com o objeto: "Registrar a troca", "Lançar neste componente", "Enviar convite à Juliana". Nunca "OK" ou "Sim".
 - Texto longo quebra em duas linhas; o botão cresce (nunca corta).
@@ -497,14 +488,12 @@ Para cada componente: medidas e estados. Os estados que se aplicam a todos estã
 | **Rótulo** | Em cima do campo, `rotuloCampo` em `textoSuave`. Opcional diz "(opcional)" no rótulo. |
 | **Campo** | Altura mínima 52, recheio 10 × 12, borda 2 em `bordaCampo`, raio 8, fundo `cartao`, texto 17 sp 600 em `texto`. Dica (vazio) em `textoSuave` 500. Ícone à esquerda 24 com 8 de espaço. |
 | Foco | Borda 2,5 em `texto`. |
-| **Lido pela IA** | Fundo `ia`, borda `iaBorda`. No rótulo, depois do nome, "Lido da nota" em `iaBorda` 800 sem caixa alta. Fica assim até confirmar. |
 | **Faltando** | Fundo `falta`, borda tracejada 2,5 em `faltaBorda`. |
 | **Erro** | Regra 7.1. |
 | Desabilitado | Regra 7.1; somente leitura (registro herdado, convidado) mostra o valor como dado (7.12), sem caixa de campo. |
 | **Busca** | Campo com ícone `busca`; texto 18 sp 700. |
 | **Número grande** | Distância e dias: número 30 sp 800 em 112%, unidade ("km", "dias") 16 sp 700 `textoSuave` à direita, dentro do campo. |
 | **Placa** | Caixa alta, espaçamento 0,08 em, 800. |
-| **Transcrição** | Área de 3 linhas, 19 sp 700, altura mínima 96. |
 
 **Caixa do campo que falta** (ficha de fluido): caixa com recheio 12, borda tracejada 3 em `faltaBorda`, raio 12, fundo `falta`. Dentro: título "Marca · faltando" (ícone `e-incompleto` 18 e `rotuloCampo` 800 em `faltaBorda`); a pergunta em `pergunta`; a ajuda em `apoio` `textoSuave`; o campo (fundo `cartao`); dois botões pequenos secundários lado a lado ("Não sei" e "Foto do rótulo"), cada um com largura total da metade; e uma nota explicando o "Não sei".
 
@@ -593,15 +582,12 @@ Rótulo "Odômetro" em 13 sp 700 caixa alta `textoSuave` com espaçamento 0,08 e
 
 **Linha do mapa elétrico.** Botão de largura total, recheio 12, borda 2 `linha`, raio 12. Ícone da peça em caixa `superficie` de 44 com raio 10; nome em 18 sp 700; linhas com ícone 18 e 15 sp 600 `textoSuave` (local, origem); a linha do fusível em 16 sp 800 `texto`. Ligação não informada: borda tracejada `incompleto`, selo "Incompleto" com o texto e botão "Informar".
 
-### 7.15 Lançar e leitura
+### 7.15 Lançar e câmera
 
 | Peça | Medidas e visual |
 | --- | --- |
 | **Sugestão** | Botão de largura total, altura mínima 64, recheio 8 × 12, borda 2 `linha`, raio 12. À esquerda, carro pequeno de 70 com a peça acesa (ou ícone `gota` centrado em 70); título `destaque`, detalhe 14 sp `textoSuave`; `avancar`. A primeira, mais provável, tem borda 3 em `texto`. "Criar item" tem borda tracejada e ícone `mais`. |
-| **Aviso da leitura** | Recheio 10 × 12, raio 10, fundo `ia`, borda esquerda 6 `iaBorda`, ícone `info` 22 em `iaBorda`, texto 16 sp 600: "Nada é salvo antes de você conferir. O que a leitura achou está destacado." |
-| **Campo lido** | Recheio 7 × 10, raio 8, rótulo + valor 17 sp. Lido: `ia`/`iaBorda`. Faltou: fundo `falta`, borda tracejada 2,5, "Não veio na nota" em `faltaBorda`. |
 | **Pergunta do que faltou** | Caixa com borda 3 `texto`, raio 12, recheio 12; ícone `conversa` 24 em `acao` e a pergunta em 17 sp 700; chips de resposta. |
-| **Microfone** | Círculo de 96, fundo `principal`, ícone 44, anel de 10 em `superficie`; "Ouvindo…" 20 sp 700; onda de 21 barras de 6 dp em `rastro`, altura de 14 a 48. Com "reduzir movimento", as barras ficam paradas. |
 | **Câmera** | Fundo `grafite`. Moldura de 250 com quatro cantos de 34 × 34 e 5 dp em `laranja`. Dicas em 17 sp 600 `branco`, centradas; "Sem localização: a foto é limpa antes do envio." em 14 sp. Disparo: anel de 84 com borda 5 `branco` e miolo `laranja`. |
 
 ### 7.16 Checklist
@@ -622,7 +608,6 @@ Rótulo "Odômetro" em 13 sp 700 caixa alta `textoSuave` com espaçamento 0,08 e
 | --- | --- |
 | **Garagem vazia** | Topo simples "Garagem" com o primeiro nome. No centro: carro vazio de 290, rastro cinza (`linha`) embaixo, título em `tituloVazio`, texto 18 sp `textoSuave`, centrados. Rodapé com "Cadastrar veículo". |
 | **Sem sinal** | Faixa no topo da área que rola: recheio 10 × 12, fundo `superficie`, borda esquerda 6 em `textoSuave`, ícone `semSinal` 22, texto 14 sp 600: o que funciona. Abaixo, cartão "Fila de envio · 2" com cada item (ícone `foto` ou `link` 24, nome 16 sp 700, estado 14 sp `textoSuave`) e a nota de que sai sozinho. A barra de status do sistema já mostra a falta de sinal; o app não desenha outra. |
-| **Erro de leitura** | Cabeçalho "Não foi possível ler a foto"; a foto ilegível em 200; caixa `superficie` com ícone `aviso` 26 em `textoSuave` e o texto em 17 sp; rodapé com "Lançar à mão" (principal) e "Tirar outra foto" (secundário). Tom neutro. |
 | **Arquivado** | Faixa como a de sem sinal, com ícone `cadeado` e o motivo; tudo somente leitura. Roubo e perda total: sem a voz do carro (GAR-10). |
 | **Convidado** | O que ele não pode fazer aparece desabilitado com o motivo (7.1). |
 | **Registro herdado** | Somente leitura; a faixa diz de quem veio; ação "Ocultar". |
@@ -674,11 +659,10 @@ O conteúdo que a spec chama de aba "Carro" (ficha atual, upgrades, mapa elétri
 | Cadastro do veículo | Cabeçalho "Passo 1 de 2"; carro cheio de 250 com a placa numa etiqueta (borda 2 `texto`, raio 5, 15 sp 800 112%); campos; opções de apelido com o exemplo de frase de cada forma; rodapé "Salvar". |
 | Primeiro uso | Cabeçalho "Passo 2 de 2"; linhas de marcar dos upgrades; últimas trocas em caixas com "Não lembro" (chip); a lacuna fica tracejada; rodapé "Concluir". |
 | Tela inicial | 7.4, palco (6.2), odômetro (7.12), balão (7.13; só com item vencido ou vencendo, 11.1), "O que vence" (7.10), linha-botão para a ficha, barra (7.3). |
-| Lançar | Cabeçalho com `fechar`; busca; sugestões (7.15); nota "funcionam sem internet"; rodapé com os dois atalhos (foto principal, voz secundário). |
-| Câmera, voz | 7.15. |
+| Lançar | Cabeçalho com `fechar`; busca; sugestões (7.15); nota "funcionam sem internet". Sem atalhos de foto e voz desde o corte da IA no lançamento (D-086). |
+| Câmera | 7.15. Serve para anexar foto ao registro ou à visita, sem leitura. |
 | Ficha de fluido | Faixa do carro pequeno; "Essenciais · falta 1 de 4"; campos e a caixa do campo que falta; data e km lado a lado; natureza em chips; quem fez; sanfona dos opcionais; rodapé com nota e "Completar depois". |
 | Ficha de elétrico | Carro pequeno com a tomada, etiquetas; fusível em destaque; dados; fotos em coluna com legenda; rodapé "Lançar nesta tomada". |
-| Revisão da leitura | Aviso da leitura; miniatura da nota de 92 com oficina e data lidas; um cartão por item com carro pequeno de 84, campos lidos e "Descartar item"; a pergunta; km com foto do hodômetro opcional; rodapé "Confirmar e salvar". |
 | Registro salvo | Topo com `fechar` e "Visita salva" (ícone `ok` 34 em `emDia`); faixa do carro; cartão da visita com os itens (`check` em `emDia`, 19 sp), selo de evidência, anexo, autor; pendência tracejada com "Completar"; rodapé "Enviar à oficina para confirmar" e "Voltar ao carro"; folha de envio. |
 | Histórico | Topo simples "Histórico" com "A Bruta · 8 registros"; faixa de busca e filtros; linha do tempo; "Informado no primeiro uso · sem data"; barra. |
 | Componente | Carro pequeno; cartão do último registro; próximo vencimento e intervalo lado a lado; caixa do intervalo com "O manual do veículo manda." (ícone em `acao`, 18 sp 800) e "Definir intervalo"; histórico do componente; rodapé "Lançar neste componente". |
@@ -716,7 +700,7 @@ O Android 14 em diante aumenta menos as letras que já são grandes; a medição
 
 1. **Texto nunca tem altura fixa.** Pino, botão, item, chip e etiqueta têm altura mínima, não altura. Cresce o componente, não se corta o texto.
 2. **Texto quebra linha** em vez de cortar. Reticências só no sobretítulo do cabeçalho em 100% e no apelido acima de duas linhas, sempre com o texto inteiro para o leitor de tela.
-3. **Lado a lado vira um embaixo do outro.** Com fonte a partir de 130%, ou quando cada coluna ficar com menos de 140 dp, todo par em duas colunas (campos, dados, próximo vencimento e intervalo, adiar, atalhos de foto e voz, planos da oferta) passa a uma coluna.
+3. **Lado a lado vira um embaixo do outro.** Com fonte a partir de 130%, ou quando cada coluna ficar com menos de 140 dp, todo par em duas colunas (campos, dados, próximo vencimento e intervalo, adiar, planos da oferta) passa a uma coluna.
 4. **Linha com texto e botão** (odômetro, lacuna, linha de marcar com "Informar") quebra: o botão desce para baixo do texto, alinhado à esquerda.
 5. **Ícone não cresce** com a fonte (fica no tamanho em dp). Alvos de toque continuam com no mínimo 48 dp.
 6. **A área que rola leva tudo.** Topo, cabeçalho, barra e rodapé de ação ficam presos; o resto rola. Em 200%, o rodapé de ação com dois botões e nota pode passar de um terço da tela: a nota sobe para a área que rola e o rodapé fica só com os botões.
@@ -864,7 +848,6 @@ E onde a voz some (mesmo assunto, texto neutro):
 | Onde | Texto |
 | --- | --- |
 | Item de segurança no checklist | Guincho: conferir o cabo e o controle. |
-| Erro de leitura | A nota ficou ilegível, mesmo na segunda tentativa. A foto foi guardada como anexo e este envio não contou na sua cota. |
 | Sem sinal | Sem sinal. Consultar, buscar, lançar à mão e o checklist funcionam normalmente. |
 | Oferta | No plano gratuito você vê a contagem de cada bloco, tudo o que vence durante a viagem e os itens de segurança. |
 | Transferência | O convite vale 14 dias e pode ser cancelado antes do aceite. |
@@ -899,7 +882,7 @@ E onde a voz some (mesmo assunto, texto neutro):
 - Usar a voz em tela de terceiros, de cobrança, de privacidade, de erro ou de segurança.
 - Mostrar valor pago, nota fiscal ou dado de outra pessoa em tela de convidado, relatório ou link.
 - Mostrar recomendação de produto, especificação ou intervalo sem fonte.
-- Usar animação que não serve para nada. As que existem (folha, aviso curto, carregando, onda da voz, sanfona, chave) somem com "reduzir movimento".
+- Usar animação que não serve para nada. As que existem (folha, aviso curto, carregando, sanfona, chave) somem com "reduzir movimento".
 - Usar emoji na interface.
 
 ---
@@ -917,6 +900,7 @@ O Rodrigo escolheu o protótipo 3 como está. Estas diferenças vêm do PRD ou d
 | Links do menu e do rodapé do site com 36 a 40 dp | 48 dp de altura de toque | PLT-13 (as páginas web seguem o mesmo critério) |
 | Pinos, etiquetas e barra com altura fixa | Altura mínima, regras de 9 | PLT-15 (fonte em 200%) |
 | Valor faltando em itálico | Cor `incompleto`, sem itálico | O itálico some em 75% e em 200%; a palavra já diz |
+| Atalhos de foto e voz no lançar, tela de voz, revisão da leitura, campo "Lido da nota" e erro de leitura | Fora. O lançar fica com a busca e as sugestões; a câmera serve só para anexar | Corte da IA no lançamento, em 01/12/2026 (D-086) |
 
 **Acrescentado, porque o protótipo não tinha**
 
@@ -936,7 +920,7 @@ O Rodrigo decidiu os 12 pontos que a Cinema levantou ao escrever este documento.
 
 **P1. Abas.** Escolhido: a barra do protótipo 3, com Carro (a tela inicial), Histórico, Lançar, Viagens e Conta. A ficha, os upgrades, o mapa elétrico, a calibragem e as oficinas abrem a partir da aba Carro; a Conta é tela inteira; o rótulo é "Viagens", como na spec (7.3 e 8.1). Alternativas apresentadas: seis posições (Início, Histórico, Lançar, Carro, Viagens, Conta); as cinco abas da spec com o Lançar flutuando sobre a tela.
 
-**P2. Cores de estado no claro.** Escolhido: escurecer só os tons abaixo de 7:1, para `#754500` (vence em breve e falta), `#185b31` (em dia), `#4b5058` (incompleto) e `#902f05` (`acaoTexto` e `iaBorda`). O laranja de desenho `#b83c06` continua, e o grafite sobre laranja-sinal (6,25:1) fica como está, só em texto grande e curto (2.2 e 2.3). Alternativa apresentada: manter a paleta 01 e aplicar os 7:1 só ao texto principal.
+**P2. Cores de estado no claro.** Escolhido: escurecer só os tons abaixo de 7:1, para `#754500` (vence em breve e falta), `#185b31` (em dia), `#4b5058` (incompleto) e `#902f05` (`acaoTexto` e `iaBorda`, token cortado em 01/12/2026, D-086). O laranja de desenho `#b83c06` continua, e o grafite sobre laranja-sinal (6,25:1) fica como está, só em texto grande e curto (2.2 e 2.3). Alternativa apresentada: manter a paleta 01 e aplicar os 7:1 só ao texto principal.
 
 **P3. Borda dos campos.** Escolhido: token `bordaCampo`, `#908978` no claro e `#717987` no escuro, só nos campos (2.2 e 7.7). Alternativas apresentadas: borda em `texto`; manter `linha`.
 
