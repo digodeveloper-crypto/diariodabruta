@@ -1,0 +1,44 @@
+# Definição do serviço web no Cloud Run (PLT-02): o app web e as páginas públicas.
+#
+# Este arquivo não leva segredo, ID de projeto nem conta: o que muda a cada publicação entra
+# por parâmetro, em `pnpm --filter @diariodabruta/public run service`, que grava o arquivo
+# preenchido fora do git. Quem publica é `gcloud run services replace` com o arquivo
+# preenchido; projeto e região vão na linha de comando (doc/decisoes.md, D-057).
+#
+#   ${IMAGE}            a imagem no registro, fixada pelo resumo (@sha256:...)
+#   ${SERVICE_ACCOUNT}  a conta do serviço, própria dele e sem permissão nenhuma
+#   ${MAX_INSTANCES}    o teto de instâncias, que é também o teto de gasto
+#
+# Os demais números são os padrões documentados do Cloud Run, escritos aqui para não
+# dependerem de padrão que mude: 1 CPU, 512 MiB, 80 pedidos por instância, 300 s por pedido.
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: diariodabruta-web
+  annotations:
+    # Aberto à internet, sem login do Google na frente: é site e app web públicos.
+    run.googleapis.com/ingress: all
+    run.googleapis.com/invoker-iam-disabled: 'true'
+    # Sem ninguém usando, nenhuma instância fica ligada.
+    run.googleapis.com/minScale: '0'
+    run.googleapis.com/maxScale: '${MAX_INSTANCES}'
+spec:
+  template:
+    metadata:
+      annotations:
+        # Cobrança por pedido: a CPU só conta enquanto há pedido sendo atendido.
+        run.googleapis.com/cpu-throttling: 'true'
+        run.googleapis.com/startup-cpu-boost: 'true'
+    spec:
+      serviceAccountName: ${SERVICE_ACCOUNT}
+      containerConcurrency: 80
+      timeoutSeconds: 300
+      containers:
+        - image: ${IMAGE}
+          ports:
+            - name: http1
+              containerPort: 8080
+          resources:
+            limits:
+              cpu: '1'
+              memory: 512Mi

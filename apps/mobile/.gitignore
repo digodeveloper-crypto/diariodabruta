@@ -1,0 +1,3 @@
+# Gerados pelo Expo e pelos comandos de build (doc/decisoes.md, D-054). Não entram no git.
+# As pastas android/, dist/ e .expo/ já estão no .gitignore da raiz.
+expo-env.d.ts
