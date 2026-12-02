@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
+    "playwright-core": "1.65.1",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }

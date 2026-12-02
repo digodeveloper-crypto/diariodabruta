@@ -1,3 +1,5 @@
 # Gerados pelo Expo e pelos comandos de build (doc/decisoes.md, D-054). Não entram no git.
 # As pastas android/, dist/ e .expo/ já estão no .gitignore da raiz.
 expo-env.d.ts
+# Prova B4 (não integrar): arquivos do banco local na web, copiados de node_modules no build.
+public/@powersync/
