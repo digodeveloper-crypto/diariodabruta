@@ -727,3 +727,13 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
   3. **Aviso atrasado depois de religar o aparelho.** Hoje o lembrete cuja hora passou com o aparelho desligado se perde, e o item só aparece na tela inicial (D-083, item 4.2). Se o responsável quiser um aviso ao abrir ou ao ligar, é regra nova da seção 10 da spec.
   4. **Segunda versão de Android.** Só havia a imagem do Android 16. Baixar outra pede aceite de licença (ponto de parada, D-030). Se o responsável quiser a prova em mais uma versão do emulador antes dos aparelhos, ele autoriza o download; senão os dois aparelhos de verdade devem ter versões diferentes de Android.
 - **Número de decisão:** esta tarefa usou D-080 a D-084, a faixa inteira.
+
+## D-085. A leitura de nota por IA sai do produto; B3c cancelada (B3c; IA-02)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável.
+- **O que aconteceu:** com a B3c parada à espera da chave no plano pago, o responsável propôs simplificar o produto: sem IA para ler a nota, o usuário lança item a item. O orquestrador recomendou adiar a decisão para o ponto de parada 8 ou adiar a função para depois do lançamento; o responsável decidiu cortar já.
+- **Decisão:** a leitura de nota por IA sai do produto. A B3c é cancelada sem a medição com notas reais e sem aprovação final. O ramo `feature/IA-02-prova-nota` fica guardado só no computador do responsável, como registro do que foi medido com dados inventados; não sobe. As decisões D-063 a D-067 não entram neste arquivo e os números ficam sem uso.
+- **O que não muda com esta decisão:** o funil do dicionário (B3d) segue como está, com o Gemini. O que acontece com os outros usos de IA, com a foto da nota como comprovante e com o que o plano pago oferece só o responsável decide, depois do levantamento de impacto.
+- **Consequência:** o PRD, a spec e o split precisam refletir o corte. Nenhum documento muda antes de o responsável ver o levantamento e decidir os pontos em aberto.
+- **Motivo:** simplificar o produto.
+- **Alternativas apresentadas:** terminar a B3c e decidir com o acerto medido nas notas reais; adiar a leitura de nota para depois da 1.0.0.
