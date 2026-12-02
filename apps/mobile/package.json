@@ -1,5 +1,17 @@
 {
   "name": "@diariodabruta/mobile",
   "version": "0.0.0",
-  "private": true
+  "private": true,
+  "scripts": {
+    "build:android": "node scripts/build-android.mjs",
+    "build:web": "node scripts/build-web.mjs"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "catalog:",
+    "expo": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-native": "catalog:",
+    "react-native-web": "catalog:"
+  }
 }

@@ -1,0 +1,27 @@
+# O que entra no contexto do build de apps/public/Dockerfile (a raiz do repositório).
+# Começa fechado e abre só o que o build usa: nada de .git, doc, banco, chave ou arquivo local.
+*
+
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!tsconfig.base.json
+!apps
+!packages
+!e2e/package.json
+
+# Dentro do que abriu, fica de fora o que é gerado ou é da máquina.
+**/node_modules
+**/dist
+**/android
+**/ios
+**/.expo
+**/.env*
+**/*.apk
+**/*.aab
+**/*.keystore
+**/*.jks
+**/*.p12
+**/*.pem
+**/*.key
+**/*.log

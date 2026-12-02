@@ -1,5 +1,17 @@
 {
   "name": "@diariodabruta/public",
   "version": "0.0.0",
-  "private": true
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node src/main.ts",
+    "build:image": "node scripts/build-image.mjs",
+    "service": "node src/render-service.ts"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
 }

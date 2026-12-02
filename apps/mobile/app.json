@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Diário da Bruta",
+    "slug": "diariodabruta",
+    "version": "0.0.0",
+    "platforms": ["android", "web"],
+    "android": {
+      "package": "br.com.diariodabruta.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
