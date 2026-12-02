@@ -986,3 +986,11 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Conferência da entrega:** o painel do Resend mostra o envio de teste da B3f como entregue (D-078). Ver a caixa de entrada fica com o responsável.
 - **Limites que continuam valendo:** só esses dois serviços. Senha, código de verificação, pagamento, troca de plano, aceite de contrato e ação sem volta continuam parando e chamando o responsável. Ligar o domínio (D-087) depende de DNS e de escolhas do ponto de parada 8.
 - **Onde isto ajusta a D-077 e a D-078:** elas dizem que a conta, a chave e o arquivo são do responsável. Continuam sendo; quem criou a chave e preencheu o arquivo, a pedido dele, foi o orquestrador.
+
+## D-092. Domínio verificado no Resend; registros de DNS criados na Hostinger (PLT-07; D-076, D-087)
+
+- **Data:** 01/12/2026. **Decidido por:** responsável. Ele adicionou o domínio `diariodabruta.com.br` no Resend, na região de São Paulo (como propõe a D-076), e autorizou o orquestrador, só desta vez, a usar a sessão dele na Hostinger para criar os 3 registros de DNS que o Resend pede.
+- **O que foi criado na Hostinger:** um TXT em `resend._domainkey` (a chave pública de assinatura), um CNAME em `rsend` e um CNAME em `send`, os três com os valores mostrados pelo Resend. Conferido no servidor de nomes do domínio; o Resend passou a mostrar o domínio como verificado.
+- **Efeito colateral:** ao receber o primeiro registro, a Hostinger apagou sozinha 3 registros de fábrica do domínio novo: o TXT `_dmarc` com `v=DMARC1; p=reject`, o TXT da raiz com `v=spf1 -all` e o MX nulo da raiz. Está no histórico de DNS da Hostinger, que permite restaurar.
+- **Decisão sobre a proteção:** o responsável escolheu deixar como está por ora. O domínio fica sem regra de DMARC e sem SPF na raiz até a B8. Proposta do orquestrador para a B8: recriar o `_dmarc` com `p=reject` e o SPF da raiz com `-all`, que não atrapalham o envio pelo Resend (a assinatura é do próprio domínio e o endereço de retorno fica em `send`); o MX nulo fica de fora enquanto o domínio for remetente.
+- **O que não mudou:** o remetente dos testes continua sendo o de teste do fornecedor (D-077). A troca para um endereço do domínio próprio, e qual endereço, fica para a B8. A Hostinger continua fora da autorização geral (D-091): a de hoje valeu para estes 3 registros.
