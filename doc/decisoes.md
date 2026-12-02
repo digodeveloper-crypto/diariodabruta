@@ -1161,3 +1161,32 @@ Formato: `D-NNN`, título, data, quem decidiu, decisão, motivo e alternativas. 
 - **Efeito colateral:** ao receber o primeiro registro, a Hostinger apagou sozinha 3 registros de fábrica do domínio novo: o TXT `_dmarc` com `v=DMARC1; p=reject`, o TXT da raiz com `v=spf1 -all` e o MX nulo da raiz. Está no histórico de DNS da Hostinger, que permite restaurar.
 - **Decisão sobre a proteção:** o responsável escolheu deixar como está por ora. O domínio fica sem regra de DMARC e sem SPF na raiz até a B8. Proposta do orquestrador para a B8: recriar o `_dmarc` com `p=reject` e o SPF da raiz com `-all`, que não atrapalham o envio pelo Resend (a assinatura é do próprio domínio e o endereço de retorno fica em `send`); o MX nulo fica de fora enquanto o domínio for remetente.
 - **O que não mudou:** o remetente dos testes continua sendo o de teste do fornecedor (D-077). A troca para um endereço do domínio próprio, e qual endereço, fica para a B8. A Hostinger continua fora da autorização geral (D-091): a de hoje valeu para estes 3 registros.
+
+## D-093. content:check: a aprovação de segurança é conferida no passo 10, não no 4 (C4; BAS-02, BAS-08)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C4, aceito pelo orquestrador.
+- **O que aconteceu:** a spec, seção 5.7, põe no passo 4 "todo `safety` tem `approved_by`", e o split pede os passos 1 a 9 verdes na C4, com o 10 verde só depois da C5. Antes da C5 nenhuma linha tem `approved_by`, então as duas coisas não fecham juntas.
+- **Decisão:**
+  1. O passo 4 confere só a fonte: intervalo, fator de uso severo, inspeção específica e antecipação de lembrete.
+  2. O passo 10 confere a aprovação inteira: toda linha que pede aprovação tem `approved_by`, e cada `approved_by` está em commit do responsável (D-094). Sem aprovação, o passo fica pendente; aprovação em commit de agente faz o passo falhar.
+  3. Pedem aprovação as linhas de `intervals.json` e `inspections.json` com `safety` verdadeiro, as de item com `safety` verdadeiro, as de item dos componentes de freios, direção e rodas e pneus, as de item da ficha de pneu, as de cinta e guincho, e a inspeção padrão da ficha de pneu. Hoje são 31.
+  4. `content:check --strict`, para a esteira de versão, trata passo pendente como falha.
+- **Motivo:** cumpre o que o split pede para a C4 e para a C5 sem afrouxar a regra: a falta de aprovação continua aparecendo, como pendência, até a C5.
+- **Aberto para o responsável:** conferir a lista de temas do item 3; rodas e pneus entra inteiro (alinhamento, balanceamento, rodízio), pelo lado prudente.
+
+## D-094. content:check: como o passo 10 reconhece o commit do responsável (C4; BAS-08)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C4, aceito pelo orquestrador.
+- **O que aconteceu:** o passo 10 aceita `approved_by` só em commit do responsável. Os agentes e o responsável usam a mesma identidade no git desta máquina, então nome e e-mail do autor não separam um do outro, e o repositório é público, sem lugar para e-mail.
+- **Decisão:** para cada `approved_by` preenchido, o script acha por `git blame` o commit que escreveu a linha. A linha vale quando está em commit e a mensagem desse commit não tem o rodapé `Co-Authored-By`, que todo commit de agente leva. Linha fora de commit, ou em commit com o rodapé, faz o passo falhar.
+- **Motivo:** é a única marca que hoje separa o commit de agente do commit do responsável.
+- **Limite:** a regra depende de o agente seguir a instrução do rodapé.
+- **Aberto para o responsável:** reforçar com commit assinado (chave própria do responsável) e fazer o passo 10 exigir a assinatura.
+
+## D-095. Versão da baseline: resumo dos arquivos que vão para o banco (C4; BAS-10)
+
+- **Data:** 01/12/2026. **Decidido por:** agente da C4, aceito pelo orquestrador.
+- **O que aconteceu:** o passo 11 confere `dict_meta.baseline_version`, mas nenhum documento diz o formato da versão.
+- **Decisão:** a versão é o começo, em 12 caracteres hexadecimais, do SHA-256 dos 14 arquivos de `packages/content` que vão para o banco (fora `coverage_tests.json` e `normalize_cases.json`), cada um com o nome e o conteúdo em JSON compacto. O `content:check` mostra a versão. O passo 11 fica pendente enquanto nenhuma migração grava `baseline_version`; passa quando uma migração grava a versão atual; falha quando a baseline mudou depois da última carga.
+- **Motivo:** muda sozinha a cada mudança da baseline, sem ninguém lembrar de subir número, e serve de prova de que a carga é a da versão do código (BAS-10, spec 5.6, recarga).
+- **Aberto para o responsável:** trocar por número de versão escrito à mão, se preferir algo legível. A F1-02 grava esta versão na migração de carga.
