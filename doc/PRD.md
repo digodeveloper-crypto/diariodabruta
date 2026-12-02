@@ -15,7 +15,7 @@ A aposta central é que o dono de 4x4 cuida muito do carro e registra mal. O his
 A versão 1 é entregue em três etapas, mais o lançamento:
 
 1. **A gaveta:** garagem, registros com fichas, upgrades, lembretes e busca.
-2. **O lançamento inteligente:** registro por texto livre, foto e voz, dicionário que cresce sozinho e checklist pré-expedição.
+2. **O lançamento inteligente:** dicionário que cresce sozinho e checklist pré-expedição.
 3. **Gente em volta do carro:** confirmação da oficina, motoristas convidados, transferência e relatório de venda.
 
 Este PRD diz o que construir e por quê. A spec diz como. Tudo o que depende de Google Play e Apple fica por último, e o lançamento público só acontece com as duas plataformas prontas.
@@ -57,7 +57,7 @@ As personas abaixo servem para testar os fluxos. Os dados delas aparecem nos pro
 | Persona | Quem é | O que quer | O que testa |
 | --- | --- | --- | --- |
 | Rafael | Dono de picape com lift, faz a manutenção em casa. | Controle e lembretes. Não tem nota de oficina, só de peças. | Registro manual, serviço feito pelo dono com evidência, upgrades. |
-| Carla | Leva tudo à preparadora e não quer digitar. | Que o histórico se preencha quase sozinho. | Foto da nota, voz, confirmação da oficina. |
+| Carla | Leva tudo à preparadora e não quer digitar. | Que o histórico se preencha quase sozinho. | Foto da nota como comprovante, confirmação da oficina. |
 | Marcos | Vai vender o jipe. | Mostrar que o carro foi bem cuidado. | Relatório de venda e transferência. |
 | Juliana | Comprou o carro do Marcos e não tinha o app. | Receber o histórico e continuar dali. | Aceite de transferência, pedido posterior, junção de históricos. |
 | Seu Antônio | Dono de oficina, sem tempo para sistema. | Cliente voltando. | Confirmação por link, sem conta. |
@@ -78,7 +78,7 @@ Estes princípios decidem os casos que o documento não previu. Em conflito, val
 4. **Coringa: serve para qualquer veículo.** Os campos essenciais descrevem o produto ou o serviço, nunca o modelo do carro. Não existe base de dados por modelo.
 5. **O essencial é obrigatório.** "Óleo 3 litros" não basta: o app pede marca e tipo. "Lift" não basta: pede a altura.
 6. **Sem burocracia.** Poucos campos obrigatórios, autocompletar, "repetir o último" e "completar depois".
-7. **IA na entrada, regra fixa no resto.** A IA entende texto, foto e voz. Lembretes, cálculos e alertas são regras previsíveis.
+7. **IA na entrada, regra fixa no resto.** A IA entra só no termo que o dicionário não conhece e na pergunta sobre o carro. Lançamento, lembretes, cálculos e alertas são regras previsíveis.
 8. **Nada gravado sem conferência.** Tudo o que a IA extrai aparece para o usuário confirmar.
 9. **O app organiza e lembra; não substitui o manual.** Nenhuma recomendação técnica sobre qual produto usar.
 10. **Fato conferido ou fato fora.** Intervalos e especificações só entram com fonte anotada.
@@ -92,7 +92,7 @@ A versão 1 é construída em três etapas testáveis e um lançamento. Ao fim d
 | Etapa | Versão | O que entrega | Onde roda |
 | --- | --- | --- | --- |
 | 1. A gaveta | 0.1.0 | Conta, garagem, registros com fichas, upgrades, mapa elétrico, lembretes de manutenção e de documentos, conferência mensal, busca, uso sem sinal, dicionário com a baseline. | Web no Cloud Run e app Android instalado por arquivo. |
-| 2. Lançamento inteligente | 0.2.0 | Registro por texto livre, foto e voz; dicionário automático; checklist pré-expedição e revisão pós-viagem. | Igual à etapa 1. |
+| 2. Lançamento inteligente | 0.2.0 | Dicionário automático, pergunta sobre o carro, checklist pré-expedição e revisão pós-viagem. | Igual à etapa 1. |
 | 3. Gente em volta do carro | 0.3.0 | Confirmação da oficina por link, motoristas convidados, transferência, relatório de venda. | Igual à etapa 1. |
 | Lançamento | 1.0.0 | iPhone, publicação no Google Play e na App Store, planos e cobrança, notificações das lojas, domínio próprio. | Lojas e diariodabruta.com.br. |
 
@@ -102,6 +102,7 @@ O levantamento da baseline do dicionário (seção 11) começa antes da etapa 1,
 
 - Base de dados por modelo de veículo (capacidades, fluidos e intervalos de fábrica).
 - Validação oficial de nota fiscal pela chave de acesso.
+- Lançamento por foto, voz ou texto livre lido por IA, e leitura do código de barras ou QR da nota (cortados em 01/12/2026, D-086). Todo lançamento é por formulário, item a item.
 - Leitura do CRLV e transferência automática por prova de posse.
 - Conta de oficina, lançamento feito pela oficina e lista pública de oficinas.
 - Diário de expedições, rotas e GPS.
@@ -242,23 +243,23 @@ O lembrete certo, na hora certa, é o que fixa o app. Poucos e certeiros: aviso 
 
 ## 9. Lançamento inteligente (etapa 2)
 
-A IA é a porta de entrada dos dados: entende o que o usuário escreveu, fotografou ou falou e monta a ficha para ele confirmar. A gaveta em si continua sendo software previsível.
+Desde 01/12/2026 (D-086), todo lançamento é por formulário, item a item (seção 7). A foto da nota ou do serviço continua entrando como anexo, sem leitura (seção 14). A IA fica em dois pontos: o termo que o dicionário não conhece (seção 10) e a pergunta sobre o carro. A gaveta em si continua sendo software previsível.
 
 **Jornada de teste**
 
-Carla sai da preparadora, fotografa a nota e diz "trocaram o óleo do motor e o filtro". O app mostra dois registros preenchidos com data, oficina e produtos, pergunta a viscosidade que a nota não trazia e pede a foto do hodômetro. Ela confirma e pronto.
+A jornada da Carla (foto da nota e voz) saiu com o corte da IA no lançamento (D-086). A jornada desta seção é pendência do responsável (D-090).
 
 **Onde a IA entra**
 
 | ID | Regra | Critério de aceite |
 | --- | --- | --- |
-| IA-01 | Texto livre vira ficha. | "Coloquei um acendedor 12v na caçamba" resulta em ficha de elétrico, local caçamba, com as perguntas certas. |
-| IA-02 | Foto de nota fiscal vira um ou mais registros. | Extrai data, fornecedor e itens. Cada item vira um registro proposto. |
-| IA-03 | Foto de rótulo, etiqueta de pneu ou embalagem preenche a ficha. | Extrai marca, linha, viscosidade, especificação ou medida. |
-| IA-04 | Foto do hodômetro preenche o km. | O número lido aparece para confirmação. |
-| IA-05 | Voz vira ficha. | O áudio é transformado em texto e segue o caminho de IA-01. |
-| IA-06 | A IA pergunta o essencial que faltou. | Se a nota diz só "óleo 3 litros", o app pede marca e tipo antes de considerar o registro completo. |
-| IA-07 | Nada é gravado sem confirmação. | Todo dado extraído aparece em tela de revisão, com o que veio da IA destacado. O usuário corrige ali, sem reenviar. |
+| IA-01 | Cortado em 01/12/2026 (D-086). | |
+| IA-02 | Cortado em 01/12/2026 (D-085, D-086). | |
+| IA-03 | Cortado em 01/12/2026 (D-086). | |
+| IA-04 | Cortado em 01/12/2026 (D-086). | |
+| IA-05 | Cortado em 01/12/2026 (D-086). | |
+| IA-06 | Cortado em 01/12/2026 (D-086). O formulário pede o essencial que falta (REG-02). | |
+| IA-07 | Cortado em 01/12/2026 (D-086). Sem leitura de foto, voz ou texto livre, não há tela de revisão; o registro só nasce quando o usuário salva o formulário. | |
 | IA-08 | Pergunta livre sobre o próprio carro. | "Quando troquei o óleo do diferencial?" e "qual o fusível da tomada da caçamba?" respondem com base só nos registros daquele veículo, com link para o registro. Sem registro que responda, diz "não tenho isso anotado". Precisa de internet. |
 | IA-09 | Item desconhecido ganha ficha proposta. | A IA escolhe uma das sete fichas; os campos são os da ficha, que são fechados. Segue o funil do dicionário (seção 10). |
 
@@ -274,23 +275,23 @@ Carla sai da preparadora, fotografa a nota e diz "trocaram o óleo do motor e o 
 
 | ID | Regra | Critério de aceite |
 | --- | --- | --- |
-| IA-13 | O que código comum resolve não vai para a IA. | QR code e código de barras são lidos no aparelho. Busca e filtros são locais. O termo que já está no dicionário não chama a IA. |
-| IA-14 | No app, o texto da foto é extraído no aparelho. | A IA recebe o texto, não a imagem, sempre que a leitura local for suficiente. Na web, a imagem pode ir à IA. |
-| IA-15 | Modelo pequeno por padrão, maior só na falha. | O modelo maior entra quando o pequeno devolve baixa confiança ou a nota está ilegível. |
-| IA-16 | O plano gratuito tem cota mensal de lançamentos inteligentes. | Cada foto ou áudio enviado conta 1, não importa quantos registros gere. Texto digitado conta 1 só quando precisar da IA. Leitura que falha não conta. Perguntas livres (IA-08) têm cota própria. Cota inicial de 10 envios por mês (premissa, a revisar com a simulação de custo). O plano pago tem um teto de uso justo. Valores em configuração. |
-| IA-17 | Sem sinal, a foto e o áudio ficam na fila. | O registro é salvo como incompleto com o anexo e processado quando a conexão volta. |
-| IA-18 | Cada chamada à IA é medida. | Custo por lançamento e por usuário ativo disponível em painel interno. |
+| IA-13 | O que código comum resolve não vai para a IA. | Busca e filtros são locais. O termo que já está no dicionário não chama a IA. |
+| IA-14 | Cortado em 01/12/2026 (D-086). | |
+| IA-15 | Cortado em 01/12/2026 (D-086). O modelo maior só servia à leitura do lançamento; no funil, certeza baixa vira pergunta ao usuário (seção 10). | |
+| IA-16 | O plano gratuito tem cota mensal de uso da IA. | Texto digitado conta 1 envio só quando precisar da IA: o termo novo que chega ao juiz do funil (seção 10). Termo que já está no dicionário não conta. Chamada que falha não conta. Perguntas livres (IA-08) têm cota própria. Cota inicial de 10 envios por mês (premissa, a revisar com a simulação de custo). O plano pago tem um teto de uso justo. Valores em configuração. A cota foi pensada para o lançamento por IA, cortado em 01/12/2026: quanto ela vale e se o funil continua contando nela é pendência do responsável (D-090). |
+| IA-17 | Cortado em 01/12/2026 (D-086). O termo novo sem sinal segue DIC-18. | |
+| IA-18 | Cada chamada à IA é medida. | Custo por chamada e por usuário ativo disponível em painel interno. |
 
 **Casos difíceis**
 
 | ID | Regra | Critério de aceite |
 | --- | --- | --- |
-| IA-19 | Nota ilegível tem saída. | Depois da tentativa com o modelo maior, o app guarda a foto como anexo e abre o lançamento manual, sem gastar cota. |
-| IA-20 | O usuário descarta o que não é do carro. | Na revisão, cada item proposto pode ser descartado. Mão de obra, desconto e itens fora do veículo não viram registro. |
-| IA-21 | A mesma nota não entra duas vezes. | Nota já usada no mesmo veículo gera aviso antes de criar registros. |
-| IA-22 | A transcrição da voz é mostrada e pode ser corrigida. | O áudio é apagado depois da transcrição. |
-| IA-23 | Foto e voz podem ser combinadas. | Enviadas juntas, contam como 1 envio e viram uma única revisão. |
-| IA-24 | Vários itens da mesma nota viram uma visita. | Os registros propostos nascem agrupados (REG-15). |
+| IA-19 | Cortado em 01/12/2026 (D-086). | |
+| IA-20 | Cortado em 01/12/2026 (D-086). | |
+| IA-21 | Cortado em 01/12/2026 (D-086). | |
+| IA-22 | Cortado em 01/12/2026 (D-086). | |
+| IA-23 | Cortado em 01/12/2026 (D-086). | |
+| IA-24 | Cortado em 01/12/2026 (D-086). A visita é agrupada à mão (REG-15). | |
 
 ## 10. Dicionário automático (etapas 1 e 2)
 
@@ -476,8 +477,8 @@ O app não presume que o registro é verdadeiro nem falso: mostra quanta evidên
 | EVD-02 | Serviço feito pelo dono chega ao nível "com evidência". | Nota da peça ou foto do serviço bastam. O perfil de quem faz em casa não é penalizado. |
 | EVD-03 | Foto tirada pela câmera do app é marcada como tal. | Guarda data e hora da captura. Foto vinda da galeria é aceita e marcada como "da galeria". Localização não é guardada. |
 | EVD-04 | O app incentiva a foto do hodômetro em cada serviço. | Sugestão em um toque, nunca obrigatória. |
-| EVD-05 | A nota fiscal é guardada como foto ou PDF. | Na versão 1 não há consulta oficial pela chave. A chave de acesso, quando lida, fica guardada para validação futura. |
-| EVD-06 | A mesma nota não comprova serviço em dois veículos. | Chave de acesso repetida em outro veículo gera aviso ao usuário. |
+| EVD-05 | A nota fiscal é guardada como foto ou PDF. | Na versão 1 não há consulta oficial pela chave, e a chave de acesso não é lida nem guardada (D-086). |
+| EVD-06 | Cortado em 01/12/2026 (D-086). | |
 | EVD-07 | Data de criação e edições são visíveis. | Vale REG-09. O relatório mostra quando cada registro foi criado. |
 
 **Confirmação da oficina (etapa 3)**
@@ -562,7 +563,6 @@ O grátis guarda e lembra. O pago poupa trabalho e prepara para a trilha. Como q
 | Lembretes por km e data | Sim | Sim |
 | Upgrades e mapa elétrico | Sim | Sim |
 | Uso sem sinal | Sim | Sim |
-| Lançamento por foto, voz e texto livre | Cota mensal (IA-16) | Sem aperto |
 | Fotos e documentos guardados | Limite de armazenamento | Limite alto |
 | Checklist pré-expedição | Resumo e itens de segurança (CHK-06) | Completo |
 | Relatório de venda e exportação em PDF | Não | Sim |
@@ -576,7 +576,7 @@ O grátis guarda e lembra. O pago poupa trabalho e prepara para a trilha. Como q
 | PLN-02 | Há 30 dias de teste com tudo liberado. | Começa quando a pessoa toca pela primeira vez num recurso pago, sem pedir cartão. Ao fim, a conta vira gratuita: nada é apagado e tudo continua em uso manual, com lembretes (PLN-12). |
 | PLN-03 | O plano anual é o destaque. | Preço de partida entre R$ 99 e R$ 119 por ano; mensal em torno de R$ 14,90. Valores a confirmar depois da simulação de custo. |
 | PLN-04 | Existe um passe de expedição, em teste. | Pagamento único que libera o checklist completo de uma viagem. Entra como experimento no lançamento. |
-| PLN-05 | A oferta aparece dentro da ação. | Só nos gatilhos: antes de uma expedição, fim da cota de IA, fim do teste, relatório de venda, exportação em PDF, limite de fotos, convite de motorista e segundo veículo. Nada de pop-up ao abrir o app. |
+| PLN-05 | A oferta aparece dentro da ação. | Só nos gatilhos: antes de uma expedição, fim do teste, relatório de venda, exportação em PDF, limite de fotos, convite de motorista e segundo veículo. Nada de pop-up ao abrir o app. |
 | PLN-06 | Sempre existe a saída gratuita. | Toda tela de oferta tem a opção de continuar no manual, visível. |
 | PLN-07 | O app registra o gatilho de cada assinatura. | Relatório interno de qual recurso levou à compra. |
 | PLN-08 | Acima do limite de fotos, nada é apagado. | O usuário gratuito deixa de anexar fotos novas até liberar espaço ou assinar. Os registros continuam. |
@@ -605,16 +605,16 @@ O Diário da Bruta é um app de celular de verdade, com uma versão web ao lado.
 | PLT-03 | Tudo o que depende das lojas fica por último. | Contas de desenvolvedor, publicação, revisão, cobrança e notificações das lojas entram só na 1.0.0. |
 | PLT-04 | O lançamento público exige as duas plataformas. | Nenhuma divulgação aberta antes de Android e iPhone publicados. |
 | PLT-05 | Dados e login no Supabase; web no Cloud Run. | Como no Campinguim. Detalhes na spec. |
-| PLT-06 | A web faz o que o app faz, menos o que depende do aparelho. | Garagem, registros, lembretes na tela, checklist e relatórios funcionam. Leitura de texto no aparelho e notificação nativa são do app. |
+| PLT-06 | A web faz o que o app faz, menos o que depende do aparelho. | Garagem, registros, lembretes na tela, checklist e relatórios funcionam. Notificação nativa é do app. |
 | PLT-07 | As páginas públicas são web. | Confirmação da oficina e relatório de venda abrem no navegador, sem app e sem conta. Aceite e liberação de transferência abrem no navegador, com login. |
 | PLT-08 | O app funciona sem sinal. | Sem internet: consultar tudo, buscar, lançar manualmente, ver o mapa elétrico, gerar e marcar o checklist. |
-| PLT-09 | O que precisa de internet entra na fila. | Fotos, áudios, leituras por IA e envios de link são processados quando a conexão volta, com o estado visível. |
+| PLT-09 | O que precisa de internet entra na fila. | Fotos, termos novos que esperam o funil (DIC-18) e envios de link são processados quando a conexão volta, com o estado visível. |
 | PLT-10 | Dois aparelhos não perdem dados. | Alterações feitas sem sinal em aparelhos diferentes são reconciliadas sem apagar registro. Regras na spec. |
 | PLT-11 | Fotos são reduzidas antes do envio. | Tamanho máximo definido na spec. O aparelho guarda miniaturas de todas e o original das mais recentes. |
 | PLT-12 | Só português do Brasil na versão 1. | Textos em arquivo próprio, nunca soltos no código, para permitir outros idiomas depois. |
 | PLT-13 | Usável com uma mão suja, sob sol. | Alvos de toque de 48 dp ou mais, contraste de 7:1 no modo claro e ação principal no terço inferior da tela. |
 | PLT-14 | Abertura rápida. | A tela inicial aparece com os dados locais, sem esperar a rede, em até 2 segundos num aparelho intermediário em modo avião. |
-| PLT-15 | Acessibilidade básica. | Textos respeitam o tamanho de fonte do sistema e os botões têm rótulo para leitor de tela. Selos de evidência e de vencimento usam texto e ícone, nunca só cor. Tudo o que se faz por voz também se faz por toque. |
+| PLT-15 | Acessibilidade básica. | Textos respeitam o tamanho de fonte do sistema e os botões têm rótulo para leitor de tela. Selos de evidência e de vencimento usam texto e ícone, nunca só cor. |
 | PLT-16 | Domínios. | Principal: diariodabruta.com.br. Proteção: diariodabruta.com e diariodobruto.com.br, redirecionando. Usados a partir da 1.0.0. |
 
 ## 18. Privacidade e segurança
@@ -630,7 +630,7 @@ O app guarda placa, fotos, notas fiscais e a rotina de um veículo. A regra é c
 | PRV-03 | Notas fiscais são privadas. | Trazem CPF e endereço. Nunca aparecem em página pública, relatório ou link da oficina, e só passam na transferência se o dono marcar. |
 | PRV-04 | O usuário apaga a conta e os dados. | Pelo próprio app. A exclusão remove dados pessoais, notas e as fotos que não foram transferidas. Registros e fotos técnicas já transferidos, ou lançados no veículo de outra pessoa, permanecem sem identificação. Cópias de segurança são apagadas no ciclo normal de retenção, descrito na política. |
 | PRV-05 | O usuário exporta tudo o que é seu. | Arquivo com registros, upgrades e anexos, disponível em qualquer plano. |
-| PRV-06 | O que vai para a IA é o necessário. | O texto e a imagem do lançamento. O fornecedor de IA não pode usar os dados para treinar modelos, por contrato ou configuração. |
+| PRV-06 | O que vai para a IA é o necessário. | O termo novo que chega ao juiz do funil, e a pergunta sobre o carro com os trechos dos registros que a respondem. O fornecedor de IA não pode usar os dados para treinar modelos, por contrato ou configuração. |
 | PRV-07 | A base comum do dicionário não tem dado pessoal. | Vale DIC-08. |
 | PRV-08 | O consentimento é claro e curto. | No cadastro: para que servem os dados, o que vai para a IA e que o histórico técnico pode seguir com o veículo (TRF-12). |
 | PRV-09 | Estatísticas são agregadas. | Dados de uso do dicionário ("produtos mais usados") só saem agregados e sem identificação, com número mínimo de veículos por recorte. |
@@ -646,7 +646,7 @@ O app guarda placa, fotos, notas fiscais e a rotina de um veículo. A regra é c
 | DEF-04 | Consultar uma placa não revela nada. | A resposta a TRF-02 é sempre a mesma, exista ou não histórico. Há limite de pedidos por conta. |
 | DEF-05 | Chaves e senhas nunca ficam no app nem no repositório. | A chave do fornecedor de IA e a chave de serviço do banco existem só no servidor. |
 | DEF-06 | Toda chamada à IA passa pelo servidor. | O app nunca fala direto com o fornecedor. O servidor aplica cota e limite por conta. |
-| DEF-07 | Texto vindo de foto ou nota é dado, nunca instrução. | Um texto malicioso numa nota não muda o comportamento da IA. Caso de teste na spec. |
+| DEF-07 | Texto vindo do usuário ou dos registros é dado, nunca instrução. | Um texto malicioso num termo, numa pergunta ou num registro não muda o comportamento da IA. Caso de teste na spec. |
 | DEF-08 | Arquivos são privados por padrão. | Fotos e notas só abrem com autorização. Fotos de relatório usam endereço temporário. |
 | DEF-09 | O banco só muda por migração versionada. | Nenhuma alteração manual de tabela pelo painel. |
 | DEF-10 | Backup diário em produção. | Ativo desde o início do teste fechado, com teste de restauração antes dele e de novo antes da 1.0.0. |
@@ -775,11 +775,10 @@ O maior risco é o app virar mais um lugar onde a pessoa começa a registrar e p
 
 | Risco | Efeito | Como reduzir |
 | --- | --- | --- |
-| Lançar dá trabalho. | A pessoa desiste antes de ver valor. | Fichas curtas, autocompletar, "repetir o último", "completar depois", foto e voz. |
+| Lançar dá trabalho. | A pessoa desiste antes de ver valor. | Fichas curtas, autocompletar, "repetir o último", "completar depois". |
 | Baseline fraca. | O app não reconhece termos comuns e o custo de IA sobe. | Teste de cobertura com 90% (BAS-12) antes da etapa 1. |
 | Intervalo sugerido errado. | Manutenção atrasada ou confiança perdida. | Só com fonte, sempre rotulado como sugestão geral, com o manual como referência. |
-| IA extrai dado errado. | Histórico com erro perde valor. | Confirmação obrigatória (IA-07) e destaque do que veio da IA. |
-| Custo de IA acima do previsto. | Plano gratuito inviável. | Cota, modelo pequeno, texto em vez de imagem, medição por conta (IA-13 a IA-18). |
+| Custo de IA acima do previsto. | Plano gratuito inviável. | Cota, dicionário antes da IA, medição por conta (IA-13, IA-16, IA-18). |
 | Dicionário automático se degrada. | Duplicatas e uniões erradas. | Uniões reversíveis, consenso para promover, faxina e painel (seção 10). |
 | Antigo dono ignora o pedido. | O histórico não passa. | Pedido que não expira e junção posterior (TRF-05 e TRF-06). Aceito como limite da versão 1. |
 | Oficina não adere. | O terceiro nível de evidência fica vazio. | Confirmação em um toque, sem conta, e retorno de cliente como troca. |
@@ -813,7 +812,7 @@ O maior risco é o app virar mais um lugar onde a pessoa começa a registrar e p
 - Campo essencial aceita "não sei".
 - Registros de convidado ficam no veículo.
 - O teste de 30 dias começa no primeiro recurso pago tocado. Voltar ao gratuito não trava nada.
-- A cota de IA conta por foto ou áudio enviado; falha não conta.
+- A cota de IA conta por foto ou áudio enviado; falha não conta. Superada em 01/12/2026: o lançamento por foto e voz saiu (D-086).
 - Quem usa só a web assina pelo app.
 - Itens de segurança do checklist são gratuitos.
 - Item novo criado pela IA ganha só inspeção genérica.
@@ -869,11 +868,18 @@ O maior risco é o app virar mais um lugar onde a pessoa começa a registrar e p
 - Antes do código, a trilha técnica (baseline e prova técnica) avança sem esperar a escolha da identidade e do protótipo. Da base em diante, nada anda sem as duas escolhas.
 - Publicar em produção e marcar versão ao fim de cada etapa só com liberação do responsável.
 
+**Decisões do corte da IA no lançamento, em 01/12/2026 (D-085, D-086)**
+
+- Sai toda a IA no lançamento: foto lida por IA (nota, rótulo, etiqueta de pneu, hodômetro), voz e texto livre. Todo lançamento é por formulário, item a item. A IA fica só no funil do dicionário e na pergunta sobre o carro.
+- A foto da nota ou do serviço continua podendo ser anexada ao registro, sem leitura. O nível "com evidência" continua valendo pelo anexo.
+- Sai a leitura do código de barras ou QR da nota no aparelho, e com ela a guarda da chave da nota e o aviso de nota repetida em outro veículo. Pode voltar numa versão futura.
+- O plano pago perde a linha do lançamento por foto, voz e texto livre, e a oferta por fim da cota de IA no lançamento some.
+
 **Premissas a confirmar**
 
 | Premissa | Valor inicial | Quando confirmar |
 | --- | --- | --- |
-| Cota gratuita de lançamentos inteligentes | 10 por mês | Depois da simulação de custo de IA. |
+| Cota gratuita de envios à IA (IA-16) | 10 por mês | Depois da simulação de custo de IA. O valor foi pensado para o lançamento por IA, cortado em 01/12/2026 (D-090). |
 | Preço | R$ 99 a R$ 119 por ano; cerca de R$ 14,90 por mês | Antes da 1.0.0. |
 | Consenso para promover item | 3 contas | Com dados do teste fechado. |
 | Mínimos da baseline | Tabela da seção 11 | Ao fim do levantamento. |
@@ -895,6 +901,7 @@ O que ficou de fora está guardado aqui, com o que precisaria acontecer para ent
 | Ideia | O que é | Entra quando |
 | --- | --- | --- |
 | Validação de nota fiscal | Consulta oficial pela chave de acesso, criando um nível "nota validada". | Houver CNPJ, custo por consulta conhecido e demanda pelo relatório de venda. |
+| Código da nota | Leitura do código de barras ou QR da nota no aparelho, com a guarda da chave e o aviso de nota repetida em outro veículo. | Decisão do responsável; saiu da versão 1 em 01/12/2026 (D-086). |
 | Posse por documento | Leitura do CRLV digital para transferir sem depender do antigo dono. | Pedidos ignorados forem frequentes. |
 | Conta de oficina | Lançamento direto, página própria, resumo de clientes e lista por região. | Houver volume de confirmações por link. |
 | Indicação de produto | Link de compra no lembrete, com o produto que o dono já usa. | Sem ferir os princípios 9 e 11. |

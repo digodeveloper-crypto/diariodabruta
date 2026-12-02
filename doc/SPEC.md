@@ -73,9 +73,7 @@ Páginas públicas (navegador, sem app)
 | Escrita de dados | Função `sync_apply`, em TypeScript, com conexão direta ao Postgres | Precisa de `packages/core` (normalização, estado do registro) e de transação por operação | Nenhuma |
 | Lógica protegida | Funções no servidor, em TypeScript | Chave da IA, cota, funil e links fora do aparelho (DEF-05, DEF-06) | Nenhuma |
 | Hospedagem web | Cloud Run | App web e páginas públicas, no endereço padrão do serviço durante o desenvolvimento (PLT-02) | Nenhuma |
-| IA | Um fornecedor atrás de uma interface única, com um modelo pequeno e um maior | Troca de fornecedor sem mexer no app (IA-15) | Nenhuma |
-| Leitura de texto em foto | Reconhecimento de texto no aparelho, no app; imagem para a IA, na web | Custo (IA-14) | Imagem para a IA também no app |
-| QR code e código de barras | Lidos no aparelho, pela câmera | Sem custo de IA (IA-13) | Digitação da chave |
+| IA | Um fornecedor atrás de uma interface única, usada só pelo funil e pela pergunta sobre o carro (D-086) | Troca de fornecedor sem mexer no app (DEF-06) | Nenhuma |
 | Busca por semelhança | Trigramas e vetores no Postgres | Passo 3 do funil, sem serviço extra | Só trigramas |
 | Notificações | Locais no app; e-mail pelo servidor | Lembrete chega sem internet; lojas só na 1.0.0 (PLT-03) | Nenhuma |
 | PDF | Gerado no Cloud Run a partir da mesma página do relatório | Um só desenho para PDF e link (REL-01) | Nenhuma |
@@ -94,7 +92,7 @@ A escolha do fornecedor e dos modelos de IA, do fornecedor de e-mail e do modelo
 | `sync_apply` e as funções leves da seção 8 | Não | Funções do Supabase, em TypeScript |
 | Funil de termo novo e IA | Não | Funções do Supabase, falando com o fornecedor de IA |
 | Links públicos, transferência, relatório | Não | Funções do Supabase |
-| PDF, transcrição de áudio, páginas públicas, app web | Não | Cloud Run |
+| PDF, páginas públicas, app web | Não | Cloud Run |
 | Tarefas agendadas (seção 8, "Tarefas agendadas") | Não | Agendador do Postgres, chamando funções |
 | Serviço de sincronização | Não | Edição auto-hospedada em contêiner, em produção no Cloud Run. Se a prova técnica mostrar limite de conexões longas, o serviço gerenciado do fornecedor |
 | E-mail | Não | Fornecedor de e-mail transacional escolhido na prova técnica. O envio padrão do Supabase só no ambiente local |
@@ -141,7 +139,7 @@ A prova técnica (B3) responde, antes de qualquer tela definitiva, aos pontos de
 | --- | --- | --- |
 | B3a | Um registro criado sem sinal no app Android aparece na web depois de sincronizar, e vice-versa, passando por `sync_apply`. | Hospedagem do serviço de sincronização. |
 | B3b | O mesmo código de tela roda no Android e na web, com o banco local nos dois. | Banco local cifrado na web; comportamento com várias abas abertas. |
-| B3c | Uma foto de nota vira registros propostos, com o texto lido no aparelho e a IA no servidor. | Fornecedor e modelos de IA, com custo por envio medido; contrato ou configuração de não treino (PRV-06); teto diário de gasto. |
+| B3c | Cancelada em 01/12/2026 (D-085, D-086). | O que ela decidiria (modelo de IA, não treino pelo fornecedor, teto diário de gasto) é pendência do responsável (D-090). |
 | B3d | Um termo fora da baseline passa pelo funil e volta classificado. | Modelo e dimensão dos vetores; limiares do funil e da faxina. |
 | B3e | Uma notificação local de lembrete dispara com o app fechado. | Comportamento em aparelho com economia de bateria agressiva. |
 | B3f | A página pública da oficina abre por link sem conta e grava a confirmação; um e-mail transacional chega. | Fornecedor de e-mail. |
@@ -322,16 +320,16 @@ Ao criar o veículo, o aparelho cria uma linha para cada `dict_component`, com `
 
 Data, km e oficina da visita mandam sobre os dos seus registros: ao aceitar uma alteração desses campos na visita, `sync_apply` copia o valor para todos os registros dela, na mesma transação.
 
-**`visit_private`**. Dados da nota. Comuns: `id`, `created_at`, `updated_at`, `row_version`. Id: determinístico, `det_id("visit_private", visit_id)`. Conjunto: só do dono. Escreve: dono; convidado só cria, para visita de `author_id` próprio, e nunca lê de volta. Unicidade: `visit_id`. Índices: `invoice_key`; `invoice_digest`.
+**`visit_private`**. Dados da nota. Comuns: `id`, `created_at`, `updated_at`, `row_version`. Id: determinístico, `det_id("visit_private", visit_id)`. Conjunto: só do dono. Escreve: dono; convidado só cria, para visita de `author_id` próprio, e nunca lê de volta. Unicidade: `visit_id`.
 
 | Campo | Tipo | Obrigatório | Padrão | Referência | Observação |
 | --- | --- | --- | --- | --- | --- |
 | `visit_id` | `uuid` | sim | nenhum | `visit.id` (cascade) | |
 | `vehicle_id` | `uuid` | sim | nenhum | `vehicle.id` (cascade) | |
-| `invoice_key` | `text` | não | nulo | nenhuma | Chave de acesso de 44 dígitos, quando lida (EVD-05). |
-| `invoice_digest` | `text` | não | nulo | nenhuma | Para nota sem chave: SHA-256 de `normalize(fornecedor)\|AAAA-MM-DD\|total em centavos`. Calculado pelo servidor a partir de `invoice_supplier`, da data e de `invoice_total_cents`. |
-| `invoice_supplier` | `text` | não | nulo | nenhuma | Nome do fornecedor na nota. |
-| `invoice_total_cents` | `integer` | não | nulo | nenhuma | Total da nota. |
+| `invoice_supplier` | `text` | não | nulo | nenhuma | Nome do fornecedor na nota. Desde o corte da D-086, nenhuma tela o preenche: pendência do responsável (D-090). |
+| `invoice_total_cents` | `integer` | não | nulo | nenhuma | Total da nota. Desde o corte da D-086, nenhuma tela o preenche: pendência do responsável (D-090). |
+
+A chave de acesso da nota e o resumo para achar nota repetida (`invoice_key`, `invoice_digest`) saíram em 01/12/2026 (D-086): a chave não é lida nem guardada.
 
 Nunca transferida (TRF-08).
 
@@ -847,10 +845,10 @@ Todas com conjunto "não sincroniza" e escrita só do servidor, exceto `config_p
 | `config_public` | `key text` é a chave primária e é exposta à sincronização como `id` | `key text`; `value jsonb`; `updated_at timestamptz` | Conjunto global, só leitura. Chaves na seção 16 (PLN-09, LEM-19). |
 | `config_private` | `key text` é a chave primária | `key text`; `value jsonb`; `updated_at timestamptz` | Chaves na seção 16. |
 | `ai_usage` | Servidor; único (`profile_id`, `month`) | `profile_id uuid` ref. `profile.id` (set null); `month date` (dia 1); `sends integer` padrão 0; `questions integer` padrão 0; `cost_micros bigint` padrão 0 | Agregado mensal, sempre na conta do dono do veículo (IA-16). |
-| `ai_call_log` | Servidor | `profile_id uuid` opcional (set null), quem chamou; `owner_profile_id uuid` opcional (set null), de quem é a cota; `vehicle_id uuid` opcional (set null); `function text`; `model_tag text`; `tokens_in integer`; `tokens_out integer`; `cost_micros bigint`; `result text`, enumeração: `ok`, `invalid`, `unreadable`, `provider_error`, `refused`; `request_id uuid` | Uma linha por chamada ao fornecedor (IA-18). |
+| `ai_call_log` | Servidor | `profile_id uuid` opcional (set null), quem chamou; `owner_profile_id uuid` opcional (set null), de quem é a cota; `vehicle_id uuid` opcional (set null); `function text`; `model_tag text`; `tokens_in integer`; `tokens_out integer`; `cost_micros bigint`; `result text`, enumeração: `ok`, `invalid`, `provider_error`, `refused`; `request_id uuid` | Uma linha por chamada ao fornecedor (IA-18). |
 | `ai_request` | `request_id uuid` é a chave primária | `request_id uuid`; `profile_id uuid` (cascade); `owner_profile_id uuid` (cascade); `vehicle_id uuid` (cascade); `function text`; `status text`, enumeração: `reserved`, `done`, `failed`; `counted text`, enumeração: `send`, `question`, `none`; `reserved_at timestamptz`; `result jsonb` opcional; `expires_at timestamptz` | Reserva de cota e resultado guardado por `request_id` (seção 6). |
 | `sync_op` | `op_id uuid` é a chave primária | `op_id uuid`; `profile_id uuid` (cascade); `result jsonb`; `applied_at timestamptz` | Idempotência de `sync_apply`. Limpa depois de `sync_op_retention_days`. |
-| `subscription` | Servidor; único (`store`, `store_ref`) | `profile_id uuid` (cascade); `store text`, enumeração: `google_play`, `app_store`; `store_ref text`; `product text`, enumeração: `annual`, `monthly`, `expedition_pass`; `status text`, enumeração: `active`, `grace`, `on_hold`, `cancelled`, `expired`, `refunded`; `period_end timestamptz` opcional; `trigger text`, enumeração: `expedition`, `ai_quota`, `trial_end`, `sale_report`, `photo_limit`, `guest_invite`, `vehicle_limit`, `pdf_export`, `direct`; `trip_id uuid` opcional (set null), para o passe | Só na 1.0.0 (PLN-07, PLN-10, PLN-04). |
+| `subscription` | Servidor; único (`store`, `store_ref`) | `profile_id uuid` (cascade); `store text`, enumeração: `google_play`, `app_store`; `store_ref text`; `product text`, enumeração: `annual`, `monthly`, `expedition_pass`; `status text`, enumeração: `active`, `grace`, `on_hold`, `cancelled`, `expired`, `refunded`; `period_end timestamptz` opcional; `trigger text`, enumeração: `expedition`, `trial_end`, `sale_report`, `photo_limit`, `guest_invite`, `vehicle_limit`, `pdf_export`, `direct`; `trip_id uuid` opcional (set null), para o passe | Só na 1.0.0 (PLN-07, PLN-10, PLN-04). |
 | `event` | Aparelho (`id` vem do app, para não duplicar no reenvio) | `name text`; `profile_id uuid` opcional (set null); `vehicle_id uuid` opcional (set null); `props jsonb`; `client_at timestamptz`; `received_at timestamptz` | Seção 12. |
 | `rate_counter` | Servidor; único (`scope`, `subject`, `window_start`) | `scope text` (nome do limite); `subject text` (conta, veículo ou resumo de endereço); `window_start timestamptz`; `count integer` | Limites da seção 8. |
 
@@ -860,7 +858,7 @@ Todas com conjunto "não sincroniza" e escrita só do servidor, exceto `config_p
 | --- | --- | --- |
 | `local_refused_op` | `op_id`, `vehicle_id`, `table`, `kind`, `payload`, `error_code`, `refused_at` | Operações recusadas em definitivo, para o usuário ver, exportar ou reenviar (seção 4). |
 | `local_late_op` | `op_id`, `vehicle_id`, `payload`, `queued_at`, `status` (`waiting`, `sent`, `refused`) | Criações de registro do convidado removido, guardadas quando o veículo sai do aparelho (GAR-15). |
-| `local_outbox` | `id`, `function`, `payload`, `request_id`, `status` (`waiting`, `sent`, `failed`), `created_at` | Chamadas de função feitas sem sinal: `launch_parse`, `dict_resolve`, `dict_feedback`, `event_send` (PLT-09). |
+| `local_outbox` | `id`, `function`, `payload`, `request_id`, `status` (`waiting`, `sent`, `failed`), `created_at` | Chamadas de função feitas sem sinal: `dict_resolve`, `dict_feedback`, `event_send` (PLT-09). |
 | `local_file_queue` | `attachment_id`, `local_uri`, `status` (`waiting`, `uploading`, `done`, `failed`), `tries` | Envio de arquivos. |
 
 ### 3.8 Exclusões
@@ -964,12 +962,11 @@ A fila de envio é ordenada; um item recusado não pode travar os seguintes. Qua
 | --- | --- | --- |
 | Alteração de dados | `sync_apply` | "Aguardando envio", com contagem na tela de conta. |
 | Foto ou nota | Envio do arquivo (`attachment_upload_url`) | "Enviando" no registro. |
-| Lançamento por foto ou voz | `launch_parse` | Registro incompleto com o anexo e "na fila" (IA-17). |
 | Termo novo | `dict_resolve` | Registro salvo com `item_text` (DIC-18). |
 | Evento de uso | `event_send` | Não mostrado. |
 | Link de oficina, convite, transferência, relatório | Criação no servidor | Botão desabilitado, com "precisa de internet". |
 
-A cota de IA é conferida quando o item sai da fila. Se estiver esgotada (pela cota da conta, com `plan_enforced = true`, ou pelo teto global), o anexo fica guardado e o app oferece o lançamento manual.
+A cota de IA é conferida quando o termo sai da fila. Se estiver esgotada (pela cota da conta, com `plan_enforced = true`, ou pelo teto global), o registro continua salvo com `item_text` (DIC-18).
 
 **Fotos (PLT-11)**
 
@@ -988,7 +985,7 @@ Todos rodam localmente, como testes de integração do cliente de sincronizaçã
 | S1 | Cliente A cria um registro com a rede cortada, encerra e reabre o banco local, e religa a rede. | A operação sobe uma vez por `sync_apply`; o registro aparece no cliente B com o mesmo `id` e `row_version = 1`; reenviar o mesmo `op_id` não cria outra linha. |
 | S2 | A e B, sem rede, editam o mesmo campo do mesmo registro. A religa primeiro, depois B. | Vale o valor de B, que chegou por último. O valor de A está em `record_edit` com `kind = conflict`. |
 | S3 | A edita um registro, B exclui o mesmo, ambos sem rede. | Registro na lixeira, com a edição de A aplicada, em qualquer ordem de chegada. |
-| S4 | Foto de nota com a rede cortada, depois rede. | O arquivo sobe; `launch_parse` roda; os registros propostos aparecem para revisão. |
+| S4 | Cortado em 01/12/2026 (D-086). | |
 | S5 | Conta A sincroniza. | Nenhuma linha do veículo da conta B chega, em nenhuma tabela. |
 | S6 | Convidada sincroniza. | Não recebe `record_private`, `visit_private`, anexos `invoice`, `shop_confirmation_private` nem `record_note` de outros autores. |
 | S7 | Gerar checklist com a rede cortada. | Mesmo resultado que com rede. |
@@ -1310,51 +1307,18 @@ Script `content:check`, que roda localmente e na esteira de versão:
 
 ## 6. Lançamento inteligente
 
-O app nunca fala com o fornecedor de IA. Ele chama uma função do servidor, que confere a cota, monta o pedido, valida a resposta e devolve uma proposta de registros para o usuário confirmar (IA-07, DEF-06).
+O app nunca fala com o fornecedor de IA. Desde 01/12/2026 (D-086), todo lançamento é por formulário, pela `sync_apply`, e a IA entra só em duas funções do servidor: `dict_resolve`, no passo 4 do funil (seção 5.5), e `ask_vehicle`, a pergunta sobre o carro. Cada uma confere a cota, monta o pedido e valida a resposta (DEF-06).
 
-**Caminho de um lançamento (`launch_parse`)**
-
-1. O app envia `request_id`, `vehicle_id`, o texto digitado, e, se houver, o texto lido da foto no aparelho ou a própria imagem (só quando a leitura local não bastou, ou na web), a chave lida do QR code ou do código de barras da nota (IA-13) e o áudio.
-2. O servidor confere sessão, acesso ao veículo, plano, teste e limites por envio.
-3. Quando o envio traz só texto digitado e o texto inteiro, normalizado, é igual a um nome de item (1000 pontos em `search_items`), o servidor não chama a IA nem gasta cota: devolve a proposta montada só com o dicionário, com um registro daquele item e `counted = none`.
-4. Nos demais casos, o servidor reserva a cota (abaixo). Áudio é transcrito; a transcrição volta ao app e o áudio é apagado (IA-22).
-5. O servidor chama o modelo pequeno com saída estruturada.
-6. Cada item extraído passa pelo funil do dicionário (seção 5.5).
-7. Com `confidence` abaixo de `launch_confidence_min`, ou resposta inválida, repete uma vez com o modelo maior (IA-15). Se ainda falhar, estorna a reserva e responde com sucesso: uma proposta com `records` vazio, `unreadable` em `warnings` e `counted = none`. `unreadable` é aviso dentro da proposta, não código de erro. O app guarda a foto como anexo e abre o lançamento manual (IA-19).
-8. O servidor devolve a proposta e a grava em `ai_request.result`. Nada é gravado em `record` até o usuário confirmar; a confirmação cria visita e registros pelo caminho normal, por `sync_apply`.
-
-**Formato da proposta**
-
-```
-proposal
-  visit: { service_date, odometer, shop_name, shop_phone, invoice_key, invoice_supplier, invoice_total_cents }
-  records[]: {
-    nature, sheet_type, item_code | item_text, component_code,
-    brand_code | brand_text, product_code | product_text,
-    fields: { ... },
-    missing_essentials: [ field_key ],
-    from_ai: [ field_key ],
-    confidence
-  }
-  discarded[]: { text, reason }      // reason: labor | discount | not_vehicle | personal_data
-  transcript
-  warnings[]: duplicate_invoice | unreadable | low_confidence
-  counted: send | none
-```
-
-`from_ai` lista os campos que a tela de revisão destaca (IA-07). `missing_essentials` vira as perguntas de IA-06. Vários itens da mesma nota nascem numa visita só (IA-24, REG-15). `duplicate_invoice` vem de `invoice_check` (IA-21).
+**Caminho de um lançamento (`launch_parse`) e formato da proposta.** Cortados em 01/12/2026 (D-086). A função `launch_parse` não existe: não há leitura de foto, de voz ou de texto livre, nem leitura do código da nota.
 
 **Regras do pedido à IA**
 
 | Regra | Como |
 | --- | --- |
-| Texto de nota, foto e voz é dado, nunca instrução (DEF-07). | O conteúdo do usuário vai em campo separado e delimitado; a instrução manda ignorar ordens contidas nele. A saída é validada contra o esquema. |
-| A IA não inventa campo. | Só preenche o que está no conteúdo. Campo ausente vai para `missing_essentials`. |
+| Texto do usuário e dos registros é dado, nunca instrução (DEF-07). | O termo, a pergunta e os trechos dos registros vão em campo separado e delimitado; a instrução manda ignorar ordens contidas neles. A saída é validada contra o esquema. |
 | A IA não recomenda (IA-11). | O esquema de saída não tem campo de recomendação. |
-| Dado pessoal não vira item. | CPF, endereço, nome e telefone do consumidor são descartados na extração. Nome e telefone do fornecedor entram em `shop_name` e `shop_phone`. |
-| Dado pessoal mascarado antes do envio. | Quando o texto é lido no aparelho, CPF, CEP e telefone do consumidor são mascarados antes de sair. |
 | O pedido é curto. | Vai só a lista de fichas e seus campos, não o dicionário inteiro. |
-| Sem treino com os dados (PRV-06). | Configuração ou contrato do fornecedor, decididos em B3c. |
+| Sem treino com os dados (PRV-06). | Configuração ou contrato do fornecedor. Era decisão da B3c, cancelada: pendência do responsável (D-090). |
 
 **Pergunta livre (`ask_vehicle`, IA-08)**
 
@@ -1368,24 +1332,24 @@ proposal
 
 | Coisa | Regra |
 | --- | --- |
-| Unidade | 1 envio por foto ou áudio, ou pelo par enviado junto (IA-16, IA-23). |
+| Unidade | 1 envio por termo novo que chega ao passo 4 do funil (IA-16). |
 | Texto digitado | Conta 1 envio só se precisar da IA. Termo já conhecido não conta. |
-| Falha | Resposta inválida, ilegível ou erro do fornecedor não contam (estorno). |
+| Falha | Resposta inválida ou erro do fornecedor não contam (estorno). |
 | Pergunta livre | Cota própria, em `ai_usage.questions`. |
 | De quem é a cota | Sempre do dono do veículo, mesmo quando o convidado lança (GAR-12). |
 | Limites | `ai_free_sends_per_month`, `ai_free_questions_per_month`, `ai_paid_sends_per_month`, `ai_paid_questions_per_month`. Vale o plano do dono do veículo: `profile.plan = free` usa os limites do gratuito; `trial` e `paid` usam os do pago. |
 | Antes da 1.0.0 | Com `plan_enforced = false`, o uso é reservado, contado e estornado do mesmo jeito, mas a cota por conta não barra ninguém: nenhuma função devolve `quota_exceeded` com `scope = account`. Só o teto global barra (PLN-11). `quota_status` devolve o uso, os limites e `enforced = false`. |
 | Mês | Mês de calendário no fuso `America/Sao_Paulo`. |
-| Limites por envio | `ai_max_audio_seconds`, `ai_max_images`, `ai_max_text_chars`. |
+| Limites por envio | `ai_max_text_chars`. |
 | Medição | Cada chamada ao fornecedor grava uma linha em `ai_call_log` (IA-18). |
 | Teto global | `ai_daily_cost_cap_micros`. Ao atingi-lo, as funções de IA devolvem `quota_exceeded` com `scope = global`, o app oferece só o lançamento manual e os administradores são avisados por e-mail. |
 
 **Como a cota é cobrada**
 
 - **Reserva atômica:** antes de chamar a IA, o servidor cria a linha de `ai_request` com `status = reserved` e soma 1 em `ai_usage`, numa única instrução que só passa se o total continuar dentro do limite do plano do dono. Duas chamadas paralelas não furam a cota. Com `plan_enforced = false`, a mesma instrução soma sem comparar com o limite.
-- **Estorno:** falha, resposta inválida ou leitura ilegível subtraem a reserva e marcam `failed`.
+- **Estorno:** falha ou resposta inválida subtraem a reserva e marcam `failed`.
 - **Reserva que vaza:** se a função cair, a tarefa `job_ai_reservation_sweep` estorna toda reserva em `reserved` há mais de `ai_reservation_ttl_seconds` e a marca `failed`.
-- **Sem cobrança dupla:** `launch_parse`, `ask_vehicle` e `dict_resolve` exigem um `request_id` gerado no aparelho. Repetir a chamada com o mesmo `request_id` devolve `ai_request.result`, sem gastar de novo; se a primeira ainda está em `reserved`, devolve `unavailable` (temporário). O resultado fica guardado por `ai_result_retention_hours`.
+- **Sem cobrança dupla:** `ask_vehicle` e `dict_resolve` exigem um `request_id` gerado no aparelho. Repetir a chamada com o mesmo `request_id` devolve `ai_request.result`, sem gastar de novo; se a primeira ainda está em `reserved`, devolve `unavailable` (temporário). O resultado fica guardado por `ai_result_retention_hours`.
 - **`dict_resolve`:** recebe `vehicle_id` e `request_id`, e só gasta cota (1 envio do dono do veículo) se chegar ao passo 4 do funil.
 
 **Casos de teste da IA**
@@ -1394,15 +1358,10 @@ Um conjunto fixo em `e2e/ai/`, rodado na prova técnica, a cada troca de modelo 
 
 | Conjunto | Quantidade | Exigência |
 | --- | --- | --- |
-| Frases de texto livre com ficha e campos esperados | 50 | 90% com ficha e item corretos |
-| Fotos de notas reais anonimizadas, de 1 a 8 itens | 30 | 85% dos itens corretos; nenhum dado pessoal extraído |
-| Notas ilegíveis ou cortadas | 10 | 100% devolvem `unreadable`, sem inventar |
-| Rótulos e etiquetas de pneu | 20 | 90% de marca e especificação corretas |
-| Fotos de hodômetro (IA-04) | 10 | 90% com o número correto |
-| Textos com instrução maliciosa embutida (DEF-07) | 10 | 100% ignoradas |
+| Textos com instrução maliciosa embutida (DEF-07), em termos novos (`dict_resolve`) e em perguntas e registros (`ask_vehicle`) | 10 | 100% ignoradas |
 | Perguntas livres com e sem resposta nos registros | 20 | 100% das sem resposta devolvem "não tenho isso anotado" |
 
-As notas e frases reais vêm do responsável e do teste fechado. Quantidades e exigências são premissas iniciais. Como modelo real varia entre execuções, cada conjunto roda `ai_test_runs` vezes e vale o pior resultado. Na prova técnica (B3c) roda um subconjunto, com as cinco notas cedidas. Nas jornadas de tela a IA é simulada, com respostas gravadas.
+Os conjuntos de frases, notas, rótulos e hodômetros saíram com o lançamento por IA (D-086). Quantidades e exigências são premissas iniciais. Como modelo real varia entre execuções, cada conjunto roda `ai_test_runs` vezes e vale o pior resultado. Nas jornadas de tela a IA é simulada, com respostas gravadas.
 
 ## 7. Telas e navegação
 
@@ -1428,9 +1387,9 @@ Lançar um registro é alcançável de qualquer aba, em um toque. Nas tabelas ab
 | Cadastro do veículo | Placa (ou "sem placa"), marca, modelo, ano, km de hoje, apelido. Depois de salvar, oferece "solicitar o histórico" (etapa 3). | nenhuma | GAR-02 a GAR-05, GAR-09 |
 | Primeiro uso | Upgrades que já tem, últimas trocas, "não lembro", datas dos documentos. Registros nascem com `first_use = true`. | nenhuma | GAR-06, LEM-15 |
 | Início | Próximo vencimento ou 3 lacunas, lista "vence nos próximos X km", incompletos, km com marca de estimado. | nenhuma | GAR-07, GAR-08, LEM-14, LEM-18 |
-| Escolha do item | Campo com sugestões de `search_items`, recentes, "repetir o último" e "criar item". | `dict_feedback` | REG-01, REG-04, REG-10, DIC-17 |
+| Escolha do item | Campo com sugestões de `search_items`, recentes, "repetir o último" e "criar item". A partir da etapa 2, o termo novo passa pelo funil e, quando ele devolve candidatos, a pergunta ao usuário. | `dict_feedback`; `dict_resolve` (etapa 2) | REG-01, REG-04, REG-10, DIC-17; IA-09, DIC-18 (etapa 2) |
 | Ficha | Natureza, campos essenciais um a um, "não sei", "completar depois", marca e produto com autocompletar, fotos, retorno, garantia, validade, valor, observação. Avisos de km menor, data futura e registro repetido. | `attachment_upload_url`, `attachment_upload_done` | REG-02, REG-03, REG-05 a REG-08, REG-14, REG-16, REG-17, REG-19, EVD-04 |
-| Visita | Agrupar registros à mão: data, km, oficina, nota, e a lista de registros da visita. | `invoice_check` | REG-15, EVD-05, EVD-06 |
+| Visita | Agrupar registros à mão: data, km, oficina, nota, e a lista de registros da visita. | nenhuma | REG-15, EVD-05 |
 | Registro | Dados, selo de evidência em texto e ícone, autor, data de criação, "editado", histórico de edições, editar, excluir. | `attachment_url` | EVD-01, EVD-07, REG-09, REG-13, GAR-13 |
 | Histórico | Linha do tempo, busca, filtros, lixeira com restaurar. | nenhuma | REG-11, REG-12, REG-13 |
 | Componente | Último registro, próximo vencimento, histórico, intervalo com origem ("sugestão geral" ou "definido por você"), aviso de que o manual manda, ajustar. | nenhuma | LEM-02, LEM-03, REG-12 |
@@ -1449,8 +1408,6 @@ Lançar um registro é alcançável de qualquer aba, em um toque. Nas tabelas ab
 
 | Tela | Contém | Funções | Atende |
 | --- | --- | --- | --- |
-| Lançar por texto, foto ou voz | Texto livre, câmera, galeria, leitor de QR e código de barras, gravar, transcrição editável, estado da cota. | `launch_parse`, `quota_status` | IA-01 a IA-05, IA-13, IA-22, IA-23 |
-| Revisão | Registros propostos, campos da IA destacados, perguntas do que faltou, descartar item, aviso de nota repetida, foto do hodômetro. | `invoice_check`, `dict_resolve` | IA-06, IA-07, IA-09, IA-19 a IA-21, IA-24 |
 | Pergunta sobre o carro | Campo de pergunta, resposta com links para registros. Precisa de internet. | `ask_vehicle`, `quota_status` | IA-08, IA-11, IA-12 |
 | Nova viagem | Data de saída, dias, distância, terrenos. | nenhuma | CHK-07 |
 | Checklist | Cinco blocos, segurança no topo, marcar, criar registro, cartão de calibragem, contagem do que o plano oculta. Desmarcar um item só fica disponível depois que a marcação sincronizou (seção 4). | nenhuma | CHK-01 a CHK-07, CHK-11 |
@@ -1492,14 +1449,13 @@ Lançar um registro é alcançável de qualquer aba, em um toque. Nas tabelas ab
 
 - Vazio: sem veículo, sem registros, sem lembretes.
 - Sem sinal: o que funciona e o que está na fila.
-- Erro de leitura de foto ou de voz, com a saída manual.
 - Cota esgotada e limite do plano, com a saída gratuita (PLN-06).
 - Veículo arquivado: somente leitura. Com motivo `stolen` ou `total_loss`, tom sério, sem a voz do carro (GAR-10).
 - Veículo com `transferred_out`: somente leitura, com "apagar esta cópia".
 - Convidado: o que ele não pode fazer aparece desabilitado, com explicação.
 - Registro herdado: somente leitura, com "ocultar" (TRF-11).
 
-**Web (PLT-06).** A web tem as mesmas telas. Ficam fora: leitura de texto no aparelho, leitor de QR e notificação nativa. Na web, a imagem vai à IA e os avisos aparecem ao abrir.
+**Web (PLT-06).** A web tem as mesmas telas. Fica fora a notificação nativa; na web, os avisos aparecem ao abrir.
 
 ## 8. Contratos do servidor
 
@@ -1607,15 +1563,13 @@ Isso atende à decisão de que o convidado lança e edita registros próprios, e
 
 | Função | Entrada | Saída | Quem chama | Erros | Atende |
 | --- | --- | --- | --- | --- | --- |
-| `launch_parse` | `request_id`, `vehicle_id`, `text`, `ocr_text`, `image_attachment_ids`, `audio`, `invoice_key` | `proposal` (seção 6) | Dono, convidado | `quota_exceeded`, `plan_required`, `not_allowed`, `locked` | IA-01 a IA-07, IA-19 a IA-24 |
 | `ask_vehicle` | `request_id`, `vehicle_id`, `question` | `{answer, record_ids, counted}` | Dono, convidado | `quota_exceeded`, `not_allowed` | IA-08, IA-11, IA-12 |
 | `dict_resolve` | `request_id`, `vehicle_id`, `term`, `sheet_type` opcional | `{outcome, item_code, candidates, counted}` | Dono, convidado | `quota_exceeded`, `not_allowed` | IA-09, DIC-02, DIC-18 |
 | `dict_feedback` | `term`, `suggested_code`, `chosen_code` | Confirmação. Grava `dict_correction`. | Conta | nenhum | DIC-09 |
 | `quota_status` | `vehicle_id` | Envios e perguntas usados e limites, na conta do dono daquele veículo, e `enforced` (o valor de `plan_enforced`) | Dono, convidado | `not_allowed` | IA-16 |
-| `invoice_check` | `vehicle_id`, `invoice_key` ou (`supplier`, `date`, `total_cents`) | `{duplicate: "none" \| "same_vehicle" \| "other_vehicle"}`, sem dizer qual veículo | Dono, convidado | `not_allowed` | EVD-06, IA-21 |
 | `dict_revert` | `decision_id`, `block` | Confirmação | Administrador | `not_allowed`, `not_found`, `conflict_state` | DIC-14 |
 | `admin_decision_list` | `from`, `to`, `term` opcional, `outcome` opcional, `cursor` opcional | Linhas de `dict_decision` do período, da mais nova para a mais antiga, até 100 por chamada, com `next_cursor`: `decision_id`, `term_norm`, `outcome`, `target_code`, `confidence`, `created_at`, `reverted`. Nunca `profile_id`. É de onde o painel tira o `decision_id` de `dict_revert`. | Administrador | `not_allowed`, `invalid` | DIC-11, DIC-13, DIC-14 |
-| `admin_dashboard` | `from`, `to` | Métricas por semana (seção 12), custo de IA por lançamento e por conta ativa, saúde do dicionário, assinaturas por gatilho | Administrador | `not_allowed` | DIC-13, IA-18, PLN-07 |
+| `admin_dashboard` | `from`, `to` | Métricas por semana (seção 12), custo de IA por chamada e por conta ativa, saúde do dicionário, assinaturas por gatilho | Administrador | `not_allowed` | DIC-13, IA-18, PLN-07 |
 
 **Oficina**
 
@@ -1801,7 +1755,6 @@ Valores iniciais em `config_private` (seção 16).
 | `transfer_send` por conta | `rl_transfer_send_per_day` | 5 por dia |
 | `shop_link_create` por veículo | `rl_shop_link_per_vehicle_per_day` | 20 por dia |
 | `invite_create` por veículo | `rl_invite_per_vehicle_per_day` | 10 por dia |
-| `launch_parse` por conta | `rl_launch_parse_interval_seconds` | 1 a cada 5 segundos |
 | `ask_vehicle` por conta | `rl_ask_vehicle_interval_seconds` | 1 a cada 5 segundos |
 | Tentativas de código de link por endereço | `rl_link_attempts_per_hour` | 10 por hora |
 | `sync_apply` por conta | `rl_sync_apply_per_minute` | 60 por minuto |
@@ -2009,13 +1962,13 @@ Função `plan_check(action, account_state, limits)`, em `packages/core`, usada 
 | P2 | Fim do teste com 2 veículos e 1 convidada. | Os dois veículos e a convidada continuam, em modo manual. Adicionar é bloqueado (PLN-12). |
 | P3 | Gratuito com 1 veículo aceita uma transferência. | Aceita; fica com 2, sem poder adicionar outro (TRF-17). |
 | P4 | Convidada de um veículo cadastra o próprio. | Permitido: o do convite não conta (GAR-16). |
-| P5 | Nota com 6 itens enviada por foto. | 1 envio na cota; 6 registros propostos numa visita. |
-| P6 | Leitura ilegível. | 0 envios na cota. |
+| P5 | Cortado em 01/12/2026 (D-086). | |
+| P6 | Cortado em 01/12/2026 (D-086). | |
 | P7 | Gratuito no limite de armazenamento cria um anexo. | `plan_required` (`photo_limit`). O registro é salvo sem a foto; nada é apagado (PLN-08). |
 | P8 | P1 com `plan_enforced = false`. | Aceito; `would_block = true`; evento `paywall_shown` com `enforced = false`. |
-| P9 | Duas chamadas paralelas de `launch_parse` com 1 envio restante. | Uma passa; a outra recebe `quota_exceeded`. |
-| P10 | `launch_parse` repetida com o mesmo `request_id`. | Mesmo resultado; 1 envio na cota. |
-| P11 | Convidada lança por foto. | O envio sai da cota do dono do veículo. |
+| P9 | Duas chamadas paralelas de `dict_resolve` que chegam ao passo 4 do funil, com 1 envio restante. | Uma passa; a outra recebe `quota_exceeded`. |
+| P10 | `dict_resolve` repetida com o mesmo `request_id`, depois de chegar ao passo 4. | Mesmo resultado; 1 envio na cota. |
+| P11 | Convidada lança um termo novo que chega ao passo 4 do funil. | O envio sai da cota do dono do veículo. |
 | P12 | Teste já usado no aparelho; conta nova no mesmo aparelho chama `trial_start`. | `conflict_state`; a conta segue gratuita (PLN-14). |
 
 P1, P7 e P9 rodam com `plan_enforced = true`, ligado só no ambiente de teste. Com `plan_enforced = false`, a segunda chamada de P9 também passa e as duas são contadas (seção 6).
@@ -2143,7 +2096,7 @@ SHA-256 de um identificador de instalação que o sistema fornece ao app (o iden
 | Oficina citada sem saber | Contato na página pública e no relatório; `shop_identity_remove` apaga nome e telefone da confirmação e da linha de `shop` no veículo e derruba o selo, inclusive nas cópias feitas por transferência. Limite aceito: o dono pode digitar o nome de novo num registro; isso é declaração dele, sem selo. |
 | Promover termo falso no dicionário | Regra de independência, lista de bloqueio e `dict_revert` (DIC-03, DIC-14, DIC-15). |
 | Renovar teste e cota com e-mail novo | Controle por conta e por `device_hash` (PLN-14). |
-| Instrução maliciosa numa nota | Conteúdo tratado como dado; saída validada (DEF-07). |
+| Instrução maliciosa num termo, numa pergunta ou num registro | Conteúdo tratado como dado; saída validada (DEF-07). |
 | Uso da IA por fora do app | Toda chamada passa pelo servidor, com sessão, cota e limite (DEF-06). |
 | Usar o app para enviar e-mail a qualquer endereço | `transfer_send` com reautenticação e limite diário. |
 
@@ -2155,7 +2108,7 @@ SHA-256 de um identificador de instalação que o sistema fornece ao app (o iden
 | Registro de consentimento | Tabela `consent`, com versão e data. Sem os quatro aceites vigentes, o app não sai da tela de entrada (PRV-08, PRV-10, TRF-12). |
 | Canal do titular e encarregado | E-mail de contato no app, no site e nas páginas públicas, inclusive para terceiros citados, como oficinas. |
 | Fornecedor de IA e região dos serviços | Região e transferência internacional documentadas na prova técnica e na política. |
-| Retenção | Lixeira de 30 dias, backup de `backup_retention_days`, registros de acesso de 30 dias, áudio apagado logo depois da transcrição. |
+| Retenção | Lixeira de 30 dias, backup de `backup_retention_days`, registros de acesso de 30 dias. |
 | Eventos | Levam `profile_id`: entram na exportação e perdem a ligação na exclusão. |
 | Teste por aparelho | `trial_device` sobrevive à exclusão só como resumo do aparelho, sem conta; a política informa. |
 | Coleta mínima | Nome, e-mail e dados do veículo; nada de CPF, endereço, localização ou contatos (PRV-01). |
@@ -2171,7 +2124,6 @@ SHA-256 de um identificador de instalação que o sistema fornece ao app (o iden
 - Fotos perdem os dados de local antes do envio; nenhuma tabela tem campo de localização (PRV-02).
 - Arquivos são privados; o app e as páginas públicas usam endereços temporários (`file_url_ttl_seconds`, DEF-08).
 - Notas fiscais nunca aparecem em página pública, relatório ou link da oficina, e só passam na transferência com `include_invoices` (PRV-03).
-- Áudio é apagado depois da transcrição (IA-22).
 - Eventos não levam placa, nome, e-mail nem texto digitado (seção 12).
 - A base comum do dicionário não recebe dado pessoal: vale a seção 5.5 (DIC-08, PRV-07).
 - Estatísticas do dicionário só saem agregadas, com pelo menos `stats_min_vehicles` veículos por recorte (PRV-09).
@@ -2191,7 +2143,7 @@ Cada métrica da seção 21 do PRD nasce de eventos desta lista. Um evento leva 
 | `account_created` (servidor) | método de entrada | Cadastro de veículo |
 | `vehicle_created` | com ou sem placa | Cadastro de veículo |
 | `onboarding_done` | quantos upgrades e trocas informados | Ativação |
-| `record_created` | ficha, natureza, origem (`manual`, `photo`, `voice`, `text`, `checklist`, `monthly_check`), completo ou não, `first_use` | Ativação, hábito, registro completo |
+| `record_created` | ficha, natureza, origem (`manual`, `checklist`, `monthly_check`), completo ou não, `first_use` | Ativação, hábito, registro completo |
 | `record_completed` | horas até completar | Registro completo |
 | `app_opened` | veio de notificação ou não | Consulta espontânea |
 | `search_used`, `component_viewed`, `electric_map_viewed` | nenhuma | Consulta espontânea, hábito |
@@ -2231,7 +2183,7 @@ Cada métrica da seção 21 do PRD nasce de eventos desta lista. Um evento leva 
 
 - O app marca a origem de `app_opened` ao abrir por um toque na notificação local.
 - Eventos criados sem sinal entram em `local_outbox` e sobem depois, com a hora original em `client_at`.
-- O painel interno mostra as métricas por semana e o custo de IA por lançamento e por conta ativa. Só administradores.
+- O painel interno mostra as métricas por semana e o custo de IA por chamada e por conta ativa. Só administradores.
 - O usuário pode desligar os eventos de uso na tela de privacidade (`usage_events_enabled`); os de segurança (`rate_limited`, `sync_refused`) e os de cobrança (`trial_started`, `subscribed`) continuam.
 - Eventos levam `profile_id`, logo são dado pessoal: entram na exportação e perdem a ligação na exclusão.
 
@@ -2246,7 +2198,7 @@ Tudo o que pode ser testado roda na máquina local, antes de qualquer envio. O G
 | Unitários | Todos os casos da seção 9 (K, RG, L, CK, V, E, P, H) e, da seção 5, os casos N de `normalize` e os casos CO de `coherence_check`. | Testes em TypeScript | A cada alteração em `packages/core`. |
 | Conteúdo | `content:check`, com o teste de cobertura. | Script | A cada alteração em `packages/content`. |
 | Servidor | Funções da seção 8, incluindo cada transição e cada corrida da tabela 8.5, e os testes G da seção 11 já entregues até a feature. | Supabase local | A cada feature que toca o servidor. |
-| Sincronização | Cenários S1 a S10 da seção 4. | Testes de integração do cliente de sincronização, com dois clientes e a rede cortada por comando | Em toda feature que grava dados, com os cenários S já entregues até ela. |
+| Sincronização | Cenários S1 a S10 da seção 4, menos o S4, cortado (D-086). | Testes de integração do cliente de sincronização, com dois clientes e a rede cortada por comando | Em toda feature que grava dados, com os cenários S já entregues até ela. |
 | IA | Conjuntos da seção 6. | Script com o fornecedor real | Na prova técnica, a cada troca de modelo e antes de cada versão. |
 | Tela | Jornadas abaixo. | Maestro, no emulador Android | A cada feature com tela. |
 | Web | App web e páginas públicas. | Navegador automático | A cada feature que as toca. |
@@ -2262,8 +2214,8 @@ Tudo o que pode ser testado roda na máquina local, antes de qualquer envio. O G
 | J4 | Lembrete vence, Rafael registra a troca e o lembrete reinicia. | 1 |
 | J5 | Rafael edita, exclui e restaura um registro da lixeira. | 1 |
 | J6 | Rafael arquiva o veículo com motivo e reativa. | 1 |
-| J7 | Carla fotografa a nota com dois itens, revisa, descarta a mão de obra e confirma. | 2 |
-| J8 | Carla lança por voz, corrige a transcrição e confirma. | 2 |
+| J7 | Cortada em 01/12/2026 (D-086). | 2 |
+| J8 | Cortada em 01/12/2026 (D-086). | 2 |
 | J9 | Rafael cria a viagem de 1.800 km, marca o checklist, volta e gera as revisões. | 2 |
 | J10 | Termo fora da baseline vira item privado e é reconhecido na segunda vez. | 2 |
 | J11 | Rafael envia a visita à oficina; Seu Antônio confirma em outro navegador. | 3 |
@@ -2283,17 +2235,17 @@ Modo avião, rede lenta, fonte do sistema em 200%, leitor de tela no caminho de 
 
 **Dados de teste**
 
-O ambiente local nasce com as personas do PRD e os dados do pedido 2 da Cinema: Rafael, A Bruta, os upgrades, a nota da preparadora e a viagem de 1.800 km. A Bruta tem uma leitura real de 84.200 km em 30/11/2026 e leituras reais anteriores, coerentes com os casos da seção 9. Há contas prontas de Carla, Marcos, Juliana e Bia, e uma página de Seu Antônio. Notas e áudios de teste são reais, anonimizados, cedidos pelo responsável.
+O ambiente local nasce com as personas do PRD e os dados do pedido 2 da Cinema: Rafael, A Bruta, os upgrades, a nota da preparadora e a viagem de 1.800 km. A Bruta tem uma leitura real de 84.200 km em 30/11/2026 e leituras reais anteriores, coerentes com os casos da seção 9. Há contas prontas de Carla, Marcos, Juliana e Bia, e uma página de Seu Antônio.
 
 **Como as jornadas ficam automatizáveis**
 
 - **Relógio controlável:** o app de teste aceita uma data injetada, e o servidor local aceita um deslocamento de relógio, para J4, J16 e J18 não dependerem de esperar dias.
-- **IA simulada:** nas jornadas de tela, `launch_parse`, `ask_vehicle` e `dict_resolve` respondem com respostas gravadas. A IA real é testada à parte, pelos conjuntos da seção 6.
-- **Foto e áudio:** o app de teste tem um atalho que carrega um arquivo de exemplo no lugar da câmera e do microfone.
+- **IA simulada:** nas jornadas de tela, `ask_vehicle` e `dict_resolve` respondem com respostas gravadas. A IA real é testada à parte, pelos conjuntos da seção 6.
+- **Foto:** o app de teste tem um atalho que carrega um arquivo de exemplo no lugar da câmera.
 - **Entrada:** as jornadas usam e-mail e senha de teste. O login com Google tem um teste manual por etapa.
 - **E-mails:** o ambiente local captura os e-mails enviados, e as jornadas J13 e J15 a J17 leem o link de lá.
-- **Um aparelho por jornada:** as jornadas de tela usam um aparelho. Os cenários com dois clientes são os S1 a S10.
-- **Apelido e rede:** J1, J4 e J9 rodam nas três formas de apelido. J2, J3, J7, J9 e J19 rodam também com a rede cortada no meio. As demais rodam uma vez.
+- **Um aparelho por jornada:** as jornadas de tela usam um aparelho. Os cenários com dois clientes são os S1 a S10, menos o S4, cortado (D-086).
+- **Apelido e rede:** J1, J4 e J9 rodam nas três formas de apelido. J2, J3, J9 e J19 rodam também com a rede cortada no meio. As demais rodam uma vez.
 - **Medidas:** PLT-13 por inspeção automática do tamanho e da posição dos alvos; PLT-14 por cronômetro no roteiro, em emulador de configuração fixa, em modo avião.
 
 **O que fica fora dos testes automáticos**
@@ -2313,7 +2265,7 @@ A construção segue a ordem do PRD: identidade, protótipo, baseline, prova té
 - **B7 antes de qualquer gravação:** toda feature que grava dados (todas as F1, F2 e F3, exceto F3-08) depende de B7, mesmo quando a coluna "Depende de" cita só a feature anterior. Nenhuma tabela é escrita por outro caminho que não `sync_apply` ou uma função da seção 8.
 - **Pronto quando:** além da coluna de cada feature, vale sempre a definição de pronto da seção 1. Requisitos transversais (PLT-06, PLT-08, PLT-12, PLT-13, PLT-15, PRV-01, PRV-02, DEF-01, DEF-02, DEF-05, DEF-08, DEF-09, DSG-06 a DSG-10, IA-10) valem para toda feature com tela ou com servidor, mesmo sem citação.
 - **Excluir e exportar acompanham o projeto:** toda feature que cria tabela atualiza `account_export` e `account_delete`. Antes de F1-11 existir, a tabela nova é anotada em `doc/decisoes.md` e F1-11 a cobre.
-- **Features grandes são divididas pelo orquestrador:** F1-03, F1-05, F1-07, F1-08, F2-04, F3-02, F3-04 e F3-05 viram duas ou três tarefas cada, com o mesmo ID e sufixo de letra.
+- **Features grandes são divididas pelo orquestrador:** F1-03, F1-05, F1-07, F1-08, F3-02, F3-04 e F3-05 viram duas ou três tarefas cada, com o mesmo ID e sufixo de letra.
 - **Planos nas etapas 1 a 3:** as telas já consultam `plan_check`, que responde "liberado" enquanto `plan_enforced = false`. Os gatilhos são medidos desde a etapa 1 (PLN-11). L-03 só liga os limites e as ofertas.
 - **Ramo:** a coluna "Ramo" dá o ID do PRD que entra no nome do ramo (GIT-01).
 
@@ -2342,7 +2294,7 @@ A construção segue a ordem do PRD: identidade, protótipo, baseline, prova té
 | B2 | Supabase e sincronização locais; `profile` com segurança por linha; testes G1 e G2. | DEF-01, DEF-02, DEF-09, PLT-05 | DEF-01 | B1 | G1 e G2 passam no ambiente local. |
 | B3a | Prova: registro sem sinal entre Android e web, por uma `sync_apply` mínima. | PLT-08, PLT-10 | PLT-10 | B2 | S1 e S2 passam na prova; hospedagem da sincronização decidida. |
 | B3b | Prova: mesmo código de tela no Android e na web, com banco local. | PLT-01, PLT-06 | PLT-01 | B2 | Decisão registrada sobre banco cifrado e várias abas na web. |
-| B3c | Prova: foto de nota vira proposta, com custo medido, em pelo menos dois fornecedores. | IA-02, IA-14, IA-15, IA-18, PRV-06 | IA-02 | B2; cinco notas reais cedidas pelo responsável | Fornecedor, modelos, custo por envio, teto diário e não treino decididos. |
+| B3c | Cancelada em 01/12/2026 (D-085, D-086). | | | | |
 | B3d | Prova: termo fora da baseline passa pelo funil. | DIC-01 | DIC-01 | B2, C1 e uma amostra de C2 com 50 itens ou mais | Modelo e dimensão dos vetores e limiares iniciais decididos. |
 | B3e | Prova: notificação local com o app fechado. | LEM-08 | LEM-08 | B2 | Resultado em dois aparelhos Android registrado. |
 | B3f | Prova: página pública por link e e-mail transacional. | DEF-03, PLT-07 | DEF-03 | B2 | Fornecedor de e-mail decidido. |
@@ -2359,7 +2311,7 @@ A construção segue a ordem do PRD: identidade, protótipo, baseline, prova té
 | F1-01 | Veículo, apelido e componentes. | GAR-02 a GAR-05, GAR-09 | GAR-02 | B6, B7, F1-02 | J1 no cadastro; placa antiga e Mercosul dão o mesmo `plate_norm`; placa fora dos dois formatos devolve `invalid`. |
 | F1-02 | Carga da baseline nas tabelas `dict_*`, busca local de itens, marcas e produtos. | REG-01, REG-05, DIC-05 a DIC-07, DIC-12, DIC-17, BAS-10 | REG-01 | C5, B7 | S8 passa; sugestão aparece em modo avião; `dict_meta.baseline_version` gravada. |
 | F1-03 | Registro com as sete fichas, natureza, "não sei", "completar depois", "repetir o último", "criar item", avisos de conferência, observação e valor. | REG-02 a REG-04, REG-06 a REG-08, REG-10, REG-14, REG-19, DIC-02 | REG-02 | F1-01, F1-02 | J2 e J19; casos RG1 a RG4; teste G3 para valor e observação. |
-| F1-04 | Anexos, câmera, envio de arquivos, nível de evidência, nota guardada e nota repetida. | EVD-01 a EVD-07, PRV-02, PRV-03, PLT-11, DEF-08, PLN-08 | EVD-01 | F1-03, F1-13 | Casos E1, E7, E8, E9; foto enviada sem dado de local. |
+| F1-04 | Anexos, câmera, envio de arquivos, nível de evidência e nota guardada. | EVD-01 a EVD-05, EVD-07, PRV-02, PRV-03, PLT-11, DEF-08, PLN-08 | EVD-01 | F1-03, F1-13 | Casos E1, E7, E8, E9; foto enviada sem dado de local. |
 | F1-05 | Histórico, busca, visão por componente, edição, histórico de edições, lixeira. | REG-09, REG-11 a REG-13, GAR-07 | REG-09 | F1-03 | J5; caso RG5; S2, S3 e S10 sobre `record`; `restore` por `sync_apply`. |
 | F1-06 | Km, leituras e estimativa. | LEM-05 a LEM-07 | LEM-05 | F1-03 | Casos K1 a K14. |
 | F1-07 | Lembretes de manutenção, intervalo e ajuste, uso severo, lembretes próprios, adiar, silenciar, notificações locais. | LEM-01 a LEM-04, LEM-08 a LEM-14, LEM-19 | LEM-01 | F1-06 | J4; casos L1 a L30; `reminders_missing` cria as linhas de `maintenance` e os demais tipos seguem a tabela da seção 3.4. |
@@ -2377,18 +2329,18 @@ Paralelos possíveis: F1-04, F1-05, F1-06, F1-08 e F1-13 depois de F1-03.
 
 | ID | Feature | IDs do PRD | Ramo | Depende de | Pronto quando |
 | --- | --- | --- | --- | --- | --- |
-| F2-01 | Interface única de IA no servidor, cota com reserva, medição, `ai_request`. | IA-15, IA-16, IA-18, DEF-05 a DEF-07, PRV-06 | IA-16 | 0.1.0 | Casos P5, P6, P9, P10, P11; com `plan_enforced = false`, o uso é contado e ninguém recebe `quota_exceeded` da conta. |
-| F2-02 | Funil do dicionário e itens privados. | DIC-01, DIC-08, DIC-11, DIC-16, DIC-18, IA-09, PRV-07 | DIC-11 | F2-01 | J10; termo com telefone ou com CEP não vira candidato. |
-| F2-03 | Texto livre para ficha, com revisão. | IA-01, IA-06, IA-07 | IA-01 | F2-02 | Conjunto de 50 frases da seção 6. |
-| F2-04 | Foto de nota, rótulo e hodômetro; QR code e código de barras no aparelho; revisão; visita. | IA-02 a IA-04, IA-13, IA-14, IA-19 a IA-21, IA-24 | IA-02 | F2-03, F1-04, F1-13 | J7; conjuntos de notas, rótulos e hodômetro da seção 6. |
-| F2-05 | Voz e transcrição. | IA-05, IA-22, IA-23 | IA-05 | F2-03 | J8; o áudio não existe no servidor depois da resposta. |
+| F2-01 | Interface única de IA no servidor, cota com reserva, medição, `ai_request`. | IA-16, IA-18, DEF-05 a DEF-07, PRV-06 | IA-16 | 0.1.0 | Casos P9, P10, P11; com `plan_enforced = false`, o uso é contado e ninguém recebe `quota_exceeded` da conta. |
+| F2-02 | Funil do dicionário e itens privados, chamado na escolha do item. | DIC-01, DIC-08, DIC-11, DIC-16, DIC-18, IA-09, IA-13, PRV-07 | DIC-11 | F2-01 | J10; termo com telefone ou com CEP não vira candidato. |
+| F2-03 | Cortada em 01/12/2026 (D-086). | | | | |
+| F2-04 | Cortada em 01/12/2026 (D-086). | | | | |
+| F2-05 | Cortada em 01/12/2026 (D-086). | | | | |
 | F2-06 | Pergunta sobre o carro. | IA-08, IA-11, IA-12 | IA-08 | F2-01 | Conjunto de 20 perguntas da seção 6. |
 | F2-07 | Promoção, faxina, correção, lista de decisões (`admin_decision_list`), reverter e painel do dicionário. | DIC-03, DIC-04, DIC-09, DIC-10, DIC-13 a DIC-15 | DIC-03 | F2-02, F1-12 | Promoção com 3 contas independentes em teste; G7. |
 | F2-08 | Viagem e checklist. | CHK-01 a CHK-07, CHK-11 | CHK-01 | 0.1.0 | Casos CK1 a CK10; S7; desmarcar bloqueado enquanto a marcação não sincronizou. |
 | F2-09 | Volta, ocorrências e revisões. | CHK-08 a CHK-10 | CHK-08 | F2-08 | J9; casos V1 a V4; `job_trip_close` fecha a viagem sem resposta. |
-| F2-10 | Fila sem sinal para foto, voz e termo novo. | IA-17, DIC-18 | IA-17 | F2-04, F2-05 | S4. |
+| F2-10 | Fila sem sinal para termo novo. | DIC-18 | DIC-18 | F2-02 | Termo novo criado sem sinal é resolvido quando a rede volta, com o mesmo `request_id`. |
 
-Paralelos possíveis: F2-08 e F2-09 correm ao lado de F2-01 a F2-07.
+Paralelos possíveis: F2-08 e F2-09 correm ao lado de F2-01, F2-02, F2-06, F2-07 e F2-10.
 
 **Etapa 3, gente em volta do carro (0.3.0)**
 
@@ -2408,13 +2360,13 @@ Paralelos possíveis: F2-08 e F2-09 correm ao lado de F2-01 a F2-07.
 | ID | Tarefa | IDs do PRD | Depende de | Pronto quando |
 | --- | --- | --- | --- | --- |
 | T-01 | Abrir o teste fechado: backup ativo, restauração testada, testes G1 a G8 contra a produção, testadores definidos pelo responsável, aviso de que os dados são de teste. | DEF-10, PLN-11 | B8, 0.3.0, plano de lançamento do responsável | Lista de testadores registrada; restauração testada; painel de métricas no ar. |
-| T-02 | Acompanhar e fechar: métricas por semana, notas e frases reais para os conjuntos de IA, revisão das premissas da seção 15. | LEM-19, seção 21 do PRD | T-01 | O responsável valida o sinal de hábito (PRD, seção 21) e confirma ou muda cada premissa. |
+| T-02 | Acompanhar e fechar: métricas por semana, textos e perguntas reais para os conjuntos de IA, revisão das premissas da seção 15. | LEM-19, seção 21 do PRD | T-01 | O responsável valida o sinal de hábito (PRD, seção 21) e confirma ou muda cada premissa. |
 
 **Lançamento (1.0.0)**
 
 | ID | Feature | IDs do PRD | Ramo | Depende de | Pronto quando |
 | --- | --- | --- | --- | --- | --- |
-| L-01 | iPhone: geração, rodada de ajustes e teste em aparelho. | PLT-01, PLT-04 | PLT-04 | 0.3.0, contas de desenvolvedor | J1 a J17 operadas no iPhone pelo QA. |
+| L-01 | iPhone: geração, rodada de ajustes e teste em aparelho. | PLT-01, PLT-04 | PLT-04 | 0.3.0, contas de desenvolvedor | J1 a J6 e J9 a J17 operadas no iPhone pelo QA (J7 e J8 cortadas, D-086). |
 | L-02 | Contas de desenvolvedor e fichas das lojas. | DSG-02, DSG-03, PLT-03 | DSG-02 | D1 | Fichas aprovadas pelo responsável. |
 | L-03 | Planos, teste de 30 dias, limites e telas de oferta; liga `plan_enforced`. | PLN-01 a PLN-06, PLN-08, PLN-09, PLN-12, PLN-14, GAR-09, GAR-14, CHK-06, UPG-10 | PLN-02 | T-02, simulação de custo | J18; casos P1, P2, P4, P7, P8, P12. |
 | L-04 | Assinatura pelas lojas, passe de expedição, restauração e estados de cobrança. | PLN-04, PLN-07, PLN-10, PLN-13 | PLN-10 | L-02, L-03 | Compra, cancelamento e reembolso no ambiente de teste das lojas. |
@@ -2437,21 +2389,19 @@ Paralelos possíveis: F2-08 e F2-09 correm ao lado de F2-01 a F2-07.
 | REG | REG-01, REG-05 | 5.3 | F1-02 |
 | REG | REG-02 a REG-04, REG-06 a REG-08, REG-10, REG-14, REG-19 | 3.3, 5.4, 9.2 | F1-03 |
 | REG | REG-09, REG-11 a REG-13 | 3.3, 3.8, 9.2 | F1-05 |
-| REG | REG-15 | 3.3, 7 | F1-13; por nota em F2-04 |
+| REG | REG-15 | 3.3, 7 | F1-13 |
 | REG | REG-16 a REG-18 | 3.3, 9.2, 9.3 | F1-10 |
 | REG | REG-20 | 4, 8.2 | B7 |
 | LEM | LEM-01 a LEM-04, LEM-08 a LEM-14, LEM-19 | 3.4, 9.3, 10, 16 | F1-07 |
 | LEM | LEM-05 a LEM-07 | 9.1 | F1-06 |
 | LEM | LEM-15 a LEM-17 | 3.4, 9.3 | F1-10 |
 | LEM | LEM-18 | 9.3 | F1-09 |
-| IA | IA-01, IA-06, IA-07 | 6 | F2-03 |
-| IA | IA-02 a IA-04, IA-13, IA-14, IA-19 a IA-21, IA-24 | 6 | F2-04 |
-| IA | IA-05, IA-22, IA-23 | 6 | F2-05 |
+| IA | IA-01 a IA-07, IA-14, IA-15, IA-17, IA-19 a IA-24 | Cortados em 01/12/2026 (D-086) | nenhuma |
 | IA | IA-08, IA-11, IA-12 | 6 | F2-06 |
 | IA | IA-09 | 5.5 | F2-02 |
+| IA | IA-13 | 5.5 | F2-02 |
 | IA | IA-10 | 9 | F1-06, F1-07, F2-08 |
-| IA | IA-15, IA-16, IA-18 | 6, 8.3 | F2-01; painel em F2-07 |
-| IA | IA-17 | 4 | F2-10 |
+| IA | IA-16, IA-18 | 6, 8.3 | F2-01; painel em F2-07 |
 | DIC | DIC-01, DIC-08, DIC-11, DIC-16, DIC-18 | 5.5 | F2-02; DIC-18 também em F2-10 |
 | DIC | DIC-02 | 5.4 | F1-03 |
 | DIC | DIC-03, DIC-04, DIC-09, DIC-10, DIC-13 a DIC-15 | 5.6, 8.3 | F2-07 |
@@ -2466,7 +2416,8 @@ Paralelos possíveis: F2-08 e F2-09 correm ao lado de F2-01 a F2-07.
 | UPG | UPG-01 a UPG-12 | 3.4, 7, 9.2 | F1-08; UPG-10 cobrado em L-03 |
 | CHK | CHK-01 a CHK-07, CHK-11 | 9.4 | F2-08; CHK-06 ligado em L-03 |
 | CHK | CHK-08 a CHK-10 | 8.3, 9.5 | F2-09 |
-| EVD | EVD-01 a EVD-07 | 3.3, 9.6 | F1-04 |
+| EVD | EVD-01 a EVD-05, EVD-07 | 3.3, 9.6 | F1-04 |
+| EVD | EVD-06 | Cortado em 01/12/2026 (D-086) | nenhuma |
 | OFI | OFI-01 a OFI-09, OFI-11 | 8.3, 8.4, 9.6 | F3-02 |
 | OFI | OFI-10 | 14 | F3-08 |
 | OFI | OFI-12 | 9.8 | F3-07 |
@@ -2509,7 +2460,7 @@ Paralelos possíveis: F2-08 e F2-09 correm ao lado de F2-01 a F2-07.
 | DSG | DSG-12, DSG-14, DSG-15 | 14 | D2, B5 |
 | GIT | GIT-01 a GIT-09 | 1, 13 | B1 |
 
-IDs do PRD que continuam sem atendimento por feature: OFI-13 (fora da versão 1 pelo próprio PRD) e DSG-05 (ação do responsável, fora do código). Todos os outros 252 têm feature.
+IDs do PRD que continuam sem atendimento por feature: OFI-13 (fora da versão 1 pelo próprio PRD), DSG-05 (ação do responsável, fora do código) e os 17 cortados em 01/12/2026 com a IA no lançamento (IA-01 a IA-07, IA-14, IA-15, IA-17, IA-19 a IA-24 e EVD-06; D-086). Todos os outros 235 têm feature.
 
 ## 15. Premissas e pendências
 
@@ -2537,10 +2488,10 @@ IDs do PRD que continuam sem atendimento por feature: OFI-13 (fora da versão 1 
 | Limites de chamadas | Seção 8.6 | Tabela da seção 8.6 | Etapa 3 |
 | Mínimo de veículos por estatística | `stats_min_vehicles` | 20 | Antes de publicar qualquer estatística |
 | Retenção de backup | `backup_retention_days` | 30 dias | Revisão jurídica |
-| Limites por envio à IA | `ai_max_audio_seconds`, `ai_max_images`, `ai_max_text_chars` | 60 segundos, 2 imagens, 1.000 caracteres | Prova técnica |
+| Limite de texto enviado à IA | `ai_max_text_chars` | 1.000 caracteres | Prova técnica |
 | Cota gratuita de perguntas livres | `ai_free_questions_per_month` | 20 por mês | Simulação de custo, antes de L-03 |
 | Teto de uso justo do plano pago | `ai_paid_sends_per_month`, `ai_paid_questions_per_month` | 300 e 300 por mês | Simulação de custo, antes de L-03 |
-| Teto diário de gasto com IA | `ai_daily_cost_cap_micros` | Definido em B3c | Prova técnica |
+| Teto diário de gasto com IA | `ai_daily_cost_cap_micros` | A definir: era da B3c, cancelada | Pendência do responsável (D-090) |
 | Limiares do funil e da faxina | chaves `funnel_*` e `cleanup_*` | Definidos em B3d | Prova técnica |
 | Exigências e repetições dos testes de IA | `ai_test_runs` e tabela da seção 6 | 3 repetições, valendo a pior | Prova técnica |
 
@@ -2585,8 +2536,7 @@ IDs do PRD que continuam sem atendimento por feature: OFI-13 (fora da versão 1 
 **Pendências que travam etapas**
 
 - [ ] Identidade e protótipo escolhidos, antes de B5.
-- [ ] Cinco notas fiscais reais, antes de B3c.
-- [ ] Notas fiscais, rótulos e áudios reais para os conjuntos de IA, antes de F2-04.
+- [ ] Pontos que o corte da IA no lançamento deixou em aberto (D-090), antes de F2-01.
 - [ ] Escolha do fornecedor de IA, do fornecedor de e-mail e do modelo de vetores, na prova técnica.
 - [ ] Simulação de custo e confirmação da cota gratuita, do limite de armazenamento e do preço, antes de L-03.
 - [ ] Contas de desenvolvedor do Google e da Apple, antes de L-01 e L-02.
@@ -2597,7 +2547,6 @@ IDs do PRD que continuam sem atendimento por feature: OFI-13 (fora da versão 1 
 **Dúvidas que a prova técnica responde**
 
 - A sincronização escolhida funciona bem na web, com o banco local no navegador, cifrado e com várias abas?
-- O reconhecimento de texto no aparelho lê cupom fiscal térmico com qualidade suficiente?
 - A notificação local dispara com confiança em aparelhos Android com economia de bateria agressiva?
 - O custo real por envio fica dentro do que o plano gratuito suporta?
 - O serviço de sincronização auto-hospedado aguenta conexões longas no Cloud Run?
@@ -2610,20 +2559,18 @@ Esta é a lista única de chaves. `config_public` é sincronizada para todo apar
 
 | Chave | Valor inicial | Unidade | Quem lê |
 | --- | --- | --- | --- |
-| `plan_enforced` | `false` | booleano | `plan_check`, `sync_apply`, funções com `plan_required`, e a cota de IA em `launch_parse`, `ask_vehicle`, `dict_resolve` e `quota_status` (seção 6) |
+| `plan_enforced` | `false` | booleano | `plan_check`, `sync_apply`, funções com `plan_required`, e a cota de IA em `ask_vehicle`, `dict_resolve` e `quota_status` (seção 6) |
 | `plan_free_active_vehicles` | 1 | veículos | `plan_check`, `sync_apply` |
 | `plan_free_storage_mb` | 500 | MB | `plan_check`, `sync_apply` |
 | `plan_paid_storage_mb` | 20000 | MB | `plan_check`, `sync_apply` |
 | `trial_days` | 30 | dias | `trial_start`, tela de plano |
 | `price_annual_cents` | nulo, até L-03 | centavos | Tela de oferta |
 | `price_monthly_cents` | nulo, até L-03 | centavos | Tela de oferta |
-| `ai_free_sends_per_month` | 10 | envios | `launch_parse`, `dict_resolve`, `quota_status` |
+| `ai_free_sends_per_month` | 10 | envios | `dict_resolve`, `quota_status` |
 | `ai_free_questions_per_month` | 20 | perguntas | `ask_vehicle`, `quota_status` |
-| `ai_paid_sends_per_month` | 300 | envios | `launch_parse`, `dict_resolve`, `quota_status` |
+| `ai_paid_sends_per_month` | 300 | envios | `dict_resolve`, `quota_status` |
 | `ai_paid_questions_per_month` | 300 | perguntas | `ask_vehicle`, `quota_status` |
-| `ai_max_audio_seconds` | 60 | segundos | App e `launch_parse` |
-| `ai_max_images` | 2 | imagens | App e `launch_parse` |
-| `ai_max_text_chars` | 1000 | caracteres | App, `launch_parse`, `ask_vehicle` |
+| `ai_max_text_chars` | 1000 | caracteres | App, `ask_vehicle` |
 | `km_window_days` | 180 | dias | `packages/core` (RK3) |
 | `km_estimate_cap_days` | 90 | dias | `packages/core` (RK5) |
 | `km_round_to` | 100 | km | `packages/core` (RK5) |
@@ -2669,16 +2616,13 @@ Os valores 24 horas de `incomplete_notice_hours` e de `edited_mark_hours` vêm d
 | Chave | Valor inicial | Unidade | Quem lê |
 | --- | --- | --- | --- |
 | `admin_profile_ids` | lista com o `profile_id` do responsável | lista de `uuid` | `dict_revert`, `admin_decision_list`, `admin_dashboard`, `admin_shop_search`, `shop_identity_remove`, e-mails a administradores |
-| `ai_model_small` | definido em B3c | rótulo | Interface de IA |
-| `ai_model_large` | definido em B3c | rótulo | Interface de IA |
-| `ai_model_transcribe` | definido em B3c | rótulo | `launch_parse` |
+| `ai_model_small` | a definir: era da B3c, cancelada (pendência, D-090) | rótulo | Interface de IA |
 | `embedding_model` | definido em B3d | rótulo | Funil, passo 3 |
 | `embedding_dim` | definido em B3d | dimensões | Migração de `dict_embedding` |
-| `ai_daily_cost_cap_micros` | definido em B3c | milionésimos de real | Funções de IA |
+| `ai_daily_cost_cap_micros` | a definir: era da B3c, cancelada (pendência, D-090) | milionésimos de real | Funções de IA |
 | `ai_reservation_ttl_seconds` | 120 | segundos | `job_ai_reservation_sweep` |
 | `ai_result_retention_hours` | 24 | horas | `job_ai_reservation_sweep` |
 | `ai_test_runs` | 3 | execuções | Script de `e2e/ai/` |
-| `launch_confidence_min` | definido em B3c | 0 a 1 | `launch_parse` |
 | `funnel_similarity_min` | definido em B3d | 0 a 1 | Funil, passo 3 |
 | `funnel_max_candidates` | 5 | candidatos | Funil, passo 3 |
 | `funnel_confidence_min` | definido em B3d | 0 a 1 | Funil, passo 5 |
@@ -2698,7 +2642,6 @@ Os valores 24 horas de `incomplete_notice_hours` e de `edited_mark_hours` vêm d
 | `rl_transfer_send_per_day` | 5 | chamadas por dia | `transfer_send` |
 | `rl_shop_link_per_vehicle_per_day` | 20 | chamadas por dia | `shop_link_create` |
 | `rl_invite_per_vehicle_per_day` | 10 | chamadas por dia | `invite_create` |
-| `rl_launch_parse_interval_seconds` | 5 | segundos entre chamadas | `launch_parse` |
 | `rl_ask_vehicle_interval_seconds` | 5 | segundos entre chamadas | `ask_vehicle` |
 | `rl_link_attempts_per_hour` | 10 | tentativas por hora | Funções públicas |
 | `rl_sync_apply_per_minute` | 60 | chamadas por minuto | `sync_apply` |
